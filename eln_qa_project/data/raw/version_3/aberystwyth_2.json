@@ -1,0 +1,291 @@
+[
+  {
+    "chunk_id": "ABER_016",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Start New Work on a Fresh Page",
+    "rubric_category": "ORG",
+    "core_recommendation": "Start each new piece of work on a fresh page.",
+    "why_it_matters": "Starting new work on a separate page improves readability and organization.",
+    "supporting_concepts": [
+      "organization",
+      "record structure",
+      "segmentation"
+    ],
+    "evidence": "Start each new piece of work on a fresh page.",
+    "llm_assessability": "No",
+    "suggested_question_types": [
+      "Recall"
+    ]
+  },
+  {
+    "chunk_id": "ABER_017",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Avoid Blank Pages",
+    "rubric_category": "ORG",
+    "core_recommendation": "Do not leave blank pages in the laboratory notebook.",
+    "why_it_matters": "Avoiding blank pages reduces ambiguity and supports record continuity.",
+    "supporting_concepts": [
+      "continuity",
+      "organization",
+      "record integrity"
+    ],
+    "evidence": "Don’t leave blank pages, you can always write “Continued on/from...”",
+    "llm_assessability": "No",
+    "suggested_question_types": [
+      "Recall"
+    ]
+  },
+  {
+    "chunk_id": "ABER_018",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Include Experiment Titles on Associated Materials",
+    "rubric_category": "EID",
+    "core_recommendation": "Ensure the experiment title appears on attached papers, graphs and other inserted materials.",
+    "why_it_matters": "Consistent identification links supporting materials to the correct experiment.",
+    "supporting_concepts": [
+      "experiment title",
+      "graphs",
+      "attachments",
+      "identification"
+    ],
+    "evidence": "The title of the experiment – and this should appear on any added pieces of paper, graphs, whatever, that are pasted into the notebook.",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "ABER_019",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "State the Problem or Task",
+    "rubric_category": "CON",
+    "core_recommendation": "Include a concise statement of the problem or task being addressed.",
+    "why_it_matters": "The problem statement provides context and purpose for the work.",
+    "supporting_concepts": [
+      "problem statement",
+      "objective",
+      "context"
+    ],
+    "evidence": "A statement of the problem or task – short and to the point.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "ABER_020",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Record Dates Unambiguously",
+    "rubric_category": "EID",
+    "core_recommendation": "Record dates unambiguously and include the year.",
+    "why_it_matters": "Clear dates support chronology, traceability and international interpretation.",
+    "supporting_concepts": [
+      "dates",
+      "chronology",
+      "traceability"
+    ],
+    "evidence": "Write the date unambiguously and include the year – for example 2 July 2000 or, for purists, 2nd July 2000.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "ABER_021",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Document the Experimental Plan",
+    "rubric_category": "REP",
+    "core_recommendation": "Record a plan that explains what will be done in the experiment.",
+    "why_it_matters": "Planning information helps others understand and reproduce the experiment.",
+    "supporting_concepts": [
+      "experimental plan",
+      "methods",
+      "procedure"
+    ],
+    "evidence": "This is the part of the account that tells what you are going to do.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "ABER_022",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Use Clear Experimental Instructions",
+    "rubric_category": "REP",
+    "core_recommendation": "Use simple and direct statements or structured instruction lists in experimental plans.",
+    "why_it_matters": "Simple instructions improve clarity and reproducibility.",
+    "supporting_concepts": [
+      "clarity",
+      "instructions",
+      "methods"
+    ],
+    "evidence": "Use simple, direct statements or a bulleted or numbered list of instructions.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "ABER_023",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "State Intended Actions Clearly",
+    "rubric_category": "REP",
+    "core_recommendation": "Clearly state intended experimental actions rather than repeating introductory material.",
+    "why_it_matters": "Method descriptions should focus on what will be done.",
+    "supporting_concepts": [
+      "methods",
+      "planning",
+      "clarity"
+    ],
+    "evidence": "State clearly what you intend to do – do not repeat the introduction.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "ABER_024",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Record Special Equipment Requirements",
+    "rubric_category": "EIN",
+    "core_recommendation": "Document unusual equipment setup, storage, handling or configuration requirements.",
+    "why_it_matters": "Special conditions may affect outcomes and must be known for reproducibility.",
+    "supporting_concepts": [
+      "equipment",
+      "configuration",
+      "setup",
+      "handling"
+    ],
+    "evidence": "Such factors are very important and must be recorded.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "ABER_025",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Record Observations Honestly",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record observations and data honestly.",
+    "why_it_matters": "Honest recording is fundamental to scientific integrity.",
+    "supporting_concepts": [
+      "honesty",
+      "data integrity",
+      "observations"
+    ],
+    "evidence": "They must be recorded honestly.",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "ABER_026",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Record Data Immediately",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record observations and data immediately as they are generated.",
+    "why_it_matters": "Immediate recording reduces memory errors and data loss.",
+    "supporting_concepts": [
+      "real-time recording",
+      "data capture",
+      "accuracy"
+    ],
+    "evidence": "They should be recorded as you go along, in the notebook, in ink, immediately.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "ABER_027",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Do Not Rely on Memory",
+    "rubric_category": "ORD",
+    "core_recommendation": "Do not rely on memory when recording experimental data.",
+    "why_it_matters": "Memory is unreliable and may lead to loss or distortion of information.",
+    "supporting_concepts": [
+      "memory",
+      "accuracy",
+      "record keeping"
+    ],
+    "evidence": "Do not trust to memory.",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Reasoning",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "ABER_028",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Record Data Directly in the Notebook",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record data directly in the notebook rather than on temporary materials.",
+    "why_it_matters": "Direct recording reduces the risk of data loss and transcription errors.",
+    "supporting_concepts": [
+      "data recording",
+      "traceability",
+      "raw data"
+    ],
+    "evidence": "Do not use odd scraps of paper or the edge of your lab coat to record data.",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "ABER_029",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Record Data Completely",
+    "rubric_category": "DOC",
+    "core_recommendation": "Record data as completely as possible.",
+    "why_it_matters": "Complete records improve reproducibility and future interpretation.",
+    "supporting_concepts": [
+      "completeness",
+      "data quality",
+      "documentation"
+    ],
+    "evidence": "The data must be recorded as completely as is possible.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "ABER_030",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Correct Errors Transparently",
+    "rubric_category": "TRA",
+    "core_recommendation": "Correct errors by crossing them out with a single line and rewriting the correct information.",
+    "why_it_matters": "Preserving the original record creates a transparent audit trail.",
+    "supporting_concepts": [
+      "error correction",
+      "audit trail",
+      "transparency"
+    ],
+    "evidence": "never over-write, always cross out erroneous material with a single line and re-write the correct data.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  }
+]

@@ -1,0 +1,197 @@
+[
+  {
+    "chunk_id": "BHAM_011",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Record Apparatus Identifiers",
+    "rubric_category": "EIN",
+    "core_recommendation": "Record apparatus identifiers when relevant.",
+    "why_it_matters": "Equipment identifiers help ensure consistency and support troubleshooting.",
+    "supporting_concepts": [
+      "apparatus numbers",
+      "equipment traceability",
+      "instrument identification"
+    ],
+    "evidence": "Also it's a good idea to record apparatus numbers - this way you can be sure the inductor you are using this week is the same one you carefully calibrated the previous week!",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_012",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Include Units in Data Records",
+    "rubric_category": "INT",
+    "core_recommendation": "Include units on tables of results and graphs.",
+    "why_it_matters": "Units are required for correct interpretation of measurements.",
+    "supporting_concepts": [
+      "units",
+      "tables",
+      "graphs",
+      "interpretability"
+    ],
+    "evidence": "don't omit units on tables of results or graphs.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_013",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Preserve Incorrect Results",
+    "rubric_category": "TRA",
+    "core_recommendation": "Retain incorrect results and annotate why they were wrong.",
+    "why_it_matters": "Visible corrections preserve an audit trail and support transparency.",
+    "supporting_concepts": [
+      "error correction",
+      "audit trail",
+      "transparency"
+    ],
+    "evidence": "Don't remove results that later prove to be wrong: put a single line through them and add a note stating why they were wrong.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_014",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Record Qualitative Observations",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record qualitative observations as well as numerical measurements.",
+    "why_it_matters": "Qualitative observations may be critical for understanding experimental outcomes.",
+    "supporting_concepts": [
+      "qualitative observations",
+      "quantitative observations",
+      "experimental context"
+    ],
+    "evidence": "Always describe what you saw, as well as recording the numbers. Qualitative observations are just as important as quantitative.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_015",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Record Result Analysis",
+    "rubric_category": "ANL",
+    "core_recommendation": "Record analysis of results and error calculations.",
+    "why_it_matters": "Analysis connects observations to conclusions and quantifies uncertainty.",
+    "supporting_concepts": [
+      "analysis",
+      "error calculations",
+      "interpretation"
+    ],
+    "evidence": "Your notebook will also contain the analysis of results and any error calculations.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_016",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Compare Results with Accepted Values",
+    "rubric_category": "ANL",
+    "core_recommendation": "Compare experimental results with accepted values where possible.",
+    "why_it_matters": "Benchmarking against known values helps assess accuracy and validity.",
+    "supporting_concepts": [
+      "accepted values",
+      "validation",
+      "comparison"
+    ],
+    "evidence": "Compare your result with accepted values from data books, if possible.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_017",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Explain Discrepancies",
+    "rubric_category": "ANL",
+    "core_recommendation": "Attempt to explain discrepancies between measured and accepted values.",
+    "why_it_matters": "Explaining discrepancies demonstrates critical evaluation of results.",
+    "supporting_concepts": [
+      "discrepancies",
+      "critical thinking",
+      "evaluation"
+    ],
+    "evidence": "attempt to explain any discrepancies.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Reasoning",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_018",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Write an Experimental Conclusion",
+    "rubric_category": "ANL",
+    "core_recommendation": "Add a conclusion describing how the experiment went.",
+    "why_it_matters": "Conclusions summarize outcomes and provide context for future work.",
+    "supporting_concepts": [
+      "conclusion",
+      "summary",
+      "outcomes"
+    ],
+    "evidence": "A short verbal conclusion should be added, with comments on how the experiment went",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_019",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Document Major Sources of Error",
+    "rubric_category": "ANL",
+    "core_recommendation": "Document the major sources of error encountered.",
+    "why_it_matters": "Error analysis improves interpretation and supports methodological improvements.",
+    "supporting_concepts": [
+      "sources of error",
+      "uncertainty",
+      "analysis"
+    ],
+    "evidence": "main difficulties, major sources of error",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "BHAM_020",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Suggest Experimental Improvements",
+    "rubric_category": "ANL",
+    "core_recommendation": "Document possible improvements to the experiment.",
+    "why_it_matters": "Improvement suggestions support learning and future experimental design.",
+    "supporting_concepts": [
+      "improvement",
+      "experimental design",
+      "reflection"
+    ],
+    "evidence": "possible improvements etc.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Scenario",
+      "Reasoning",
+      "Evaluation"
+    ]
+  }
+]

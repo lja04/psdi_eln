@@ -1,0 +1,359 @@
+[
+  {
+    "chunk_id": "COLUMBIA_017",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Be Specific in Experimental Records",
+    "rubric_category": "REP",
+    "core_recommendation": "Be specific when recording experimental procedures.",
+    "why_it_matters": "Specificity improves reproducibility and reduces ambiguity.",
+    "supporting_concepts": [
+      "specificity",
+      "detail",
+      "procedures"
+    ],
+    "evidence": "it is important to remember to be specific",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_018",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record Test Parameters",
+    "rubric_category": "EIN",
+    "core_recommendation": "Record all important test conditions and parameters.",
+    "why_it_matters": "Parameters are necessary for experiment interpretation and reproduction.",
+    "supporting_concepts": [
+      "parameters",
+      "test conditions",
+      "inputs"
+    ],
+    "evidence": "All important test conditions/parameters",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_019",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record Citations and Supplementary Information",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record citations and supplementary information relevant to the experiment.",
+    "why_it_matters": "Citations help trace supporting information and background sources.",
+    "supporting_concepts": [
+      "citations",
+      "references",
+      "supplementary information"
+    ],
+    "evidence": "Supplementary information including citations",
+    "importance": "Supporting",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_020",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record Calculated Data",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record calculated data.",
+    "why_it_matters": "Calculated data link raw observations to analytical results.",
+    "supporting_concepts": [
+      "calculated data",
+      "derived values",
+      "analysis"
+    ],
+    "evidence": "Raw data, calculated data, and any transcribed data",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_021",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record Sources of Transcribed Data",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record transcribed data and indicate the source location of the original data.",
+    "why_it_matters": "Source attribution allows copied data to be verified.",
+    "supporting_concepts": [
+      "transcribed data",
+      "source location",
+      "traceability"
+    ],
+    "evidence": "Transcribed data: data that is copied from another source, indicate the location of the original copy",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_022",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record Results and Data Analysis",
+    "rubric_category": "ANL",
+    "core_recommendation": "Record results including graphs, tables, figures and data analysis.",
+    "why_it_matters": "Results and analyses communicate the outcomes of the experiment.",
+    "supporting_concepts": [
+      "results",
+      "graphs",
+      "tables",
+      "data analysis"
+    ],
+    "evidence": "Results including graphs, tables, figures, and data analysis",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_023",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Include Units",
+    "rubric_category": "INT",
+    "core_recommendation": "Include units with recorded data.",
+    "why_it_matters": "Units are necessary for correct interpretation of measurements.",
+    "supporting_concepts": [
+      "units",
+      "measurements",
+      "interpretability"
+    ],
+    "evidence": "Units",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_024",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "State Whether Objectives Were Met",
+    "rubric_category": "ANL",
+    "core_recommendation": "State whether the objective of the experiment was achieved.",
+    "why_it_matters": "Linking outcomes to objectives supports critical evaluation.",
+    "supporting_concepts": [
+      "objectives",
+      "conclusions",
+      "evaluation"
+    ],
+    "evidence": "Conclusions: if objective was met",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_025",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record Suggestions for Future Experiments",
+    "rubric_category": "ANL",
+    "core_recommendation": "Record suggestions for future experiments.",
+    "why_it_matters": "Future recommendations support continuous improvement of research.",
+    "supporting_concepts": [
+      "future work",
+      "improvements",
+      "research planning"
+    ],
+    "evidence": "suggestions for future experiments",
+    "importance": "Supporting",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_026",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Define Project-Specific Abbreviations",
+    "rubric_category": "INT",
+    "core_recommendation": "Define project-specific abbreviations that are used regularly.",
+    "why_it_matters": "Defined abbreviations improve readability and reduce ambiguity.",
+    "supporting_concepts": [
+      "abbreviations",
+      "data dictionary",
+      "definitions"
+    ],
+    "evidence": "For abbreviations that are unique to the project and regularly used, reserve the last few pages of the notebook to define the abbreviations",
+    "importance": "Supporting",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_027",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Write Entries as You Go",
+    "rubric_category": "ORD",
+    "core_recommendation": "Write notebook entries as work is being performed.",
+    "why_it_matters": "Real-time recording reduces the chance of forgotten procedural details.",
+    "supporting_concepts": [
+      "real-time recording",
+      "procedures",
+      "documentation"
+    ],
+    "evidence": "Write as you go: the likelihood of remembering a procedural step decreases as time elapses",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_028",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Correct Errors Transparently",
+    "rubric_category": "TRA",
+    "core_recommendation": "Correct errors with a single strike-through and retain the original information.",
+    "why_it_matters": "Transparent correction preserves the audit trail of the record.",
+    "supporting_concepts": [
+      "error correction",
+      "audit trail",
+      "transparency"
+    ],
+    "evidence": "Draw a single line through errors, and write the correct information adjacent",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_029",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record All Experimental Data",
+    "rubric_category": "DOC",
+    "core_recommendation": "Record all data collected during the course of the experiment.",
+    "why_it_matters": "Complete records support transparency and reproducibility.",
+    "supporting_concepts": [
+      "all data",
+      "completeness",
+      "experimental records"
+    ],
+    "evidence": "Include all data that is collected during the course of experiment",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_030",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record Failed Experiments and Negative Results",
+    "rubric_category": "DOC",
+    "core_recommendation": "Record failed experiments and negative results.",
+    "why_it_matters": "Negative outcomes are part of the scientific record and may be valuable later.",
+    "supporting_concepts": [
+      "negative results",
+      "failed experiments",
+      "completeness"
+    ],
+    "evidence": "All data needs to go into notebook, even if the results are bad or the experiment failed",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_031",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Record Facts Rather Than Opinions",
+    "rubric_category": "TRA",
+    "core_recommendation": "Record facts rather than opinions.",
+    "why_it_matters": "Factual records reduce bias and improve interpretability.",
+    "supporting_concepts": [
+      "facts",
+      "opinions",
+      "objectivity"
+    ],
+    "evidence": "Record facts, not opinions",
+    "importance": "Core",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "COLUMBIA_032",
+    "source_id": "Columbia_LabNotebook",
+    "source_title": "Good Laboratory Notebook Practices",
+    "institution": "Columbia University",
+    "chunk_title": "Be Honest in Laboratory Records",
+    "rubric_category": "TRA",
+    "core_recommendation": "Be honest in laboratory records.",
+    "why_it_matters": "Honesty is fundamental to research integrity and trustworthy documentation.",
+    "supporting_concepts": [
+      "honesty",
+      "research integrity",
+      "ethics"
+    ],
+    "evidence": "Be honest!",
+    "importance": "Core",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning",
+      "Scenario"
+    ]
+  }
+]

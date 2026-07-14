@@ -1,0 +1,333 @@
+[
+  {
+    "chunk_id": "READ_001",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Project Plans",
+    "rubric_category": "CON",
+    "core_recommendation": "Use the log book to record project plans.",
+    "why_it_matters": "Project plans provide context for later decisions, activities and outcomes.",
+    "supporting_concepts": [
+      "project plans",
+      "planning",
+      "project context"
+    ],
+    "evidence": "The log book should be used to write down your plans for the project",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "READ_002",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Work Undertaken",
+    "rubric_category": "DOC",
+    "core_recommendation": "Use the log book to record the work undertaken during the project.",
+    "why_it_matters": "A complete record of activities allows progress and decisions to be reconstructed later.",
+    "supporting_concepts": [
+      "work record",
+      "documentation",
+      "project activities"
+    ],
+    "evidence": "keep a record of the work undertaken",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "READ_003",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Meeting Notes",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record notes from meetings in the log book.",
+    "why_it_matters": "Meeting notes provide traceability for decisions, feedback and project direction.",
+    "supporting_concepts": [
+      "meeting notes",
+      "project decisions",
+      "traceability"
+    ],
+    "evidence": "including any notes from meetings.",
+    "importance": "Supporting",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_004",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Project Progress",
+    "rubric_category": "ANL",
+    "core_recommendation": "Regularly record how the project is progressing.",
+    "why_it_matters": "Progress records help document project development and support reflection.",
+    "supporting_concepts": [
+      "progress tracking",
+      "project development",
+      "reflection"
+    ],
+    "evidence": "The log book should be used as a place to regularly record how your project is going",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "READ_005",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Information in Real Time",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record information at the time the event occurs.",
+    "why_it_matters": "Real-time recording reduces omissions and increases accuracy.",
+    "supporting_concepts": [
+      "real-time recording",
+      "diary",
+      "working document"
+    ],
+    "evidence": "written at the time of the event so that the notebook becomes a diary and working document prepared in real time.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "READ_006",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Date All Entries",
+    "rubric_category": "EID",
+    "core_recommendation": "Date all notebook entries.",
+    "why_it_matters": "Dates establish chronology and support reconstruction of project history.",
+    "supporting_concepts": [
+      "dates",
+      "chronology",
+      "record keeping"
+    ],
+    "evidence": "All entries should be dated",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_007",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Entries Chronologically",
+    "rubric_category": "ORG",
+    "core_recommendation": "Record entries in chronological order.",
+    "why_it_matters": "Chronological records make project progression easier to follow.",
+    "supporting_concepts": [
+      "chronology",
+      "organization",
+      "sequence"
+    ],
+    "evidence": "recorded in chronological order",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "READ_008",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Ensure Entries Are Legible",
+    "rubric_category": "INT",
+    "core_recommendation": "Ensure notebook entries are legible.",
+    "why_it_matters": "Illegible records reduce interpretability and usability by others.",
+    "supporting_concepts": [
+      "legibility",
+      "clarity",
+      "interpretability"
+    ],
+    "evidence": "if hand written the log book entries should be legible!",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_009",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Protocols",
+    "rubric_category": "REP",
+    "core_recommendation": "Include protocols in the laboratory record.",
+    "why_it_matters": "Protocols document how work was performed and support reproducibility.",
+    "supporting_concepts": [
+      "protocols",
+      "methods",
+      "reproducibility"
+    ],
+    "evidence": "You should include protocols",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_010",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Results",
+    "rubric_category": "ORD",
+    "core_recommendation": "Include results in the laboratory record.",
+    "why_it_matters": "Results provide the evidence produced by experimental work.",
+    "supporting_concepts": [
+      "results",
+      "experimental outcomes",
+      "data"
+    ],
+    "evidence": "You should include protocols, results",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_011",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Observations",
+    "rubric_category": "ORD",
+    "core_recommendation": "Include observations in the laboratory record.",
+    "why_it_matters": "Observations provide important context for interpreting results.",
+    "supporting_concepts": [
+      "observations",
+      "experimental context",
+      "notes"
+    ],
+    "evidence": "and any other type of observation.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_012",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Keep Records Organised and Informative",
+    "rubric_category": "INT",
+    "core_recommendation": "Ensure the lab book is well organised and informative.",
+    "why_it_matters": "Well organised records are easier to understand and use.",
+    "supporting_concepts": [
+      "organization",
+      "clarity",
+      "communication"
+    ],
+    "evidence": "a lab book should be well organised and informative.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "READ_013",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Make Records Understandable to Others",
+    "rubric_category": "INT",
+    "core_recommendation": "Write records so that others can continue the work from where it stopped.",
+    "why_it_matters": "Research continuity depends on records being understandable by other people.",
+    "supporting_concepts": [
+      "continuity",
+      "understandability",
+      "collaboration"
+    ],
+    "evidence": "your lab-book should be understandable by other people, so somebody could continue the work from the point where you finished.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "READ_014",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Record Notes During the Experiment",
+    "rubric_category": "ORD",
+    "core_recommendation": "Write notes while carrying out the experiment rather than later.",
+    "why_it_matters": "Real-time note taking reduces the likelihood of forgotten details.",
+    "supporting_concepts": [
+      "real-time notes",
+      "observations",
+      "documentation"
+    ],
+    "evidence": "write your notes in your book in the lab at the time you are doing the experiment, not later on.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "READ_015",
+    "source_id": "Reading_LabNotebook",
+    "source_title": "Keeping a Lab Book or Log Book",
+    "institution": "University of Reading",
+    "chunk_title": "Date Every Page",
+    "rubric_category": "EID",
+    "core_recommendation": "Date every page of the notebook.",
+    "why_it_matters": "Consistent dating improves chronology and record navigation.",
+    "supporting_concepts": [
+      "dates",
+      "pages",
+      "chronology"
+    ],
+    "evidence": "Remember to date every page",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  }
+]

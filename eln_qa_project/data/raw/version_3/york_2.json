@@ -1,0 +1,210 @@
+[
+  {
+    "chunk_id": "YORK_012",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Reference Supporting Materials",
+    "rubric_category": "TRC",
+    "core_recommendation": "Reference supplementary materials and their contents.",
+    "why_it_matters": "References allow supporting evidence to be located, understood and connected to the relevant experiment.",
+    "supporting_concepts": [
+      "supporting materials",
+      "references",
+      "traceability",
+      "documentation"
+    ],
+    "evidence": "reference made to them and their contents.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "YORK_013",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Link Additional Data to Original Entries",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record subsequently generated data on a separate page and reference the original entry.",
+    "why_it_matters": "Linking later-generated information back to the original record preserves provenance and makes experimental history easier to follow.",
+    "supporting_concepts": [
+      "cross-referencing",
+      "provenance",
+      "supplementary data",
+      "traceability"
+    ],
+    "evidence": "Any data added subsequent to the original data, for example results of analysis, should be entered on a separate page with reference to the original entry.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "YORK_014",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Record Novel Concepts and Ideas",
+    "rubric_category": "CON",
+    "core_recommendation": "Record novel concepts and ideas relating to the work.",
+    "why_it_matters": "Ideas and concepts provide context for experimental decisions and may inform future investigations.",
+    "supporting_concepts": [
+      "ideas",
+      "concepts",
+      "context",
+      "research development"
+    ],
+    "evidence": "Record also all novel concepts and ideas relating to the work.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "YORK_015",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Avoid Subjective Opinions",
+    "rubric_category": "TRA",
+    "core_recommendation": "Prefer factual records over subjective opinions.",
+    "why_it_matters": "Subjective statements can be misleading and make scientific records harder to interpret objectively.",
+    "supporting_concepts": [
+      "objectivity",
+      "facts",
+      "opinions",
+      "transparency"
+    ],
+    "evidence": "Preferably do not express opinions in notebooks.",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "YORK_016",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Limit Entries to Factual Results",
+    "rubric_category": "TRA",
+    "core_recommendation": "Limit notebook content to factual, quantitative and qualitative results.",
+    "why_it_matters": "Factual records are easier to verify, compare and interpret than unsupported opinions.",
+    "supporting_concepts": [
+      "facts",
+      "quantitative results",
+      "qualitative results",
+      "objectivity"
+    ],
+    "evidence": "The book should be limited to factual, quantitative and qualitative results.",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "YORK_017",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Avoid Slang and Excessive Jargon",
+    "rubric_category": "INT",
+    "core_recommendation": "Avoid slang, unexplained abbreviations and excessive technical jargon.",
+    "why_it_matters": "Overly specialized language can make records difficult for others to understand.",
+    "supporting_concepts": [
+      "clarity",
+      "jargon",
+      "abbreviations",
+      "communication"
+    ],
+    "evidence": "Do not use slang, abbreviations and too-technical jargon.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "YORK_018",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Write for Other Readers",
+    "rubric_category": "INT",
+    "core_recommendation": "Ensure the notebook is understandable to readers beyond the original author.",
+    "why_it_matters": "Scientific records must be interpretable by collaborators, reviewers and future researchers.",
+    "supporting_concepts": [
+      "readability",
+      "communication",
+      "interpretability",
+      "collaboration"
+    ],
+    "evidence": "The notebook must be understandable to others, not only patent attorneys, but judges, jurors and potential licensees.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "YORK_019",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Do Not Erase Mistakes",
+    "rubric_category": "TRA",
+    "core_recommendation": "Do not erase or obscure mistakes.",
+    "why_it_matters": "Preserving original entries maintains a transparent and auditable scientific record.",
+    "supporting_concepts": [
+      "errors",
+      "audit trail",
+      "transparency",
+      "record integrity"
+    ],
+    "evidence": "Errors and mistakes should not be erased or obliterated beyond recognition.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "YORK_020",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Correct Errors Transparently",
+    "rubric_category": "TRA",
+    "core_recommendation": "Correct errors by crossing them out so the original content remains visible.",
+    "why_it_matters": "Transparent corrections preserve the historical record while allowing mistakes to be fixed.",
+    "supporting_concepts": [
+      "error correction",
+      "audit trail",
+      "transparency",
+      "documentation"
+    ],
+    "evidence": "Simply crossing out an error so that it is apparent what the error was should be adequate.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "YORK_021",
+    "source_id": "York_LabNotebook",
+    "chunk_title": "Explain Errors and Corrections",
+    "rubric_category": "TRA",
+    "core_recommendation": "Explain errors and mistakes when they occur.",
+    "why_it_matters": "Documenting the reason for corrections helps readers understand the evolution of the record.",
+    "supporting_concepts": [
+      "mistakes",
+      "corrections",
+      "documentation",
+      "transparency"
+    ],
+    "evidence": "Explain all errors and mistakes as they occur and initial them.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning",
+      "Scenario"
+    ]
+  }
+]

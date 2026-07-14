@@ -1,0 +1,337 @@
+[
+  {
+    "chunk_id": "GLA_001",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Record Sufficient Information for Reproducibility",
+    "rubric_category": "REP",
+    "core_recommendation": "Record experiments in enough detail that another person with equivalent technical expertise could repeat the work and obtain the same results.",
+    "why_it_matters": "The primary purpose of a laboratory record is to support reproducibility. A record that cannot be used to repeat an experiment has limited scientific value.",
+    "supporting_concepts": [
+      "reproducibility",
+      "repeatability",
+      "experimental record",
+      "documentation quality",
+      "scientific method"
+    ],
+    "evidence": "A good test of your work is the following question: could someone else, with an equivalent technical background to your own, use your notebook to repeat your work, and obtain the same results?",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Recall",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "GLA_002",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Record Information That Remains Understandable Over Time",
+    "rubric_category": "INT",
+    "core_recommendation": "Record information clearly enough that you can understand and interpret the work long after it was performed.",
+    "why_it_matters": "Scientific records often need to be revisited months or years later. Long-term interpretability supports troubleshooting, publication, and future experimentation.",
+    "supporting_concepts": [
+      "interpretability",
+      "clarity",
+      "long-term usability",
+      "documentation"
+    ],
+    "evidence": "For that matter, could you come back six months later, read your notes, and make sense of them? If you can answer yes to these two questions, you are keeping a good lab notebook.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "GLA_003",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Record All Experimental Information Including Mistakes",
+    "rubric_category": "DOC",
+    "core_recommendation": "Record all relevant experimental information, including mistakes and corrections.",
+    "why_it_matters": "Incomplete records prevent accurate reconstruction of experimental work and obscure the true course of an investigation.",
+    "supporting_concepts": [
+      "completeness",
+      "mistakes",
+      "corrections",
+      "audit trail"
+    ],
+    "evidence": "Complete - a lab notebook should contain everything, including the mistakes.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "GLA_004",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Preserve Corrected Information",
+    "rubric_category": "TRA",
+    "core_recommendation": "Correct errors without obscuring the original content.",
+    "why_it_matters": "Preserving original information provides a transparent audit trail and protects record integrity.",
+    "supporting_concepts": [
+      "correction",
+      "transparency",
+      "audit trail",
+      "record integrity"
+    ],
+    "evidence": "If something is wrong, cross it out with a single line that still lets you read it, and make a note as to what the error was.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "GLA_005",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Include Sufficient Context and Annotation",
+    "rubric_category": "INT",
+    "core_recommendation": "Include headings, labels, captions, titles and units that help explain recorded information.",
+    "why_it_matters": "Contextual information allows readers to understand measurements, observations and results correctly.",
+    "supporting_concepts": [
+      "headings",
+      "units",
+      "captions",
+      "annotation",
+      "clarity"
+    ],
+    "evidence": "a lab notebook should contain enough detail (headings, figure captions, table titles, units etc) to make the contents understandable years later.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "GLA_006",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Record Observations Exactly as Observed",
+    "rubric_category": "TRA",
+    "core_recommendation": "Record observations and results exactly as they occur rather than altering them to fit expectations.",
+    "why_it_matters": "Accurate observations are essential for scientific integrity and reliable interpretation of results.",
+    "supporting_concepts": [
+      "honesty",
+      "observations",
+      "transparency",
+      "objectivity"
+    ],
+    "evidence": "a lab notebook is a record of what you see and do. Don’t embellish it.",
+    "importance": "Core",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "GLA_007",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Retain Unexpected or Contradictory Data",
+    "rubric_category": "ORD",
+    "core_recommendation": "Retain data points that appear incorrect, unexpected, or inconsistent with theory.",
+    "why_it_matters": "Unexpected observations may become important during later analysis and can reveal experimental or scientific insights.",
+    "supporting_concepts": [
+      "raw data",
+      "outliers",
+      "negative results",
+      "unexpected findings"
+    ],
+    "evidence": "Don’t throw away “bad” points and things which don’t appear to agree with theory at the time. The critical information may not become apparent until much later in the process.",
+    "importance": "Core",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "GLA_008",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Record Deviations From Standard Protocols",
+    "rubric_category": "REP",
+    "core_recommendation": "Document any departures from referenced protocols or standard operating procedures.",
+    "why_it_matters": "Experimental deviations can significantly influence outcomes and must be known to reproduce results accurately.",
+    "supporting_concepts": [
+      "protocol deviations",
+      "SOPs",
+      "reproducibility",
+      "experimental methods"
+    ],
+    "evidence": "The lab notebook is the place to record any deviations you made from the standard protocol.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "GLA_009",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Use Unambiguous Dates",
+    "rubric_category": "EID",
+    "core_recommendation": "Record experiment dates in a format that cannot be misinterpreted.",
+    "why_it_matters": "Unambiguous dates support accurate chronology and reduce confusion when reviewing records.",
+    "supporting_concepts": [
+      "dates",
+      "chronology",
+      "identification",
+      "organization"
+    ],
+    "evidence": "it is useful to record the date in such a way that day and month are disambiguated eg 18Mar2020.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Recall",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "GLA_010",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Assign Unique Experiment Identifiers",
+    "rubric_category": "EID",
+    "core_recommendation": "Give each experiment a unique title or identifier.",
+    "why_it_matters": "Unique identifiers support organization, retrieval and linking of experimental records.",
+    "supporting_concepts": [
+      "experiment ID",
+      "naming",
+      "tracking",
+      "organization"
+    ],
+    "evidence": "each experiment should have a short title or experiment number which is unique to that experiment.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "GLA_011",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "State the Purpose of the Experiment",
+    "rubric_category": "CON",
+    "core_recommendation": "Include a brief statement describing the purpose or hypothesis of the experiment.",
+    "why_it_matters": "Documenting intent provides context for interpreting procedures, observations and conclusions.",
+    "supporting_concepts": [
+      "hypothesis",
+      "objective",
+      "purpose",
+      "context"
+    ],
+    "evidence": "Hypothesis – a brief statement of the purpose of the experiment.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "GLA_012",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Record Planned Experimental Methods",
+    "rubric_category": "REP",
+    "core_recommendation": "Document how the experiment is intended to be performed, including protocols, materials and calculations.",
+    "why_it_matters": "The planned methodology provides the basis for reproducing and evaluating experimental work.",
+    "supporting_concepts": [
+      "methods",
+      "protocols",
+      "materials",
+      "calculations",
+      "equipment"
+    ],
+    "evidence": "Details – this is where you record how you plan to do the experiment - protocols, reagents, materials, calculations and equipment.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "GLA_013",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Record Actual Experimental Observations",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record what actually happened during the experiment, including deviations from the plan.",
+    "why_it_matters": "Experimental records must capture reality rather than intended actions to support interpretation and troubleshooting.",
+    "supporting_concepts": [
+      "observations",
+      "deviations",
+      "actual outcomes",
+      "execution"
+    ],
+    "evidence": "Observations – this is where you record what actually happened.",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "GLA_014",
+    "source_id": "Glasgow_LabNotebook",
+    "source_title": "Keeping a Laboratory Notebook",
+    "institution": "University of Glasgow",
+    "chunk_title": "Record Raw Experimental Data",
+    "rubric_category": "ORD",
+    "core_recommendation": "Include raw experimental data or references to where the raw data are stored.",
+    "why_it_matters": "Raw data support validation, reanalysis and transparency.",
+    "supporting_concepts": [
+      "raw data",
+      "data files",
+      "observations",
+      "evidence"
+    ],
+    "evidence": "raw experimental data (either actual data written or taped into the notebook, or a reference to the digital data file).",
+    "importance": "Core",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  }
+]

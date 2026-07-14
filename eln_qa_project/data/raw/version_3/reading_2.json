@@ -1,0 +1,290 @@
+[
+  {
+    "chunk_id": "READ_016",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Cross-Reference Continued Experiments",
+    "rubric_category": "TRC",
+    "core_recommendation": "Cross-reference entries when experiments continue on additional pages.",
+    "why_it_matters": "Cross-references make it easier to follow the complete history of an experiment.",
+    "supporting_concepts": [
+      "cross-referencing",
+      "continuation",
+      "traceability"
+    ],
+    "evidence": "remember to write on the bottom outside corner ‘continued on page ….’ and indicate the page.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "READ_017",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Experiment Titles",
+    "rubric_category": "EID",
+    "core_recommendation": "Record the title of each experiment.",
+    "why_it_matters": "Titles help identify and organize experimental records.",
+    "supporting_concepts": [
+      "title",
+      "experiment identification",
+      "organization"
+    ],
+    "evidence": "Write the title and purpose of the experiment",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_018",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Experiment Purpose",
+    "rubric_category": "CON",
+    "core_recommendation": "Record the purpose of each experiment.",
+    "why_it_matters": "Purpose provides context for interpreting methods and results.",
+    "supporting_concepts": [
+      "purpose",
+      "objective",
+      "context"
+    ],
+    "evidence": "Write the title and purpose of the experiment",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "READ_019",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Correct Mistakes Transparently",
+    "rubric_category": "TRA",
+    "core_recommendation": "Correct mistakes by crossing them out while keeping them readable.",
+    "why_it_matters": "Transparent corrections preserve the original record while allowing errors to be fixed.",
+    "supporting_concepts": [
+      "error correction",
+      "audit trail",
+      "transparency"
+    ],
+    "evidence": "If you make a mistake, simply cross it out (but it should be still readable) and write the correct word next to it.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "READ_020",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Include Machine-Generated Results",
+    "rubric_category": "TRC",
+    "core_recommendation": "Include machine-generated results in the laboratory record when available.",
+    "why_it_matters": "Including generated outputs preserves evidence supporting conclusions.",
+    "supporting_concepts": [
+      "instrument output",
+      "results",
+      "evidence"
+    ],
+    "evidence": "If while developing your lab-work you are using a specific apparatus that can print the results, you should stick it into your lab-book.",
+    "llm_assessability": "Partial",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_021",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Databases and Search Engines Used",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record the databases and search engines used during the project.",
+    "why_it_matters": "Documenting information sources supports reproducibility of searches.",
+    "supporting_concepts": [
+      "databases",
+      "search engines",
+      "information sources"
+    ],
+    "evidence": "Search engines/databases used",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_022",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Search Keywords",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record keywords used during information gathering.",
+    "why_it_matters": "Keywords allow searches to be repeated and verified.",
+    "supporting_concepts": [
+      "keywords",
+      "search strategy",
+      "traceability"
+    ],
+    "evidence": "Keywords used",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_023",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record References Found",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record references found during the project.",
+    "why_it_matters": "References provide provenance for information and ideas used in the work.",
+    "supporting_concepts": [
+      "references",
+      "sources",
+      "literature"
+    ],
+    "evidence": "References found",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_024",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Summarize References",
+    "rubric_category": "ANL",
+    "core_recommendation": "Record summaries of the main points from references.",
+    "why_it_matters": "Summaries capture the relevance of sources without requiring rereading.",
+    "supporting_concepts": [
+      "literature summaries",
+      "analysis",
+      "review"
+    ],
+    "evidence": "Summaries of the main points from references",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "READ_025",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Useful Websites",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record useful websites consulted during the project.",
+    "why_it_matters": "Website records support information provenance and future retrieval.",
+    "supporting_concepts": [
+      "websites",
+      "sources",
+      "traceability"
+    ],
+    "evidence": "Useful websites found",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_026",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Tables and Graphs",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record tables and graphs used or found during the project.",
+    "why_it_matters": "Tables and graphs often provide important evidence supporting conclusions.",
+    "supporting_concepts": [
+      "tables",
+      "graphs",
+      "evidence"
+    ],
+    "evidence": "Tables and graphs found",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Missing Information"
+    ]
+  },
+  {
+    "chunk_id": "READ_027",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Processed Raw Data",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record processed raw data.",
+    "why_it_matters": "Processed data provide a bridge between raw measurements and conclusions.",
+    "supporting_concepts": [
+      "processed data",
+      "analysis",
+      "results"
+    ],
+    "evidence": "Raw data processed",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  },
+  {
+    "chunk_id": "READ_028",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Outstanding Tasks",
+    "rubric_category": "ORG",
+    "core_recommendation": "Record key tasks that need to be completed.",
+    "why_it_matters": "Task tracking helps manage project progress and priorities.",
+    "supporting_concepts": [
+      "tasks",
+      "planning",
+      "project management"
+    ],
+    "evidence": "Key tasks to complete",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Evaluation",
+      "Scenario"
+    ]
+  },
+  {
+    "chunk_id": "READ_029",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Information Sources",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record facts and figures together with their source.",
+    "why_it_matters": "Source attribution allows information to be verified and revisited.",
+    "supporting_concepts": [
+      "facts",
+      "figures",
+      "source attribution"
+    ],
+    "evidence": "Facts and figures, along with where the information was obtained from",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation",
+      "Reasoning"
+    ]
+  },
+  {
+    "chunk_id": "READ_030",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Task Guidance",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record guidance used to complete specific tasks.",
+    "why_it_matters": "Documenting guidance provides traceability for project decisions and methods.",
+    "supporting_concepts": [
+      "guidance",
+      "procedures",
+      "traceability"
+    ],
+    "evidence": "Guidance on how to complete specific tasks",
+    "llm_assessability": "Yes",
+    "suggested_question_types": [
+      "Missing Information",
+      "Evaluation"
+    ]
+  }
+]
