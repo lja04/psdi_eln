@@ -1,0 +1,317 @@
+[
+    {
+      "chunk_id": "NEWC_001",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Maintain Clear Accurate and Complete Records",
+      "rubric_category": "Document Completeness",
+      "core_recommendation": "Maintain clear, accurate and complete research records.",
+      "why_it_matters": "Complete and accurate records preserve the evidence needed to understand, verify and reuse research work.",
+      "supporting_concepts": [
+        "completeness",
+        "accuracy",
+        "research records"
+      ],
+      "evidence": "retain clear, accurate and complete records of all research",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Missing Information",
+        "Reasoning"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_002",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Provide Sufficient Detail for Understanding",
+      "rubric_category": "Interpretability",
+      "core_recommendation": "Record sufficient detail so that knowledgeable readers can understand what was done.",
+      "why_it_matters": "Research records should remain understandable to others beyond the original researcher.",
+      "supporting_concepts": [
+        "detail",
+        "interpretability",
+        "understanding"
+      ],
+      "evidence": "The laboratory notebook provides a record with sufficient detail to enable anyone with a certain level of expertise to be able to understand what was done.",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Scenario",
+        "Reasoning"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_003",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Provide Sufficient Detail for Reproduction",
+      "rubric_category": "Reproducibility",
+      "core_recommendation": "Record enough information for experiments to be independently reproduced.",
+      "why_it_matters": "Reproducibility is a core purpose of scientific documentation.",
+      "supporting_concepts": [
+        "reproducibility",
+        "replication",
+        "experimental records"
+      ],
+      "evidence": "There should be enough information included so that experiments can be independently reproduced based on the information recorded.",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Scenario",
+        "Reasoning"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_004",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Date Entry Pages",
+      "rubric_category": "Experimental Identification",
+      "core_recommendation": "Record the date on every entry page.",
+      "why_it_matters": "Dates establish chronology and support tracking of research activities.",
+      "supporting_concepts": [
+        "dates",
+        "chronology",
+        "record keeping"
+      ],
+      "evidence": "Record the date on every entry page",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Missing Information",
+        "Evaluation"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_005",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Record New Ideas and Experimental Plans",
+      "rubric_category": "Context",
+      "core_recommendation": "Record new ideas and plans for experiments.",
+      "why_it_matters": "Ideas and plans provide context for the development of research activities.",
+      "supporting_concepts": [
+        "ideas",
+        "plans",
+        "experimental planning"
+      ],
+      "evidence": "Include notes such as new ideas and plans for experiments",
+      "importance": "Supporting",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Missing Information",
+        "Scenario",
+        "Evaluation"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_006",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Record the Purpose of Each Experiment",
+      "rubric_category": "Context",
+      "core_recommendation": "Include the purpose of each experiment.",
+      "why_it_matters": "Purpose provides context for interpreting methods, results and conclusions.",
+      "supporting_concepts": [
+        "purpose",
+        "objective",
+        "context"
+      ],
+      "evidence": "Include the purpose of each experiment",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Missing Information",
+        "Evaluation",
+        "Scenario"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_007",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Record Work While Performing the Experiment",
+      "rubric_category": "Observations & Raw Data",
+      "core_recommendation": "Complete notebook entries while the experiment is being carried out.",
+      "why_it_matters": "Real-time recording reduces omissions and improves accuracy.",
+      "supporting_concepts": [
+        "real-time recording",
+        "documentation",
+        "experimental work"
+      ],
+      "evidence": "Be completed as the experiment is carried out",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Scenario"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_008",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Record Results Immediately",
+      "rubric_category": "Observations & Raw Data",
+      "core_recommendation": "Enter results immediately when obtained.",
+      "why_it_matters": "Immediate entry reduces errors caused by memory or delays.",
+      "supporting_concepts": [
+        "results",
+        "real-time recording",
+        "data integrity"
+      ],
+      "evidence": "Results are to be entered immediately as obtained",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Scenario"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_009",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Define Non-Standard Terms and Abbreviations",
+      "rubric_category": "Interpretability",
+      "core_recommendation": "Define non-standard terms and abbreviations.",
+      "why_it_matters": "Definitions reduce ambiguity and improve readability.",
+      "supporting_concepts": [
+        "abbreviations",
+        "definitions",
+        "clarity"
+      ],
+      "evidence": "Include definitions for non-standard terms and abbreviations",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Missing Information",
+        "Evaluation"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_010",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Record Related Data Promptly",
+      "rubric_category": "Traceability",
+      "core_recommendation": "Enter data generated by other researchers as soon as it is received.",
+      "why_it_matters": "Prompt recording preserves provenance and continuity of research records.",
+      "supporting_concepts": [
+        "collaboration",
+        "data provenance",
+        "traceability"
+      ],
+      "evidence": "For related work carried out by another person, the data must be entered in notebook as soon as received",
+      "importance": "Supporting",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Scenario"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_011",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Include Non-Text Experimental Outputs",
+      "rubric_category": "Traceability",
+      "core_recommendation": "Record photographs, graphs and other non-easily recordable data within the research record.",
+      "why_it_matters": "Supporting outputs often contain important experimental evidence.",
+      "supporting_concepts": [
+        "graphs",
+        "photographs",
+        "supporting data"
+      ],
+      "evidence": "Include photographs, graphs and other non-easily recordable data",
+      "importance": "Supporting",
+      "llm_assessability": "Partial",
+      "suggested_question_types": [
+        "Missing Information",
+        "Evaluation"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_012",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Do Not Erase Incorrect Entries",
+      "rubric_category": "Transparency",
+      "core_recommendation": "Do not erase incorrect entries.",
+      "why_it_matters": "Maintaining the original record preserves transparency and auditability.",
+      "supporting_concepts": [
+        "audit trail",
+        "record integrity",
+        "errors"
+      ],
+      "evidence": "Have incorrect entries erased. These instead should be struck through with a single line",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Reasoning",
+        "Scenario"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_013",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Correct Errors with a Single Strike-Through",
+      "rubric_category": "Transparency",
+      "core_recommendation": "Correct errors by striking through them with a single line.",
+      "why_it_matters": "Single-line corrections preserve readability of the original content.",
+      "supporting_concepts": [
+        "corrections",
+        "error handling",
+        "audit trail"
+      ],
+      "evidence": "These instead should be struck through with a single line",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Scenario"
+      ]
+    },
+    {
+      "chunk_id": "NEWC_014",
+      "source_id": "Newcastle_LabNotebook",
+      "source_title": "University of Newcastle Laboratory Notebook Guidelines",
+      "institution": "University of Newcastle",
+      "chunk_title": "Explain and Cross-Reference Corrections",
+      "rubric_category": "Transparency",
+      "core_recommendation": "Document the reason for corrections and link them to the original error.",
+      "why_it_matters": "Documented corrections help readers understand changes and preserve record integrity.",
+      "supporting_concepts": [
+        "cross-references",
+        "corrections",
+        "transparency"
+      ],
+      "evidence": "the correction should be made on the current page with a reference back to the page containing the error and the reason for the correction",
+      "importance": "Core",
+      "llm_assessability": "Yes",
+      "suggested_question_types": [
+        "Evaluation",
+        "Reasoning",
+        "Scenario"
+      ]
+    }
+  ]
