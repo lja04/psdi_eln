@@ -5,7 +5,7 @@ This directory contains the original versions of the dataset at each major prepr
 ## Dataset Versions
 
 ### Version 1
-**Description:** Initial dataset generated using GitHub Copilot.
+**Description:** Initial dataset generated using Copilot.
 
 - Original chunked JSON files.
 - Automatically generated structure.
