@@ -2,7 +2,7 @@
 Name: json_file_test_ollama_v2.py
 Date: 20th July 2026
 Author: Leo Arogundade
-Description: 
+Description: Generates laboratory notebook assessment questions from a JSON guidance chunk using an Ollama model.
 '''
 
 # Import Python's built-in JSON module.

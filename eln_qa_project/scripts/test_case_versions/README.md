@@ -1,6 +1,6 @@
 # Q&A Generation Script Versions
 
-This folder contains five versions of the Ollama Q&A generation script.
+This folder contains five test versions of the Ollama Q&A generation script.
 
 ## Version changes
 
