@@ -7,7 +7,7 @@
     "why_it_matters": "Real-time recording reduces omissions and improves the accuracy of experimental records.",
     "supporting_concepts": "real-time recording; data capture; laboratory practice",
     "evidence": "A lab notebook is intended to provide a record of experiments as they are done and should be completed in the laboratory. The lab notebook is not to be written up later.",
-    "llm_assessability": "Yes",
+    "llm_assessability": "Partial",
     "suggested_question_types": "Evaluation; Missing Information; Scenario",
     "source_tier": "B"
   }

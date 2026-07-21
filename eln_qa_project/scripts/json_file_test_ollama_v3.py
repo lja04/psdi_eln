@@ -1,0 +1,943 @@
+# Import Python's built-in JSON tools.
+import json
+
+# Import Python's built-in HTTP request tools.
+import urllib.error
+import urllib.request
+
+# Import the current date for generation metadata.
+from datetime import date
+
+# Import Path for working with file paths.
+from pathlib import Path
+
+
+# ============================================================
+# CONFIGURATION
+# ============================================================
+
+# Ollama model used to generate the questions.
+MODEL = "qwen3:4b"
+
+# Version labels for tracking which prompt and schema produced the output.
+PROMPT_VERSION = "2.1"
+SCHEMA_VERSION = "2.1"
+
+# Ollama API address.
+OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
+
+# Folder containing this Python script.
+SCRIPT_DIR = Path(__file__).resolve().parent
+
+# Input chunk file.
+INPUT_FILE = SCRIPT_DIR / "ABER_001.json"
+
+# Output file.
+OUTPUT_FILE = SCRIPT_DIR / "ABER_001_QAs_v4.json"
+
+# Generation settings.
+TEMPERATURE = 0.4
+SEED = 42
+NUM_CTX = 16384
+NUM_PREDICT = 12000
+
+
+# ============================================================
+# OUTPUT SCHEMA
+# ============================================================
+
+# This schema controls the JSON structure returned by Ollama.
+#
+# The model must return:
+# - one assessment criterion;
+# - one core assessment question;
+# - six suitable question families;
+# - 30 wording variants per family;
+# - shared assessment guidance;
+# - improvement guidance.
+
+output_schema = {
+    "type": "object",
+    "properties": {
+        "chunk_id": {
+            "type": "string"
+        },
+        "source_id": {
+            "type": "string"
+        },
+        "rubric_category": {
+            "type": "string"
+        },
+        "llm_assessability": {
+            "type": "string",
+            "enum": [
+                "Yes",
+                "Partial"
+            ]
+        },
+        "generation_status": {
+            "type": "string",
+            "enum": [
+                "generated"
+            ]
+        },
+        "assessment_criterion": {
+            "type": "string"
+        },
+        "core_assessment_question": {
+            "type": "string"
+        },
+        "question_groups": {
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 6,
+            "items": {
+                "type": "object",
+                "properties": {
+                    "question_family": {
+                        "type": "string",
+                        "enum": [
+                            "Presence",
+                            "Completeness",
+                            "Clarity",
+                            "Evaluation",
+                            "Missing Information",
+                            "Improvement",
+                            "Evidence",
+                            "Uncertainty",
+                            "Chronology",
+                            "Traceability",
+                            "Reproducibility",
+                            "Consistency",
+                            "Specificity",
+                            "Identification",
+                            "Transparency",
+                            "Procedure",
+                            "Data Quality",
+                            "Interpretability"
+                        ]
+                    },
+                    "family_purpose": {
+                        "type": "string"
+                    },
+                    "core_family_question": {
+                        "type": "string"
+                    },
+                    "wording_variants": {
+                        "type": "array",
+                        "minItems": 30,
+                        "maxItems": 30,
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "required": [
+                    "question_family",
+                    "family_purpose",
+                    "core_family_question",
+                    "wording_variants"
+                ],
+                "additionalProperties": False
+            }
+        },
+        "assessment_guidance": {
+            "type": "object",
+            "properties": {
+                "satisfactory": {
+                    "type": "string"
+                },
+                "partially_satisfactory": {
+                    "type": "string"
+                },
+                "deficient": {
+                    "type": "string"
+                },
+                "not_assessable": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "satisfactory",
+                "partially_satisfactory",
+                "deficient",
+                "not_assessable"
+            ],
+            "additionalProperties": False
+        },
+        "assessment_limitation": {
+            "type": "string"
+        },
+        "why_it_matters": {
+            "type": "string"
+        },
+        "improvement_guidance": {
+            "type": "object",
+            "properties": {
+                "for_partial": {
+                    "type": "string"
+                },
+                "for_deficient": {
+                    "type": "string"
+                },
+                "for_not_assessable": {
+                    "type": "string"
+                }
+            },
+            "required": [
+                "for_partial",
+                "for_deficient",
+                "for_not_assessable"
+            ],
+            "additionalProperties": False
+        },
+        "source_evidence": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "chunk_id",
+        "source_id",
+        "rubric_category",
+        "llm_assessability",
+        "generation_status",
+        "assessment_criterion",
+        "core_assessment_question",
+        "question_groups",
+        "assessment_guidance",
+        "assessment_limitation",
+        "why_it_matters",
+        "improvement_guidance",
+        "source_evidence"
+    ],
+    "additionalProperties": False
+}
+
+
+# ============================================================
+# LOAD THE INPUT CHUNK
+# ============================================================
+
+# Check that the input file exists before trying to open it.
+if not INPUT_FILE.exists():
+    raise FileNotFoundError(
+        f"Input file was not found: {INPUT_FILE}"
+    )
+
+
+# Read the JSON chunk into a Python dictionary.
+with INPUT_FILE.open("r", encoding="utf-8") as file:
+    chunk = json.load(file)
+
+
+# Check that the fields needed by the script are present.
+required_chunk_fields = [
+    "chunk_id",
+    "source_id",
+    "rubric_category",
+    "core_recommendation",
+    "why_it_matters",
+    "evidence",
+    "llm_assessability"
+]
+
+missing_chunk_fields = [
+    field
+    for field in required_chunk_fields
+    if field not in chunk
+]
+
+if missing_chunk_fields:
+    raise ValueError(
+        "The input chunk is missing these fields: "
+        f"{missing_chunk_fields}"
+    )
+
+
+# Chunks marked No should not be sent to Ollama.
+#
+# The current schema requires six question groups, so No chunks are
+# skipped before generation rather than forcing unsuitable questions.
+if chunk["llm_assessability"] == "No":
+    print(
+        f"Skipping {chunk['chunk_id']}: "
+        "llm_assessability is No."
+    )
+    raise SystemExit
+
+
+# Only Yes and Partial chunks should reach this point.
+if chunk["llm_assessability"] not in ["Yes", "Partial"]:
+    raise ValueError(
+        "llm_assessability must be Yes, Partial, or No."
+    )
+
+
+# Convert the chunk into formatted JSON text for the prompt.
+chunk_text = json.dumps(
+    chunk,
+    indent=2,
+    ensure_ascii=False
+)
+
+
+# ============================================================
+# BUILD THE PROMPT
+# ============================================================
+
+prompt = f"""
+You are helping to build a dataset for an AI assistant that assesses the
+quality of scientific laboratory notebook entries.
+
+You will receive one guidance chunk describing a principle of good scientific
+record keeping.
+
+Your task is to convert that guidance into:
+
+1. One concise assessment criterion.
+2. One core assessment question.
+3. Exactly six suitable question families.
+4. Exactly 30 wording variants for each family.
+5. Shared assessment guidance.
+6. Constructive improvement guidance.
+
+PURPOSE OF THE QUESTIONS:
+
+The questions will eventually be applied to actual scientific laboratory
+notebook entries.
+
+The questions must therefore inspect the quality of an experimental record.
+
+Do not generate general knowledge or source-recall questions such as:
+
+- "What does the source recommend?"
+- "Why is this laboratory practice important?"
+- "What is the purpose of a laboratory notebook?"
+
+Generate assessment questions such as:
+
+- "Does the entry clearly state the experimental objective?"
+- "Are all measurements accompanied by suitable units?"
+- "What information is missing from the recorded method?"
+- "Can the timing of recording be determined from the available evidence?"
+
+QUESTION FAMILY SELECTION:
+
+Choose exactly six question families that best fit the supplied guidance
+chunk.
+
+Select the families from this allowed list:
+
+- Presence
+- Completeness
+- Clarity
+- Evaluation
+- Missing Information
+- Improvement
+- Evidence
+- Uncertainty
+- Chronology
+- Traceability
+- Reproducibility
+- Consistency
+- Specificity
+- Identification
+- Transparency
+- Procedure
+- Data Quality
+- Interpretability
+
+Do not automatically use the same six families for every chunk.
+
+Each selected family must assess a meaningfully different aspect of the
+criterion.
+
+Do not select a family if it would create an artificial, irrelevant or
+unsupported question.
+
+Examples:
+
+- A criterion about dates may use Presence, Completeness, Clarity,
+  Chronology, Traceability and Improvement.
+
+- A criterion about real-time recording may use Evidence, Chronology,
+  Uncertainty, Evaluation, Transparency and Improvement.
+
+- A criterion about an experimental plan may use Presence, Completeness,
+  Clarity, Reproducibility, Procedure and Missing Information.
+
+The six selected family names must be unique.
+
+VISIBLE-EVIDENCE RULES:
+
+Questions must assess information or evidence that could be visible in the
+experimental record supplied to the final assistant.
+
+Do not assume that the final notebook text automatically reveals:
+
+- when it was written;
+- where it was written;
+- whether the author was honest;
+- whether the author relied on memory;
+- whether data were first written somewhere else;
+- whether hidden edits were made;
+- whether the recorded procedure was actually followed.
+
+Where these matters cannot be established directly, ask whether the available
+record provides evidence or whether the issue can be assessed.
+
+Do not treat absence of evidence as proof that poor practice occurred.
+
+The correct assessment may be that the available information is insufficient.
+
+EVIDENCE-BASED LANGUAGE:
+
+Prefer wording such as:
+
+- provides evidence;
+- indicates;
+- suggests;
+- supports the conclusion;
+- allows assessment;
+- makes it possible to determine;
+- can be determined from the available record.
+
+Avoid wording such as:
+
+- proves;
+- guarantees;
+- definitively confirms;
+- definitively verifies.
+
+Only use definitive wording when the supplied criterion can genuinely be
+judged directly from visible notebook content.
+
+NO UNSUPPORTED REQUIREMENTS:
+
+Do not introduce a new mandatory requirement unless it appears in, or is
+clearly supported by, the supplied guidance chunk.
+
+Do not automatically require:
+
+- timestamps;
+- signatures;
+- version history;
+- instrument identifiers;
+- sample identifiers;
+- units;
+- raw data;
+- dates;
+- exact times.
+
+Only require these when the supplied chunk supports them.
+
+A possible form of evidence must not be presented as a mandatory requirement.
+
+WORDING VARIATION:
+
+For each selected question family, create exactly 30 wording variants.
+
+Within each group of 30, include a mixture of:
+
+- direct assessment checks;
+- open-ended assessment questions;
+- evidence-seeking questions;
+- questions that permit an uncertain or not-assessable outcome;
+- constructive or user-facing questions.
+
+The 30 variants must remain connected to the same family criterion.
+
+However, they must not merely swap one or two words.
+
+Vary:
+
+- sentence structure;
+- vocabulary;
+- level of formality;
+- directness;
+- open and closed question forms;
+- whether the question asks for evidence, judgement or uncertainty.
+
+Avoid exact duplicates and near-identical formulations.
+
+Do not create hypothetical notebook examples.
+
+Do not answer the questions as though a specific notebook entry has already
+been provided.
+
+ASSESSABILITY RULES:
+
+If llm_assessability is "Yes":
+
+- Generate six suitable question families.
+- Phrase questions as direct assessments of visible notebook content.
+- Set assessment_limitation to an empty string.
+
+If llm_assessability is "Partial":
+
+- Generate six suitable question families.
+- Include questions about visible evidence and uncertainty.
+- Do not imply that the criterion can always be judged from notebook text.
+- Fill assessment_limitation with a clear explanation of what cannot be
+  reliably determined.
+
+ASSESSMENT GUIDANCE RULES:
+
+Create one shared assessment_guidance object.
+
+It must distinguish clearly between:
+
+satisfactory:
+Visible evidence shows that the criterion has been met.
+
+partially_satisfactory:
+Some relevant evidence is present, but the criterion is incomplete, unclear
+or only partly met.
+
+deficient:
+Visible evidence shows that the criterion has not been met.
+
+not_assessable:
+The available record does not contain enough evidence to make a reliable
+judgement.
+
+Do not classify an entry as deficient merely because a short extract does not
+contain the relevant section.
+
+When the criterion concerns hidden behaviour or timing, a deficient judgement
+must require explicit visible evidence of the problem.
+
+IMPROVEMENT GUIDANCE:
+
+Create three concise improvement responses:
+
+for_partial:
+State what should be clarified or completed when the criterion is partly met.
+
+for_deficient:
+State what the author should do when visible evidence shows that the criterion
+was not met.
+
+for_not_assessable:
+State what additional evidence or context would make assessment possible.
+
+Do not invent a new mandatory requirement unsupported by the source.
+
+The guidance must be constructive and must not rewrite the entire notebook
+entry.
+
+GROUNDING RULES:
+
+Base every generated field only on the supplied guidance chunk.
+
+Preserve these fields exactly:
+
+- chunk_id;
+- source_id;
+- rubric_category;
+- llm_assessability.
+
+Use core_recommendation as the main source of the assessment criterion.
+
+Use why_it_matters to create the significance statement.
+
+Copy the supplied evidence into source_evidence.
+
+Do not add unrelated laboratory notebook requirements.
+
+Do not invent factual or scientific details.
+
+Do not accuse a researcher of dishonesty, misconduct or poor practice unless
+this could be established directly from visible evidence.
+
+OUTPUT REQUIREMENTS:
+
+Return only valid JSON.
+
+Use exactly this structure:
+
+{{
+  "chunk_id": "original chunk ID",
+  "source_id": "original source ID",
+  "rubric_category": "original rubric category",
+  "llm_assessability": "Yes or Partial",
+  "generation_status": "generated",
+  "assessment_criterion": "one concise criterion",
+  "core_assessment_question": "one main inspection question",
+  "question_groups": [
+    {{
+      "question_family": "one allowed family",
+      "family_purpose": "what this family assesses",
+      "core_family_question": "the underlying family question",
+      "wording_variants": [
+        "question wording 1",
+        "question wording 2"
+      ]
+    }}
+  ],
+  "assessment_guidance": {{
+    "satisfactory": "guidance",
+    "partially_satisfactory": "guidance",
+    "deficient": "guidance",
+    "not_assessable": "guidance"
+  }},
+  "assessment_limitation": "limitation or an empty string",
+  "why_it_matters": "significance derived from the chunk",
+  "improvement_guidance": {{
+    "for_partial": "guidance",
+    "for_deficient": "guidance",
+    "for_not_assessable": "guidance"
+  }},
+  "source_evidence": "original supporting evidence"
+}}
+
+Before returning the result, check internally that:
+
+- exactly six question groups are present;
+- the six family names are unique;
+- every group contains exactly 30 questions;
+- every variant is phrased as a question;
+- no exact duplicate questions are present;
+- the questions assess an experimental record;
+- the questions remain grounded in the supplied chunk;
+- no unsupported requirements have been introduced.
+
+GUIDANCE CHUNK:
+
+{chunk_text}
+"""
+
+
+# ============================================================
+# BUILD THE OLLAMA REQUEST
+# ============================================================
+
+payload = {
+    "model": MODEL,
+    "messages": [
+        {
+            "role": "user",
+            "content": prompt
+        }
+    ],
+    "stream": False,
+    "think": False,
+    "format": output_schema,
+    "options": {
+        "temperature": TEMPERATURE,
+        "seed": SEED,
+        "num_ctx": NUM_CTX,
+        "num_predict": NUM_PREDICT
+    }
+}
+
+
+# Convert the request data into JSON bytes.
+payload_bytes = json.dumps(payload).encode("utf-8")
+
+
+# Create the HTTP request.
+request = urllib.request.Request(
+    url=OLLAMA_URL,
+    data=payload_bytes,
+    headers={
+        "Content-Type": "application/json"
+    },
+    method="POST"
+)
+
+
+# ============================================================
+# SEND THE REQUEST
+# ============================================================
+
+print(f"Generating assessment questions for {chunk['chunk_id']}...")
+print(f"Model: {MODEL}")
+print("This may take several minutes.")
+
+
+try:
+    with urllib.request.urlopen(
+        request,
+        timeout=1800
+    ) as response:
+        response_bytes = response.read()
+
+except urllib.error.HTTPError as error:
+    error_body = error.read().decode(
+        "utf-8",
+        errors="replace"
+    )
+
+    raise RuntimeError(
+        f"Ollama returned HTTP error {error.code}:\n"
+        f"{error_body}"
+    ) from error
+
+except urllib.error.URLError as error:
+    raise RuntimeError(
+        "Could not connect to Ollama. "
+        "Make sure 'ollama serve' is running."
+    ) from error
+
+
+# Convert the Ollama API response into a Python dictionary.
+response_text = response_bytes.decode("utf-8")
+api_result = json.loads(response_text)
+
+
+# Check that Ollama returned a message.
+if "message" not in api_result:
+    raise ValueError(
+        "Ollama response does not contain a message field."
+    )
+
+
+# Extract the model's JSON response text.
+model_output_text = api_result["message"]["content"]
+
+
+# Convert the model output into a Python dictionary.
+try:
+    generated_qas = json.loads(model_output_text)
+
+except json.JSONDecodeError as error:
+    print("The model did not return valid JSON.")
+    print("Raw model output:")
+    print(model_output_text)
+
+    raise ValueError(
+        "Unable to decode the model output as JSON."
+    ) from error
+
+
+# ============================================================
+# VALIDATE THE GENERATED OUTPUT
+# ============================================================
+
+required_output_fields = [
+    "chunk_id",
+    "source_id",
+    "rubric_category",
+    "llm_assessability",
+    "generation_status",
+    "assessment_criterion",
+    "core_assessment_question",
+    "question_groups",
+    "assessment_guidance",
+    "assessment_limitation",
+    "why_it_matters",
+    "improvement_guidance",
+    "source_evidence"
+]
+
+
+# Find missing top-level fields.
+missing_output_fields = [
+    field
+    for field in required_output_fields
+    if field not in generated_qas
+]
+
+if missing_output_fields:
+    raise ValueError(
+        "The generated output is missing these fields: "
+        f"{missing_output_fields}"
+    )
+
+
+# Check that the provenance fields match the input chunk.
+if generated_qas["chunk_id"] != chunk["chunk_id"]:
+    raise ValueError(
+        "Returned chunk_id does not match the input chunk."
+    )
+
+if generated_qas["source_id"] != chunk["source_id"]:
+    raise ValueError(
+        "Returned source_id does not match the input chunk."
+    )
+
+if generated_qas["rubric_category"] != chunk["rubric_category"]:
+    raise ValueError(
+        "Returned rubric_category does not match the input chunk."
+    )
+
+if (
+    generated_qas["llm_assessability"]
+    != chunk["llm_assessability"]
+):
+    raise ValueError(
+        "Returned llm_assessability does not match the input chunk."
+    )
+
+
+# Retrieve the generated question groups.
+question_groups = generated_qas["question_groups"]
+
+
+# Check that exactly six groups were returned.
+if len(question_groups) != 6:
+    raise ValueError(
+        f"Expected 6 question groups, "
+        f"but received {len(question_groups)}."
+    )
+
+
+# Collect all family names.
+family_names = [
+    group["question_family"]
+    for group in question_groups
+]
+
+
+# Check that the six family names are unique.
+if len(family_names) != len(set(family_names)):
+    raise ValueError(
+        "Duplicate question families were returned."
+    )
+
+
+# Check that every family contains exactly 30 variants.
+for group in question_groups:
+    family = group["question_family"]
+    variants = group["wording_variants"]
+
+    if len(variants) != 30:
+        raise ValueError(
+            f"{family} contains {len(variants)} "
+            "questions instead of 30."
+        )
+
+
+# ============================================================
+# REMOVE EXACT DUPLICATE QUESTIONS
+# ============================================================
+
+# Keep track of questions already encountered.
+seen_questions = set()
+
+# Count how many exact duplicates are removed.
+duplicates_removed = 0
+
+# Process every question family separately.
+for group in question_groups:
+    unique_variants = []
+
+    for question in group["wording_variants"]:
+        # Normalise the question so differences in capitalisation and
+        # surrounding spaces do not prevent duplicate detection.
+        normalised_question = question.strip().lower()
+
+        # Skip the question if an identical version has already appeared.
+        if normalised_question in seen_questions:
+            duplicates_removed += 1
+            continue
+
+        # Record the question as seen and keep the original wording.
+        seen_questions.add(normalised_question)
+        unique_variants.append(question)
+
+    # Replace the original variants with the deduplicated list.
+    group["wording_variants"] = unique_variants
+
+
+# Report how many exact duplicates were removed.
+print(f"Exact duplicate questions removed: {duplicates_removed}")
+
+# Count how many unique questions remain after exact deduplication.
+unique_question_count = sum(
+    len(group["wording_variants"])
+    for group in question_groups
+)
+
+print(f"Unique questions remaining: {unique_question_count}")
+
+
+# ============================================================
+# ADD UNIQUE QUESTION IDS
+# ============================================================
+
+# The model creates question strings.
+# Python adds reliable and sequential IDs afterwards.
+question_number = 1
+
+for group in generated_qas["question_groups"]:
+    questions_with_ids = []
+
+    for question in group["wording_variants"]:
+        question_id = (
+            f"{chunk['chunk_id']}_Q"
+            f"{question_number:03d}"
+        )
+
+        questions_with_ids.append(
+            {
+                "question_id": question_id,
+                "question": question
+            }
+        )
+
+        question_number += 1
+
+    # Replace the list of strings with a list of question objects.
+    group["wording_variants"] = questions_with_ids
+
+
+# ============================================================
+# ADD GENERATION METADATA
+# ============================================================
+
+# Add generation information in Python rather than asking the model
+# to generate it.
+generated_qas["model"] = MODEL
+generated_qas["prompt_version"] = PROMPT_VERSION
+generated_qas["schema_version"] = SCHEMA_VERSION
+generated_qas["generation_date"] = date.today().isoformat()
+
+generated_qas["generation_settings"] = {
+    "temperature": TEMPERATURE,
+    "seed": SEED,
+    "num_ctx": NUM_CTX,
+    "num_predict": NUM_PREDICT
+}
+
+# Store the total number of generated questions.
+generated_qas["requested_question_count"] = 180
+generated_qas["exact_duplicates_removed"] = duplicates_removed
+generated_qas["unique_question_count"] = question_number - 1
+
+
+# ============================================================
+# SAVE THE OUTPUT
+# ============================================================
+
+# Make sure the output folder exists.
+OUTPUT_FILE.parent.mkdir(
+    parents=True,
+    exist_ok=True
+)
+
+
+# Save the final result as formatted JSON.
+with OUTPUT_FILE.open(
+    "w",
+    encoding="utf-8"
+) as file:
+    json.dump(
+        generated_qas,
+        file,
+        indent=2,
+        ensure_ascii=False
+    )
+
+
+# ============================================================
+# PRINT THE RESULT
+# ============================================================
+
+print()
+print("Generation completed successfully.")
+print(f"Chunk: {chunk['chunk_id']}")
+print(f"Question families: {len(question_groups)}")
+print(f"Total questions: {question_number - 1}")
+print(f"Output saved to: {OUTPUT_FILE}")
