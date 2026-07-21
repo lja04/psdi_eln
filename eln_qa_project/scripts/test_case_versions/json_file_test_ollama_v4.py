@@ -1,3 +1,10 @@
+'''
+Name: json_file_test_ollama_v3.py
+Date: 21st July 2026
+Author: Leo Arogundade
+Description: 
+'''
+
 # Import Python's built-in JSON tools.
 import json
 
@@ -11,10 +18,7 @@ from datetime import date
 # Import Path for working with file paths.
 from pathlib import Path
 
-
-# ============================================================
 # CONFIGURATION
-# ============================================================
 
 # Ollama model used to generate the questions.
 MODEL = "qwen3:4b"
@@ -28,12 +32,13 @@ OLLAMA_URL = "http://127.0.0.1:11434/api/chat"
 
 # Folder containing this Python script.
 SCRIPT_DIR = Path(__file__).resolve().parent
+RESULTS_DIR = Path("/home/la3g22/psdi_eln/eln_qa_project/qas")
 
 # Input chunk file.
 INPUT_FILE = SCRIPT_DIR / "ABER_001.json"
 
 # Output file.
-OUTPUT_FILE = SCRIPT_DIR / "ABER_001_QAs_v4.json"
+OUTPUT_FILE = RESULTS_DIR / "ABER_001_QAs_v4.json"
 
 # Generation settings.
 TEMPERATURE = 0.4
@@ -41,10 +46,7 @@ SEED = 42
 NUM_CTX = 16384
 NUM_PREDICT = 12000
 
-
-# ============================================================
 # OUTPUT SCHEMA
-# ============================================================
 
 # This schema controls the JSON structure returned by Ollama.
 #
@@ -89,7 +91,7 @@ output_schema = {
         },
         "question_groups": {
             "type": "array",
-            "minItems": 6,
+            "minItems": 4,
             "maxItems": 6,
             "items": {
                 "type": "object",
@@ -213,10 +215,7 @@ output_schema = {
     "additionalProperties": False
 }
 
-
-# ============================================================
 # LOAD THE INPUT CHUNK
-# ============================================================
 
 # Check that the input file exists before trying to open it.
 if not INPUT_FILE.exists():
@@ -255,9 +254,10 @@ if missing_chunk_fields:
 
 
 # Chunks marked No should not be sent to Ollama.
-#
+
 # The current schema requires six question groups, so No chunks are
 # skipped before generation rather than forcing unsuitable questions.
+
 if chunk["llm_assessability"] == "No":
     print(
         f"Skipping {chunk['chunk_id']}: "
@@ -267,6 +267,7 @@ if chunk["llm_assessability"] == "No":
 
 
 # Only Yes and Partial chunks should reach this point.
+
 if chunk["llm_assessability"] not in ["Yes", "Partial"]:
     raise ValueError(
         "llm_assessability must be Yes, Partial, or No."
@@ -274,16 +275,14 @@ if chunk["llm_assessability"] not in ["Yes", "Partial"]:
 
 
 # Convert the chunk into formatted JSON text for the prompt.
+
 chunk_text = json.dumps(
     chunk,
     indent=2,
     ensure_ascii=False
 )
 
-
-# ============================================================
-# BUILD THE PROMPT
-# ============================================================
+# BUILD THE PROMPT (Co-pilot helped here)
 
 prompt = f"""
 You are helping to build a dataset for an AI assistant that assesses the
@@ -296,8 +295,8 @@ Your task is to convert that guidance into:
 
 1. One concise assessment criterion.
 2. One core assessment question.
-3. Exactly six suitable question families.
-4. Exactly 30 wording variants for each family.
+3. Between four and six suitable question families.
+4. Exactly 30 candidate wording variants for each selected family.
 5. Shared assessment guidance.
 6. Constructive improvement guidance.
 
@@ -323,8 +322,13 @@ Generate assessment questions such as:
 
 QUESTION FAMILY SELECTION:
 
-Choose exactly six question families that best fit the supplied guidance
-chunk.
+Choose between four and six distinct question families.
+
+Select only families that are directly supported by the supplied guidance chunk.
+
+Never invent additional families simply to reach the maximum.
+
+If fewer than six genuinely different assessment dimensions exist, return fewer families.
 
 Select the families from this allowed list:
 
@@ -357,16 +361,62 @@ unsupported question.
 
 Examples:
 
-- A criterion about dates may use Presence, Completeness, Clarity,
-  Chronology, Traceability and Improvement.
+- A criterion about dates may support Presence, Completeness, Clarity,
+  Chronology and Traceability.
 
-- A criterion about real-time recording may use Evidence, Chronology,
-  Uncertainty, Evaluation, Transparency and Improvement.
+- A criterion about an experimental plan may support Presence, Completeness,
+  Clarity, Procedure and Reproducibility.
 
-- A criterion about an experimental plan may use Presence, Completeness,
-  Clarity, Reproducibility, Procedure and Missing Information.
+These examples are illustrative only. Do not copy their family selections
+unless every family is directly supported by the supplied chunk.
 
-The six selected family names must be unique.
+The four to six selected family names must be unique.
+
+FAMILY GROUNDING CHECK:
+
+Every chosen question family must test the core recommendation itself.
+
+Do not generate questions about a broader related concept merely because it is
+generally useful for laboratory notebooks.
+
+For example, a chunk about real-time recording does not automatically support
+questions about:
+
+- general completeness of the experiment;
+- sample traceability;
+- whether every method detail is present;
+- whether every event is listed chronologically.
+
+Only include these when the supplied chunk explicitly supports them.
+
+Before selecting each family, test this sentence internally:
+
+"The source chunk directly supports assessing [family purpose]."
+
+If that sentence cannot be justified using the core_recommendation,
+why_it_matters or evidence, do not select the family.
+
+Each family must assess the original recommendation, not a broader laboratory
+notebook principle and not a possible solution to the problem.
+
+IMPORTANT DEFINITION OF THE IMPROVEMENT FAMILY:
+
+The Improvement family must ask what feedback or hint the AI assistant should
+give to improve the entry.
+
+It must not ask whether the notebook entry itself contains recommendations,
+advice or guidance for future improvement.
+
+Correct examples:
+
+- "What should the author clarify to improve this entry?"
+- "What feedback would help the author meet this criterion?"
+- "How could the record be improved without rewriting it?"
+
+Incorrect examples:
+
+- "Does the entry provide advice for future experiments?"
+- "Does the entry contain recommendations for better record keeping?"
 
 VISIBLE-EVIDENCE RULES:
 
@@ -469,13 +519,15 @@ ASSESSABILITY RULES:
 
 If llm_assessability is "Yes":
 
-- Generate six suitable question families.
+- Generate between four and six suitable question families.
+- Use only families directly supported by the supplied chunk.
 - Phrase questions as direct assessments of visible notebook content.
 - Set assessment_limitation to an empty string.
 
 If llm_assessability is "Partial":
 
-- Generate six suitable question families.
+- Generate between four and six suitable question families.
+- Prefer four or five families when the source criterion is narrow.
 - Include questions about visible evidence and uncertainty.
 - Do not imply that the criterion can always be judged from notebook text.
 - Fill assessment_limitation with a clear explanation of what cannot be
@@ -593,24 +645,60 @@ Use exactly this structure:
 
 Before returning the result, check internally that:
 
-- exactly six question groups are present;
-- the six family names are unique;
-- every group contains exactly 30 questions;
+Before returning the result, check internally that:
+
+- between four and six question groups are present;
+- all selected family names are unique;
+- every family is directly supported by the supplied chunk;
+- every group initially contains exactly 30 questions;
 - every variant is phrased as a question;
 - no exact duplicate questions are present;
 - the questions assess an experimental record;
-- the questions remain grounded in the supplied chunk;
-- no unsupported requirements have been introduced.
+- no unsupported requirements have been introduced;
+- Improvement questions ask what feedback should be given, rather than whether
+  the entry contains improvement advice.
 
 GUIDANCE CHUNK:
+
+Do not advise the user to alter a delayed record so that it appears to have
+been written contemporaneously.
+
+If delayed recording is explicitly visible, the improvement guidance should
+recommend better real-time recording in future.
+
+Do not create a separate requirement to label reconstructed information unless
+the supplied chunk explicitly supports that requirement.
+
+Do not select Transparency merely because delayed recording might benefit from
+being disclosed. Select Transparency only when the supplied chunk explicitly
+concerns disclosure, corrections, alterations, provenance or audit trails.
+
+For real-time recording criteria, do not ask whether timestamps are present
+unless the source chunk explicitly requires timestamps.
+
+Ask only whether the available record contains evidence relevant to when the
+information was recorded.
+
+Do not present timestamps as required evidence.
+
+Do not select Missing Information when the chunk does not identify a specific
+piece or category of information that should be present.
+
+A recommendation about when recording occurs does not automatically define
+particular missing content.
+
+Assessment guidance must describe only whether the source criterion is met.
+
+Do not include requirements derived from the selected question families.
+
+Do not require the notebook entry to contain feedback, improvement advice,
+disclosure labels or other information unless the source chunk explicitly
+requires it.
 
 {chunk_text}
 """
 
-
-# ============================================================
 # BUILD THE OLLAMA REQUEST
-# ============================================================
 
 payload = {
     "model": MODEL,
@@ -646,10 +734,7 @@ request = urllib.request.Request(
     method="POST"
 )
 
-
-# ============================================================
 # SEND THE REQUEST
-# ============================================================
 
 print(f"Generating assessment questions for {chunk['chunk_id']}...")
 print(f"Model: {MODEL}")
@@ -710,10 +795,7 @@ except json.JSONDecodeError as error:
         "Unable to decode the model output as JSON."
     ) from error
 
-
-# ============================================================
 # VALIDATE THE GENERATED OUTPUT
-# ============================================================
 
 required_output_fields = [
     "chunk_id",
@@ -776,9 +858,9 @@ question_groups = generated_qas["question_groups"]
 
 
 # Check that exactly six groups were returned.
-if len(question_groups) != 6:
+if not (4 <= len(question_groups) <= 6):
     raise ValueError(
-        f"Expected 6 question groups, "
+        f"Expected between 4 and 6 question groups, "
         f"but received {len(question_groups)}."
     )
 
@@ -808,10 +890,7 @@ for group in question_groups:
             "questions instead of 30."
         )
 
-
-# ============================================================
 # REMOVE EXACT DUPLICATE QUESTIONS
-# ============================================================
 
 # Keep track of questions already encountered.
 seen_questions = set()
@@ -852,10 +931,7 @@ unique_question_count = sum(
 
 print(f"Unique questions remaining: {unique_question_count}")
 
-
-# ============================================================
 # ADD UNIQUE QUESTION IDS
-# ============================================================
 
 # The model creates question strings.
 # Python adds reliable and sequential IDs afterwards.
@@ -882,10 +958,7 @@ for group in generated_qas["question_groups"]:
     # Replace the list of strings with a list of question objects.
     group["wording_variants"] = questions_with_ids
 
-
-# ============================================================
 # ADD GENERATION METADATA
-# ============================================================
 
 # Add generation information in Python rather than asking the model
 # to generate it.
@@ -902,21 +975,19 @@ generated_qas["generation_settings"] = {
 }
 
 # Store the total number of generated questions.
-generated_qas["requested_question_count"] = 180
+
+requested_question_count = (len(question_groups) * 30)
+generated_qas["requested_question_count"] = requested_question_count
 generated_qas["exact_duplicates_removed"] = duplicates_removed
 generated_qas["unique_question_count"] = question_number - 1
 
-
-# ============================================================
 # SAVE THE OUTPUT
-# ============================================================
 
 # Make sure the output folder exists.
 OUTPUT_FILE.parent.mkdir(
     parents=True,
     exist_ok=True
 )
-
 
 # Save the final result as formatted JSON.
 with OUTPUT_FILE.open(
@@ -930,10 +1001,7 @@ with OUTPUT_FILE.open(
         ensure_ascii=False
     )
 
-
-# ============================================================
 # PRINT THE RESULT
-# ============================================================
 
 print()
 print("Generation completed successfully.")
