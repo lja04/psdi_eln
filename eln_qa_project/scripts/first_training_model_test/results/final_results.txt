@@ -1,0 +1,35 @@
+======================================================================
+FINAL RESULTS
+======================================================================
+
+Assessment accuracy:
+Base model:       28.0%
+Fine-tuned model: 76.0%
+
+Mean concept coverage:
+Base model:       0.357
+Fine-tuned model: 0.273
+
+Mean answer quality:
+Base model:       1.68 / 4
+Fine-tuned model: 3.04 / 4
+
+Accuracy by assessment state:
+
+satisfactory:
+  Base:       16.7%
+  Fine-tuned: 100.0%
+
+partially_satisfactory:
+  Base:       40.0%
+  Fine-tuned: 80.0%
+
+deficient:
+  Base:       16.7%
+  Fine-tuned: 50.0%
+
+not_assessable:
+  Base:       37.5%
+  Fine-tuned: 75.0%
+
+=======================

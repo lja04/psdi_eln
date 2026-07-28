@@ -1,0 +1,906 @@
+[
+  {
+    "example_id": "ABER_001_EX001",
+    "question_id": "ABER_001_Q001",
+    "assessment_state": "satisfactory",
+    "eln_entry": "14:03 Began TLC monitoring of esterification reaction. 14:18 plate developed; faint starting-material spot remains. 14:19 observation entered directly into ELN from bench tablet. 14:31 second TLC run recorded with updated sketch.",
+    "question": "What visible evidence shows the entry was written while the experiment was being conducted?",
+    "target_answer": "The entry contains time-stamped observations recorded during the TLC monitoring and notes that observations were entered directly into the ELN from the bench."
+  },
+  {
+    "example_id": "ABER_001_EX002",
+    "question_id": "ABER_001_Q002",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Microscopy session conducted this morning. Image files are labelled with acquisition times, and the ELN entry was saved the same day, but individual observations are not time-stamped.",
+    "question": "Does the record contain evidence that the writing occurred during the experiment?",
+    "target_answer": "There is some evidence suggesting same-day recording through the image timestamps, but the record does not clearly show that the notes were written during the experiment."
+  },
+  {
+    "example_id": "ABER_001_EX003",
+    "question_id": "ABER_001_Q003",
+    "assessment_state": "deficient",
+    "eln_entry": "Particle-size measurements completed on Tuesday. Entry created on Thursday with the note: 'Compiled these results from paper notes after analysis meeting.'",
+    "question": "Can the timing of the entry be determined as contemporaneous with the experiment?",
+    "target_answer": "No. The entry explicitly states it was compiled after the measurements were completed, indicating delayed recording."
+  },
+  {
+    "example_id": "ABER_001_EX004",
+    "question_id": "ABER_001_Q004",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Computed diffusion coefficients for ten simulation runs. Final values and plots are included, but no timestamps, audit trail details, or recording chronology are provided.",
+    "question": "What specific details indicate the entry was completed in real time?",
+    "target_answer": "No specific details are available to determine whether the entry was completed in real time."
+  },
+  {
+    "example_id": "ABER_001_EX005",
+    "question_id": "ABER_001_Q005",
+    "assessment_state": "satisfactory",
+    "eln_entry": "09:41 Loaded samples onto SEC column. 10:06 first chromatogram peak observed. 10:07 note added: 'Peak broader than reference standard.' Instrument log and ELN timestamps match.",
+    "question": "Is there evidence that the author wrote the entry while performing the experiment?",
+    "target_answer": "Yes. The observation was entered during the chromatography run, and the ELN timestamp aligns with the instrument activity."
+  },
+  {
+    "example_id": "ABER_001_EX006",
+    "question_id": "ABER_001_Q006",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Mechanical testing sequence recorded with instrument timestamps. ELN notes reference events during testing but only show a single final save time.",
+    "question": "Does the record provide evidence that the entry was made during the active experimental phase?",
+    "target_answer": "Partially. References to testing events suggest recording during the work, but the ELN lacks direct evidence confirming real-time entry."
+  },
+  {
+    "example_id": "ABER_001_EX007",
+    "question_id": "ABER_001_Q007",
+    "assessment_state": "deficient",
+    "eln_entry": "NMR spectra collected yesterday afternoon. Entry note states: 'Updating notebook today after exporting spectra from instrument computer.'",
+    "question": "What information suggests the entry was written at the same time as the experiment?",
+    "target_answer": "Nothing in the record suggests contemporaneous recording. The entry indicates it was written after data collection."
+  },
+  {
+    "example_id": "ABER_001_EX008",
+    "question_id": "ABER_001_Q008",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Prepared catalyst pellets and reported mass measurements. The entry contains results only and no information about when the notes were created.",
+    "question": "Can the entry's timing be established as concurrent with the experimental work?",
+    "target_answer": "No. The available information does not allow the timing of the entry to be established."
+  },
+  {
+    "example_id": "ABER_001_EX009",
+    "question_id": "ABER_001_Q009",
+    "assessment_state": "satisfactory",
+    "eln_entry": "11:12 Started UV-Vis kinetic measurement. 11:19 absorbance drift observed and documented immediately. 11:34 follow-up observation added before run completion.",
+    "question": "Does the record show that the entry was written during the experiment rather than later?",
+    "target_answer": "Yes. Time-stamped observations were recorded during the active measurement period."
+  },
+  {
+    "example_id": "ABER_001_EX010",
+    "question_id": "ABER_001_Q010",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Field sampling observations were entered on the collection date. The notebook references weather changes during sampling but lacks time-linked note entries.",
+    "question": "What evidence exists to confirm the entry was completed in real time?",
+    "target_answer": "Only limited evidence exists. The same-day context suggests timely recording, but real-time completion cannot be confirmed."
+  },
+  {
+    "example_id": "ABER_001_EX011",
+    "question_id": "ABER_001_Q011",
+    "assessment_state": "deficient",
+    "eln_entry": "Reaction optimization work finished at 15:00. ELN states: 'Entered summary after returning home and reviewing photos of lab notes.'",
+    "question": "Does the record contain evidence that the writing happened during the experimental process?",
+    "target_answer": "No. The record indicates the writing occurred after the experimental work had ended."
+  },
+  {
+    "example_id": "ABER_001_EX012",
+    "question_id": "ABER_001_Q012",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Electron microscopy images and measurements are attached. No timestamps or comments describing when the notes were recorded are present.",
+    "question": "Is there any visible indication that the entry was written while the experiment was ongoing?",
+    "target_answer": "There is no visible indication one way or the other. The timing cannot be assessed from the entry."
+  },
+  {
+    "example_id": "ABER_001_EX013",
+    "question_id": "ABER_001_Q013",
+    "assessment_state": "satisfactory",
+    "eln_entry": "08:55 Began rheology measurement. 09:07 viscosity spike observed and entered into ELN. 09:15 operator note added describing instrument stabilization.",
+    "question": "What details support the claim that the entry was written contemporaneously with the experiment?",
+    "target_answer": "The record includes time-stamped observations entered during the measurement sequence."
+  },
+  {
+    "example_id": "ABER_001_EX014",
+    "question_id": "ABER_001_Q014",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Image analysis workflow documents processing stages in chronological order. Metadata shows the notebook page was edited throughout the day, but individual observations are not tied to experimental events.",
+    "question": "Can the record demonstrate that the entry was created during the experimental activity?",
+    "target_answer": "Only partially. The edit history suggests activity during the day, but direct confirmation during the experiment is lacking."
+  },
+  {
+    "example_id": "ABER_001_EX015",
+    "question_id": "ABER_001_Q015",
+    "assessment_state": "deficient",
+    "eln_entry": "Surface characterization completed last week. Current entry begins with: 'Retrospective write-up assembled from instrument reports.'",
+    "question": "What evidence would help determine if the entry was written during the experiment?",
+    "target_answer": "The current record indicates a retrospective write-up. Time-stamped observations recorded during the experiment would provide stronger evidence."
+  },
+  {
+    "example_id": "ABER_001_EX016",
+    "question_id": "ABER_001_Q016",
+    "assessment_state": "not_assessable",
+    "eln_entry": "DNA extraction yields are listed with concentrations and purity ratios. No timing or recording information is included.",
+    "question": "Does the record provide evidence that the writing occurred while the experiment was being performed?",
+    "target_answer": "The record does not provide enough information to determine when the writing occurred."
+  },
+  {
+    "example_id": "ABER_001_EX017",
+    "question_id": "ABER_001_Q017",
+    "assessment_state": "satisfactory",
+    "eln_entry": "16:02 Started tensile test. 16:11 specimen fractured. 16:12 fracture appearance recorded in ELN before loading next specimen.",
+    "question": "What information shows the entry was written at the same time as the experiment?",
+    "target_answer": "The fracture observation was recorded immediately after the event during the testing session."
+  },
+  {
+    "example_id": "ABER_001_EX018",
+    "question_id": "ABER_001_Q018",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Protein purification notes mention observations made during column elution. The page revision history shows edits on the experiment date but not their exact timing.",
+    "question": "Is there evidence that the entry was completed during the experimental work?",
+    "target_answer": "There is some supporting evidence from same-day edits and process-specific observations, but completion during the experiment is not fully confirmed."
+  },
+  {
+    "example_id": "ABER_001_EX019",
+    "question_id": "ABER_001_Q019",
+    "assessment_state": "deficient",
+    "eln_entry": "Laser alignment completed at noon. Notebook note states: 'Documented procedure after equipment shutdown and end-of-day review.'",
+    "question": "Does the record indicate the entry was written while the experiment was active?",
+    "target_answer": "No. The record states the documentation was completed after the work and review process."
+  },
+  {
+    "example_id": "ABER_001_EX020",
+    "question_id": "ABER_001_Q020",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Calibration results for a pressure sensor are provided along with summary statistics. No timestamps or recording chronology appear in the entry.",
+    "question": "What visible evidence suggests the entry was made in real time?",
+    "target_answer": "No visible evidence is provided that would demonstrate real-time recording."
+  },
+  {
+    "example_id": "ABER_001_EX021",
+    "question_id": "ABER_001_Q021",
+    "assessment_state": "satisfactory",
+    "eln_entry": "13:05 Began electrochemical cycling of lithium-ion coin cell. 13:42 capacity drop observed during cycle 3 and recorded in the ELN. 14:18 additional comment entered while cycle 5 was still running.",
+    "question": "Can the record show that the entry was written during the actual experimental work?",
+    "target_answer": "Yes. The observations were recorded at times when the cycling experiment was still in progress."
+  },
+  {
+    "example_id": "ABER_001_EX022",
+    "question_id": "ABER_001_Q022",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Raman spectroscopy measurements were collected during the afternoon. Notes discuss peak shifts seen during acquisition, and the page shows a save time on the experiment date, but individual observations are not time-stamped.",
+    "question": "What details indicate the entry was written during the experiment rather than later?",
+    "target_answer": "The notes refer to observations made during acquisition and were saved on the experiment date, but the lack of observation timestamps leaves uncertainty."
+  },
+  {
+    "example_id": "ABER_001_EX023",
+    "question_id": "ABER_001_Q023",
+    "assessment_state": "deficient",
+    "eln_entry": "Catalyst screening concluded on Friday. The ELN entry states: 'Results entered Monday morning using photographs of handwritten notes taken during the study.'",
+    "question": "Does the record contain evidence that the entry was written while the experiment was ongoing?",
+    "target_answer": "No. The record states that the entry was created after the screening work had finished."
+  },
+  {
+    "example_id": "ABER_001_EX024",
+    "question_id": "ABER_001_Q024",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Finite-element simulation outputs, contour maps, and summary conclusions are attached. No timestamps, edit history, or timing information are provided.",
+    "question": "Is there evidence that the entry was completed during the experimental phase?",
+    "target_answer": "The available record does not contain enough information to determine when the entry was completed."
+  },
+  {
+    "example_id": "ABER_001_EX025",
+    "question_id": "ABER_001_Q025",
+    "assessment_state": "satisfactory",
+    "eln_entry": "10:11 Started fluorescence quenching study. 10:24 Unexpected intensity fluctuation observed and immediately recorded. 10:39 Follow-up observation added before the final measurement was collected.",
+    "question": "What evidence supports the contemporaneous writing of the entry?",
+    "target_answer": "The entry contains time-stamped observations recorded during the active measurement sequence."
+  },
+  {
+    "example_id": "ABER_001_EX026",
+    "question_id": "ABER_001_Q026",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "A microscopy session generated image files with acquisition timestamps. Notebook comments describe features seen in the images, but there is no direct timestamp showing when the comments were entered.",
+    "question": "Does the record provide evidence that the entry was written at the same time as the experiment?",
+    "target_answer": "Only partially. The comments relate to the imaging session, but the timing of the note entry is not directly shown."
+  },
+  {
+    "example_id": "ABER_001_EX027",
+    "question_id": "ABER_001_Q027",
+    "assessment_state": "deficient",
+    "eln_entry": "Polymer synthesis was completed three days earlier. The entry begins: 'Writing this summary after reviewing instrument exports and memory notes.'",
+    "question": "What information would confirm the entry was written during the experimental work?",
+    "target_answer": "The current record does not provide that confirmation. Observations recorded during the synthesis with contemporaneous timing evidence would help confirm it."
+  },
+  {
+    "example_id": "ABER_001_EX028",
+    "question_id": "ABER_001_Q028",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Mechanical-test calculations and final stress-strain plots are included. No information is given about when notebook entries were made.",
+    "question": "Can the record demonstrate that the entry was completed in real time?",
+    "target_answer": "No. There is insufficient timing evidence to determine whether the entry was completed in real time."
+  },
+  {
+    "example_id": "ABER_001_EX029",
+    "question_id": "ABER_001_Q029",
+    "assessment_state": "satisfactory",
+    "eln_entry": "08:27 Prepared digest solutions for ICP-MS analysis. 08:49 Calibration drift detected and documented. 09:03 Corrective action entered before the analytical run finished.",
+    "question": "Does the record show evidence that the entry was written while the experiment was being conducted?",
+    "target_answer": "Yes. The observations and actions were recorded during the analytical run."
+  },
+  {
+    "example_id": "ABER_001_EX030",
+    "question_id": "ABER_001_Q030",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "A machine-learning training job was monitored throughout the day. Notes describe validation-loss behaviour, and the notebook page shows multiple edits on the same day, but individual observations are not time-stamped.",
+    "question": "What evidence indicates the entry was written contemporaneously with the experimental work?",
+    "target_answer": "The repeated same-day edits and ongoing observations suggest contemporaneous recording, although it cannot be confirmed with certainty."
+  },
+  {
+    "example_id": "ABER_001_EX031",
+    "question_id": "ABER_001_Q031",
+    "assessment_state": "not_assessable",
+    "eln_entry": "09:00 ELN entry created containing the planned neutron-scattering procedure. Experimental measurements did not begin until 13:30 according to the record.",
+    "question": "Does the record show the entry was written before the experiment started?",
+    "target_answer": "Yes. The entry was created before the measurements began."
+  },
+  {
+    "example_id": "ABER_001_EX032",
+    "question_id": "ABER_001_Q032",
+    "assessment_state": "satisfactory",
+    "eln_entry": "15:12 Started XRD scan. 15:46 Peak broadening observed and recorded. 16:02 Additional note entered before scan completion at 16:25.",
+    "question": "Does the entry sequence indicate the writing occurred after the experiment ended?",
+    "target_answer": "No. The record shows notes being entered while the scan was still underway."
+  },
+  {
+    "example_id": "ABER_001_EX033",
+    "question_id": "ABER_001_Q033",
+    "assessment_state": "deficient",
+    "eln_entry": "Gas adsorption measurements finished on Friday. The notebook states: 'Completed this write-up on Sunday after reviewing exported datasets.'",
+    "question": "Is there evidence that the entry was written after the experimental work completed?",
+    "target_answer": "Yes. The entry explicitly states that the write-up was completed after the measurements were finished."
+  },
+  {
+    "example_id": "ABER_001_EX034",
+    "question_id": "ABER_001_Q034",
+    "assessment_state": "satisfactory",
+    "eln_entry": "11:18 Started confocal microscopy scan. 11:27 Morphological change observed and recorded. 11:35 Further annotation added while image acquisition continued.",
+    "question": "Does the record show the entry was written during the experiment?",
+    "target_answer": "Yes. The observations were documented during the active microscopy scan."
+  },
+  {
+    "example_id": "ABER_001_EX035",
+    "question_id": "ABER_001_Q035",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Sample preparation notes appear before analytical results. The page history shows edits across the day, but the exact timing relative to experiment start is not clear.",
+    "question": "Does the entry sequence suggest the writing happened before the experiment began?",
+    "target_answer": "It may suggest that possibility, but the evidence is not strong enough to establish it confidently."
+  },
+  {
+    "example_id": "ABER_001_EX036",
+    "question_id": "ABER_001_Q036",
+    "assessment_state": "deficient",
+    "eln_entry": "Magnetic susceptibility measurements ended at 17:05. The notebook notes: 'Observations documented later from instrument printouts while preparing the report.'",
+    "question": "Is there evidence that the entry was written after the experiment was finished?",
+    "target_answer": "Yes. The record states that the observations were documented later after the measurements were completed."
+  },
+  {
+    "example_id": "ABER_001_EX037",
+    "question_id": "ABER_001_Q037",
+    "assessment_state": "not_assessable",
+    "eln_entry": "A data-cleaning workflow is described and the final processed dataset is attached. The record contains no timing details about when the notes were entered.",
+    "question": "Does the record indicate the entry was written after the experimental work concluded?",
+    "target_answer": "The available information is insufficient to determine whether the entry was written after the work concluded."
+  },
+  {
+    "example_id": "ABER_001_EX038",
+    "question_id": "ABER_001_Q038",
+    "assessment_state": "satisfactory",
+    "eln_entry": "12:06 Started high-temperature oxidation test. 12:51 Surface colour change observed and entered into the ELN. 13:22 Additional observation recorded before the test completed.",
+    "question": "Does the entry sequence show the writing occurred during the active experimental phase?",
+    "target_answer": "Yes. The observations were entered while the oxidation test was still running."
+  },
+  {
+    "example_id": "ABER_001_EX039",
+    "question_id": "ABER_001_Q039",
+    "assessment_state": "deficient",
+    "eln_entry": "A chromatography campaign had already been completed when the note was added. The entry states: 'Notebook updated later during data archiving and file organisation.'",
+    "question": "Is there evidence that the entry was written after the experiment was completed?",
+    "target_answer": "Yes. The note indicates the entry was made later during the archiving stage."
+  },
+  {
+    "example_id": "ABER_001_EX040",
+    "question_id": "ABER_001_Q040",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Spectral fitting coefficients, residual plots, and model-selection outcomes are reported. No timestamps or chronology information are included.",
+    "question": "Does the record show the entry was written prior to the experimental activity?",
+    "target_answer": "The record does not provide enough evidence to determine whether the entry was written before the experimental activity."
+  },
+  {
+    "example_id": "ABER_001_EX041",
+    "question_id": "ABER_001_Q041",
+    "assessment_state": "satisfactory",
+    "eln_entry": "09:14 Began fermentation monitoring. 09:47 Foam formation observed and recorded in ELN. 10:21 pH adjustment noted while fermentation remained active.",
+    "question": "Does the entry sequence indicate the writing occurred during the experiment?",
+    "target_answer": "Yes. The observations were recorded while the fermentation process was still underway."
+  },
+  {
+    "example_id": "ABER_001_EX042",
+    "question_id": "ABER_001_Q042",
+    "assessment_state": "deficient",
+    "eln_entry": "Microwave synthesis finished at 15:30. Entry states: 'Notebook updated later in the evening using values copied from instrument output files.'",
+    "question": "Is there evidence that the entry was written after the experiment was done?",
+    "target_answer": "Yes. The entry explicitly states that it was updated later in the evening after the experiment ended."
+  },
+  {
+    "example_id": "ABER_001_EX043",
+    "question_id": "ABER_001_Q043",
+    "assessment_state": "deficient",
+    "eln_entry": "The optical alignment study concluded on Thursday. The ELN note reads: 'Writing up observations on Friday before preparing slides for the group meeting.'",
+    "question": "Does the record show the entry was written after the experimental work ended?",
+    "target_answer": "Yes. The note indicates the observations were written up after the study had concluded."
+  },
+  {
+    "example_id": "ABER_001_EX044",
+    "question_id": "ABER_001_Q044",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "The notebook page begins with a planned workflow and reagent checklist. The page was edited throughout the experiment day, but the record does not clearly separate planning notes from observations.",
+    "question": "Does the entry sequence suggest the writing happened before the experiment started?",
+    "target_answer": "Possibly, because the page begins with planning information, but the timing of the writing cannot be confirmed from the record."
+  },
+  {
+    "example_id": "ABER_001_EX045",
+    "question_id": "ABER_001_Q045",
+    "assessment_state": "deficient",
+    "eln_entry": "Surface hardness testing ended at 16:10. The entry includes: 'Results entered the next morning after reviewing sample photographs and spreadsheets.'",
+    "question": "Is there evidence that the entry was written after the experimental phase completed?",
+    "target_answer": "Yes. The record states that the results were entered the next morning after testing was complete."
+  },
+  {
+    "example_id": "ABER_001_EX046",
+    "question_id": "ABER_001_Q046",
+    "assessment_state": "satisfactory",
+    "eln_entry": "11:03 Started GC-MS sequence. 11:28 Unexpected solvent peak observed and documented. 11:44 Repeat injection note entered before the sequence completed.",
+    "question": "Does the record indicate the entry was written during the experimental process?",
+    "target_answer": "Yes. The observations were recorded during the active GC-MS sequence."
+  },
+  {
+    "example_id": "ABER_001_EX047",
+    "question_id": "ABER_001_Q047",
+    "assessment_state": "deficient",
+    "eln_entry": "Battery discharge testing concluded on Monday. An ELN remark states: 'Compiled all observations on Wednesday during data review.'",
+    "question": "Does the entry sequence show the writing occurred after the experiment ended?",
+    "target_answer": "Yes. The record shows that observations were compiled after the testing had concluded."
+  },
+  {
+    "example_id": "ABER_001_EX048",
+    "question_id": "ABER_001_Q048",
+    "assessment_state": "not_assessable",
+    "eln_entry": "A report of clustering-analysis results is provided with figures and discussion. No timestamps, edit history, or timing references are present.",
+    "question": "Does the record show the entry was written after the experimental work concluded?",
+    "target_answer": "The record does not contain enough timing information to determine when the entry was written."
+  },
+  {
+    "example_id": "ABER_001_EX049",
+    "question_id": "ABER_001_Q049",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "The ELN contains a sampling schedule followed by field observations. Audit history shows modifications before and during the collection day, but exact timing of each note is unclear.",
+    "question": "Does the entry sequence indicate the writing happened before the experiment began?",
+    "target_answer": "There is some indication that part of the record existed before collection began, but the evidence is not definitive."
+  },
+  {
+    "example_id": "ABER_001_EX050",
+    "question_id": "ABER_001_Q050",
+    "assessment_state": "deficient",
+    "eln_entry": "Vacuum deposition finished at 18:40. The notebook states: 'Recorded observations later while preparing the weekly progress summary.'",
+    "question": "Is there evidence that the entry was written after the experimental activity ended?",
+    "target_answer": "Yes. The entry indicates the observations were recorded after the deposition work was complete."
+  },
+  {
+    "example_id": "ABER_001_EX051",
+    "question_id": "ABER_001_Q051",
+    "assessment_state": "satisfactory",
+    "eln_entry": "14:08 Began nanoindentation measurements. 14:26 Tip calibration issue noted in ELN. 14:33 Corrective action recorded before the measurement series ended.",
+    "question": "Does the record show the entry was written during the active experimental phase?",
+    "target_answer": "Yes. The notes were added while the measurements were being performed."
+  },
+  {
+    "example_id": "ABER_001_EX052",
+    "question_id": "ABER_001_Q052",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Protein crystallization observations are listed in chronological order. The notebook page shows updates on the experiment date, but no timestamps connect specific observations to the experiment timeline.",
+    "question": "Does the entry sequence suggest the writing occurred after the experiment was finished?",
+    "target_answer": "The sequence does not clearly show that. The available evidence leaves the timing uncertain."
+  },
+  {
+    "example_id": "ABER_001_EX053",
+    "question_id": "ABER_001_Q053",
+    "assessment_state": "deficient",
+    "eln_entry": "The diffraction experiment ended on 3 June. The ELN includes: 'Entered summary on 5 June after reviewing exported images.'",
+    "question": "Does the record indicate the entry was written after the experiment ended?",
+    "target_answer": "Yes. The summary was entered after the experiment date according to the note."
+  },
+  {
+    "example_id": "ABER_001_EX054",
+    "question_id": "ABER_001_Q054",
+    "assessment_state": "satisfactory",
+    "eln_entry": "12:12 Started catalyst aging run. 12:58 Colour change observed and entered into ELN. 13:17 Additional observation recorded while the reactor remained operational.",
+    "question": "Does the entry sequence show the writing occurred during the experimental work?",
+    "target_answer": "Yes. The observations were documented during the active reactor run."
+  },
+  {
+    "example_id": "ABER_001_EX055",
+    "question_id": "ABER_001_Q055",
+    "assessment_state": "not_assessable",
+    "eln_entry": "A set of image-segmentation results is presented together with performance metrics. No timing evidence regarding note creation is available.",
+    "question": "Does the record show the entry was written after the experimental phase ended?",
+    "target_answer": "The timing of the entry cannot be determined from the information provided."
+  },
+  {
+    "example_id": "ABER_001_EX056",
+    "question_id": "ABER_001_Q056",
+    "assessment_state": "satisfactory",
+    "eln_entry": "10:02 Began SAXS measurement. 10:19 Scattering anomaly observed and noted immediately. 10:41 Additional interpretation added before data collection completed.",
+    "question": "Does the entry sequence indicate the writing happened during the experiment?",
+    "target_answer": "Yes. The recorded observations occurred while data collection was still in progress."
+  },
+  {
+    "example_id": "ABER_001_EX057",
+    "question_id": "ABER_001_Q057",
+    "assessment_state": "deficient",
+    "eln_entry": "The corrosion study concluded at the end of the month. The entry says: 'Notebook completed afterward using archived photographs and saved measurements.'",
+    "question": "Is there evidence that the entry was written after the experimental activity concluded?",
+    "target_answer": "Yes. The entry explicitly states that the notebook was completed after the study had concluded."
+  },
+  {
+    "example_id": "ABER_001_EX058",
+    "question_id": "ABER_001_Q058",
+    "assessment_state": "satisfactory",
+    "eln_entry": "08:51 Started capillary electrophoresis run. 09:07 Peak splitting observed and recorded. 09:15 Follow-up note entered before the run ended.",
+    "question": "How certain is the evidence that the entry was written during the experiment?",
+    "target_answer": "The evidence is strong because time-stamped observations were recorded during the active run."
+  },
+  {
+    "example_id": "ABER_001_EX059",
+    "question_id": "ABER_001_Q059",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Meteorological sensor calibration notes reference conditions observed throughout the day. The notebook was edited on the calibration date, but observation timestamps are absent.",
+    "question": "To what extent can the timing of the entry be confirmed as contemporaneous?",
+    "target_answer": "It can be partially supported by same-day activity, but contemporaneous recording cannot be fully confirmed."
+  },
+  {
+    "example_id": "ABER_001_EX060",
+    "question_id": "ABER_001_Q060",
+    "assessment_state": "not_assessable",
+    "eln_entry": "The entry contains only final regression coefficients, model diagnostics, and conclusions from a statistical analysis. No timing information is included.",
+    "question": "How confident is the available evidence that the entry was written in real time?",
+    "target_answer": "Confidence cannot be assessed because the record lacks evidence about when the entry was written."
+  },
+  {
+    "example_id": "ABER_001_EX061",
+    "question_id": "ABER_001_Q061",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Reaction calorimetry run. 13:02 reagent B addition started. 13:06 temperature increased from 21.4 C to 24.8 C. 13:11 foaming observed; stir rate raised to 500 rpm. 13:18 temperature stabilized. Notes entered at each observation point.",
+    "question": "How much uncertainty exists about whether the entry was written during the experiment?",
+    "target_answer": "Very little uncertainty exists. The entry contains sequential observations recorded alongside experimental events, indicating contemporaneous documentation."
+  },
+  {
+    "example_id": "ABER_001_EX062",
+    "question_id": "ABER_001_Q062",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Confocal microscopy of fluorescent biofilm. Notes describe focus adjustments, appearance of layered structures, and rejection of one field of view due to motion artifacts. No timestamps or edit history shown.",
+    "question": "What is the level of confidence that the entry was written while the experiment was ongoing?",
+    "target_answer": "There is moderate confidence. The notes appear tied to activities during the experiment, but no direct evidence confirms real-time entry."
+  },
+  {
+    "example_id": "ABER_001_EX063",
+    "question_id": "ABER_001_Q063",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Mass spectrometry completed. Desired molecular ion detected. Results acceptable.",
+    "question": "How certain can we be that the entry was written during the experimental work?",
+    "target_answer": "We cannot be very certain. The entry lacks visible evidence showing when it was written relative to the experiment."
+  },
+  {
+    "example_id": "ABER_001_EX064",
+    "question_id": "ABER_001_Q064",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Entry contains only the heading 'Thermal Conductivity Measurements' with no further content.",
+    "question": "How confident is the record about the contemporaneous writing of the entry?",
+    "target_answer": "Not assessable. The record contains insufficient information to evaluate contemporaneous writing."
+  },
+  {
+    "example_id": "ABER_001_EX065",
+    "question_id": "ABER_001_Q065",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Gas adsorption experiment. 08:44 vacuum stage complete. 08:57 first pressure increment applied. 09:12 equilibrium not reached; waited additional 10 min. 09:25 equilibrium achieved. Log updated throughout acquisition.",
+    "question": "To what extent is the timing of the entry verifiable as real-time?",
+    "target_answer": "To a high extent. Chronological updates linked to experimental actions make real-time recording readily verifiable."
+  },
+  {
+    "example_id": "ABER_001_EX066",
+    "question_id": "ABER_001_Q066",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Electrochemical impedance spectroscopy performed on three electrode samples. Entry records which spectrum required repetition and notes increased noise at low frequency. No explicit timing information provided.",
+    "question": "How much uncertainty remains about the entry being written during the experiment?",
+    "target_answer": "Some uncertainty remains. The observations are experiment-specific, but there is no clear evidence they were entered during the experiment."
+  },
+  {
+    "example_id": "ABER_001_EX067",
+    "question_id": "ABER_001_Q067",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Protein purification successful. Fractions pooled. Yield recorded elsewhere.",
+    "question": "How confident can we be that the entry was written while the experiment was active?",
+    "target_answer": "Confidence is low. The entry provides no visible indicators of being written during active experimental work."
+  },
+  {
+    "example_id": "ABER_001_EX068",
+    "question_id": "ABER_001_Q068",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Attachment reference only: image_stack_final.zip",
+    "question": "What is the degree of certainty that the entry was written during the experiment?",
+    "target_answer": "Not assessable. The entry lacks descriptive content from which timing certainty could be determined."
+  },
+  {
+    "example_id": "ABER_001_EX069",
+    "question_id": "ABER_001_Q069",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Laser alignment procedure. 15:01 alignment initiated. 15:09 beam clipping observed on aperture edge. 15:14 mirror adjusted. 15:20 output power increased to 18.6 mW. Notes captured as adjustments were made.",
+    "question": "How much uncertainty exists regarding the entry's real-time writing?",
+    "target_answer": "Very little uncertainty exists. The timed sequence of observations and adjustments supports real-time recording."
+  },
+  {
+    "example_id": "ABER_001_EX070",
+    "question_id": "ABER_001_Q070",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Molecular dynamics simulation campaign. Entry documents parameter tuning, one failed job, and a restart using updated boundary conditions. No timestamps are included.",
+    "question": "How confident is the evidence that the entry was written during the experimental work?",
+    "target_answer": "Moderate confidence is possible. The content follows the work process but does not explicitly demonstrate contemporaneous entry."
+  },
+  {
+    "example_id": "ABER_001_EX071",
+    "question_id": "ABER_001_Q071",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Results compiled into summary plot and discussed with supervisor. Final interpretation recorded.",
+    "question": "To what extent can we verify that the entry was written in real time?",
+    "target_answer": "Verification is very limited. No visible evidence establishes that the entry was written in real time."
+  },
+  {
+    "example_id": "ABER_001_EX072",
+    "question_id": "ABER_001_Q072",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Draft record created. Experimental notes pending.",
+    "question": "How much uncertainty remains about the entry being written contemporaneously?",
+    "target_answer": "Complete uncertainty remains. The available information does not permit assessment of contemporaneous writing."
+  },
+  {
+    "example_id": "ABER_001_EX073",
+    "question_id": "ABER_001_Q073",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Thin-film deposition. 10:03 plasma ignited. 10:08 chamber pressure drifted above target. 10:10 valve adjusted. 10:26 deposition completed. Process observations entered line-by-line during operation.",
+    "question": "How confident can we be that the entry was written during the active experimental phase?",
+    "target_answer": "We can be highly confident. The record contains a running sequence of observations documented during the procedure."
+  },
+  {
+    "example_id": "ABER_001_EX074",
+    "question_id": "ABER_001_Q074",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Field emission SEM characterization. Notes describe sample charging, selection of lower accelerating voltage, and improvement in image quality after adjustment. No timestamps are provided.",
+    "question": "What is the level of confidence that the entry was written during the experiment?",
+    "target_answer": "Confidence is moderate. The notes reflect events occurring during the work, but real-time recording is not directly demonstrated."
+  },
+  {
+    "example_id": "ABER_001_EX075",
+    "question_id": "ABER_001_Q075",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Raman spectrum obtained and interpreted. Peak assignments completed.",
+    "question": "How much uncertainty exists about the timing of the entry?",
+    "target_answer": "A high level of uncertainty exists. The entry provides no evidence about when it was written."
+  },
+  {
+    "example_id": "ABER_001_EX076",
+    "question_id": "ABER_001_Q076",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Project identifier PHYS-882. No observations or narrative recorded.",
+    "question": "How confident is the available evidence that the entry was written during the experiment?",
+    "target_answer": "Not assessable. There is no meaningful evidence regarding the timing of the entry."
+  },
+  {
+    "example_id": "ABER_001_EX077",
+    "question_id": "ABER_001_Q077",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Enzyme kinetics assay. 11:30 substrate added. 11:33 reaction mixture became slightly cloudy. 11:39 absorbance trending higher than control. 11:47 assay terminated. Observations entered as measurements were collected.",
+    "question": "To what extent can the entry's timing be established as real-time?",
+    "target_answer": "To a strong extent. The entry shows a chronological series of observations recorded during the assay."
+  },
+  {
+    "example_id": "ABER_001_EX078",
+    "question_id": "ABER_001_Q078",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Image analysis workflow for particle sizing. Notes document threshold adjustments, exclusion of blurred images, and rerunning segmentation with revised settings. No explicit timing evidence is present.",
+    "question": "How much uncertainty remains about whether the entry was written during the experimental work?",
+    "target_answer": "Some uncertainty remains. The details are linked to the workflow, but contemporaneous writing cannot be verified."
+  },
+  {
+    "example_id": "ABER_001_EX079",
+    "question_id": "ABER_001_Q079",
+    "assessment_state": "deficient",
+    "eln_entry": "After reviewing archived instrument files, the experiment was judged successful and ready for reporting.",
+    "question": "How confident can we be that the entry was written while the experiment was ongoing?",
+    "target_answer": "Confidence is low. The wording indicates retrospective review rather than documentation during the experiment."
+  },
+  {
+    "example_id": "ABER_001_EX080",
+    "question_id": "ABER_001_Q080",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Title only: Neutron Scattering Test Series.",
+    "question": "What is the degree of certainty that the entry was written during the experimental phase?",
+    "target_answer": "Not assessable. The entry contains too little information to determine when it was written."
+  },
+  {
+    "example_id": "ABER_001_EX081",
+    "question_id": "ABER_001_Q081",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Photocatalysis experiment. 09:01 UV lamp switched on. 09:12 suspension became visibly clearer. 09:27 aliquot removed for analysis. 09:43 second aliquot collected. Observations entered immediately beside each event.",
+    "question": "How much uncertainty exists about the entry being written in real time?",
+    "target_answer": "Very little uncertainty exists. The entry contains a sequence of time-linked observations recorded as events occurred."
+  },
+  {
+    "example_id": "ABER_001_EX082",
+    "question_id": "ABER_001_Q082",
+    "assessment_state": "not_assessable",
+    "eln_entry": "AFM surface characterization. Notes describe selecting a new scan area after vibration artifacts were detected and mention improved image quality on the repeat scan. No timestamps are recorded.",
+    "question": "How confident is the evidence that the entry was written during the experiment?",
+    "target_answer": "Moderate confidence. The notes relate directly to experimental activities, but there is no explicit evidence of real-time entry."
+  },
+  {
+    "example_id": "ABER_001_EX083",
+    "question_id": "ABER_001_Q083",
+    "assessment_state": "not_assessable",
+    "eln_entry": "GC-MS analysis completed successfully. Compound identity confirmed from library match.",
+    "question": "To what extent can we determine if the entry was written during the experimental work?",
+    "target_answer": "Only to a very limited extent. The entry contains no visible indicators of when it was written."
+  },
+  {
+    "example_id": "ABER_001_EX084",
+    "question_id": "ABER_001_Q084",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Title only: Membrane Permeability Study.",
+    "question": "How much uncertainty remains about the entry's contemporaneous writing?",
+    "target_answer": "It is not assessable. The entry provides no information from which contemporaneous writing can be evaluated."
+  },
+  {
+    "example_id": "ABER_001_EX085",
+    "question_id": "ABER_001_Q085",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Mechanical fatigue test. 14:05 cycling initiated. 14:38 audible clicking detected. 14:52 crack first visible under inspection camera. 15:10 test halted. Notes were added during the run.",
+    "question": "How confident can we be that the entry was written during the active experiment?",
+    "target_answer": "Highly confident. The entry records observations throughout the experiment as it progressed."
+  },
+  {
+    "example_id": "ABER_001_EX086",
+    "question_id": "ABER_001_Q086",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Quantum chemistry calculations. Entry documents changing basis sets, restarting a failed optimization, and obtaining convergence with revised parameters. No timing information is included.",
+    "question": "What is the level of uncertainty regarding the entry being written during the experiment?",
+    "target_answer": "There is some uncertainty. The content reflects the workflow, but there is no direct evidence that recording occurred during the work."
+  },
+  {
+    "example_id": "ABER_001_EX087",
+    "question_id": "ABER_001_Q087",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Electrophoresis completed. Gel bands matched expectations. Results accepted.",
+    "question": "How much uncertainty exists about the timing of the entry relative to the experiment?",
+    "target_answer": "A high degree of uncertainty exists. Nothing in the entry indicates when it was written."
+  },
+  {
+    "example_id": "ABER_001_EX088",
+    "question_id": "ABER_001_Q088",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Catalyst screening record summarizes outcome of several test reactions and reports final yields only. No intermediate observations or timestamps are present.",
+    "question": "What specific action would help the author write the entry during the experiment?",
+    "target_answer": "Record observations and results as each reaction progresses rather than only summarizing outcomes afterward."
+  },
+  {
+    "example_id": "ABER_001_EX089",
+    "question_id": "ABER_001_Q089",
+    "assessment_state": "deficient",
+    "eln_entry": "Entry states: 'Results entered from memory at end of day after completing all measurements.'",
+    "question": "What advice would help the author complete the notebook entry while performing the experiment?",
+    "target_answer": "Enter observations during the measurements instead of waiting until the end of the day."
+  },
+  {
+    "example_id": "ABER_001_EX090",
+    "question_id": "ABER_001_Q090",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Chromatography log. 10:11 sample loaded. 10:19 pressure spike observed. 10:23 flow reduced. 10:36 baseline stabilized. Updates were entered throughout the run.",
+    "question": "How could the author ensure the entry is written during the experimental work?",
+    "target_answer": "The entry already demonstrates this by recording observations throughout the experiment as events occurred."
+  },
+  {
+    "example_id": "ABER_001_EX091",
+    "question_id": "ABER_001_Q091",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Microscopy entry includes image interpretations and specimen observations but contains no indication of when notes were recorded.",
+    "question": "What feedback would help the author avoid writing the entry after the experiment?",
+    "target_answer": "Add observations during image collection and document events as they occur rather than relying on later summaries."
+  },
+  {
+    "example_id": "ABER_001_EX092",
+    "question_id": "ABER_001_Q092",
+    "assessment_state": "deficient",
+    "eln_entry": "Notebook note: 'Experimental details reconstructed from instrument files the following morning.'",
+    "question": "What specific step would help the author write the entry in real time?",
+    "target_answer": "Record observations directly during the experiment instead of reconstructing them afterward."
+  },
+  {
+    "example_id": "ABER_001_EX093",
+    "question_id": "ABER_001_Q093",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Fermentation monitoring. 08:00 inoculation complete. 08:45 gas production visible. 09:30 foam level increased. 10:15 antifoam added. Entries made during monitoring.",
+    "question": "How could the author improve real-time recording without rewriting the entry?",
+    "target_answer": "No major improvement is needed; the entry already shows contemporaneous recording during monitoring."
+  },
+  {
+    "example_id": "ABER_001_EX094",
+    "question_id": "ABER_001_Q094",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Record contains only an attachment placeholder and no written observations.",
+    "question": "What should the author do to ensure the entry is written during the experiment?",
+    "target_answer": "Add observations directly during the experiment so there is visible evidence of ongoing documentation."
+  },
+  {
+    "example_id": "ABER_001_EX095",
+    "question_id": "ABER_001_Q095",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Data analysis workflow notes describe cleaning datasets, removing outliers, and generating plots. The sequence of work is documented but no timing evidence is included.",
+    "question": "What advice would help the author complete the notebook entry contemporaneously?",
+    "target_answer": "Document analysis decisions as they are made rather than relying solely on a later summary."
+  },
+  {
+    "example_id": "ABER_001_EX096",
+    "question_id": "ABER_001_Q096",
+    "assessment_state": "deficient",
+    "eln_entry": "Entry states final conclusions only and notes that laboratory observations were remembered after the experiment ended.",
+    "question": "What specific improvement would help the author write the entry while the experiment is ongoing?",
+    "target_answer": "Capture observations and decisions during the experiment instead of recording conclusions afterward."
+  },
+  {
+    "example_id": "ABER_001_EX097",
+    "question_id": "ABER_001_Q097",
+    "assessment_state": "satisfactory",
+    "eln_entry": "High-temperature oxidation study. 12:05 furnace reached target temperature. 12:22 sample color darkened. 12:48 surface scale visible. 13:00 cooling initiated. Notes logged during each stage.",
+    "question": "How could the author ensure the entry is written during the active experimental phase?",
+    "target_answer": "The entry already achieves this by documenting observations throughout the active phases of the experiment."
+  },
+  {
+    "example_id": "ABER_001_EX098",
+    "question_id": "ABER_001_Q098",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Blank results section beneath the heading 'Sensor Calibration'.",
+    "question": "What feedback would help the author avoid delaying the entry writing?",
+    "target_answer": "Record observations during the calibration process rather than leaving the record empty."
+  },
+  {
+    "example_id": "ABER_001_EX099",
+    "question_id": "ABER_001_Q099",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Finite element modelling notes describe mesh refinement iterations and boundary-condition adjustments, but contain no timestamps or evidence of when entries were made.",
+    "question": "How could the author improve real-time recording without altering the entry?",
+    "target_answer": "Future updates could be entered as modelling decisions occur to provide clearer evidence of real-time recording."
+  },
+  {
+    "example_id": "ABER_001_EX100",
+    "question_id": "ABER_001_Q100",
+    "assessment_state": "deficient",
+    "eln_entry": "Summary written after reviewing laboratory paperwork. Experiment described only in retrospect.",
+    "question": "What advice would help the author write the entry while the experiment is being conducted?",
+    "target_answer": "Record observations and actions during the experiment instead of writing the entry retrospectively."
+  },
+  {
+    "example_id": "ABER_001_EX101",
+    "question_id": "ABER_001_Q101",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "FTIR characterization entry records spectral interpretations and identification of key absorption bands. The sequence of analytical work is described, but there are no timestamps or indications of when notes were entered.",
+    "question": "What specific step would help the author complete the entry in real time?",
+    "target_answer": "Record observations and spectral interpretations as they are generated rather than only documenting them afterward."
+  },
+  {
+    "example_id": "ABER_001_EX102",
+    "question_id": "ABER_001_Q102",
+    "assessment_state": "deficient",
+    "eln_entry": "Entry notes that all experimental details were reconstructed from memory after laboratory work had finished.",
+    "question": "What specific improvement would help the author write the entry during the experiment?",
+    "target_answer": "Enter observations directly during the experiment instead of reconstructing them afterward."
+  },
+  {
+    "example_id": "ABER_001_EX103",
+    "question_id": "ABER_001_Q103",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Corrosion exposure study. 08:15 coupon immersed. 09:00 first discoloration visible. 10:10 surface deposits observed. 11:30 coupon removed. Each observation was logged when noticed.",
+    "question": "How could the author ensure the entry is written contemporaneously with the experiment?",
+    "target_answer": "The entry already demonstrates contemporaneous recording by documenting observations as they occurred during the experiment."
+  },
+  {
+    "example_id": "ABER_001_EX104",
+    "question_id": "ABER_001_Q104",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Placeholder record containing only the title 'Viscosity Measurements'.",
+    "question": "What advice would help the author write the entry without delay?",
+    "target_answer": "Record observations during the experiment rather than leaving the record empty."
+  },
+  {
+    "example_id": "ABER_001_EX105",
+    "question_id": "ABER_001_Q105",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Machine-learning model training notes describe parameter tuning and selection of the final model, but provide no evidence of when the entry was written.",
+    "question": "What specific step would help the author write the entry while the experiment is active?",
+    "target_answer": "Document parameter changes and observations at the time they are made during the work."
+  },
+  {
+    "example_id": "ABER_001_EX106",
+    "question_id": "ABER_001_Q106",
+    "assessment_state": "deficient",
+    "eln_entry": "Notebook states: 'Summary created the next day after reviewing saved instrument outputs.'",
+    "question": "How could the author improve real-time recording by writing the entry during the experiment?",
+    "target_answer": "Enter observations and decisions during the experiment instead of summarizing them later."
+  },
+  {
+    "example_id": "ABER_001_EX107",
+    "question_id": "ABER_001_Q107",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Dynamic light scattering measurement. 13:04 sample inserted. 13:12 first run rejected due to dust contamination. 13:19 sample filtered. 13:28 acceptable size distribution obtained. Updates entered throughout the procedure.",
+    "question": "What feedback would help the author complete the notebook entry in real time?",
+    "target_answer": "No significant improvement is needed; the entry already shows observations being recorded during the procedure."
+  },
+  {
+    "example_id": "ABER_001_EX108",
+    "question_id": "ABER_001_Q108",
+    "assessment_state": "not_assessable",
+    "eln_entry": "Record contains only an uploaded file reference and no written notes.",
+    "question": "What specific action would help the author write the entry during the active experimental phase?",
+    "target_answer": "Add written observations during the experiment so the record reflects ongoing activity."
+  },
+  {
+    "example_id": "ABER_001_EX109",
+    "question_id": "ABER_001_Q109",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Materials modelling study includes descriptions of simulation failures and successful reruns. The workflow is captured, but timing evidence is absent.",
+    "question": "How could the author ensure the entry is written without delay?",
+    "target_answer": "Record outcomes and decisions as they occur rather than relying solely on a later summary."
+  },
+  {
+    "example_id": "ABER_001_EX110",
+    "question_id": "ABER_001_Q110",
+    "assessment_state": "deficient",
+    "eln_entry": "Experimental conclusions entered after reviewing laboratory paperwork at the end of the week.",
+    "question": "What advice would help the author write the entry during the experiment?",
+    "target_answer": "Document observations and actions while the experiment is taking place instead of waiting until later."
+  },
+  {
+    "example_id": "ABER_001_EX111",
+    "question_id": "ABER_001_Q111",
+    "assessment_state": "satisfactory",
+    "eln_entry": "Surface tension measurements. 15:00 calibration completed. 15:16 unexpected bubble formation noted. 15:22 sample replaced. 15:41 stable readings obtained. Notes recorded as events occurred.",
+    "question": "What specific improvement would help the user write the entry while the experiment is ongoing?",
+    "target_answer": "The entry already shows real-time recording, so no major improvement is necessary."
+  },
+  {
+    "example_id": "ABER_001_EX112",
+    "question_id": "ABER_001_Q112",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "Spectral data processing notes summarize calibration, baseline correction, and peak fitting. No evidence indicates when the notes were entered.",
+    "question": "How could the author avoid writing the entry after the experiment is completed?",
+    "target_answer": "Record processing decisions and observations as they are made rather than documenting them only afterward."
+  },
+  {
+    "example_id": "ABER_001_EX113",
+    "question_id": "ABER_001_Q113",
+    "assessment_state": "deficient",
+    "eln_entry": "Entry explicitly states that observations were remembered and documented after all laboratory work had ended.",
+    "question": "What feedback would help the author write the entry during the active experimental work?",
+    "target_answer": "Enter observations during the experiment instead of relying on memory after completion."
+  }
+]
