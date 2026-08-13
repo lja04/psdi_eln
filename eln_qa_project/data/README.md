@@ -285,3 +285,16 @@ The dataset has been designed to support:
 - Reproducible dataset construction.
 
 The raw dataset should remain unchanged. Any cleaning, enrichment, or standardisation should be written to processed versions of the dataset rather than modifying the original files.
+
+---
+
+# Rerun Failed
+
+The `rerun_failed` directory contains regenerated outputs for chunks or questions that failed during the original generation process.
+
+Most failures occurred because of temporary issues with the local Ollama server, such as the server crashing or closing a connection unexpectedly.
+
+Failed items were identified using the generation error tracking files and rerun using:
+
+```text
+rerun_failed_chunks.py

@@ -1,0 +1,54 @@
+[
+  {
+    "chunk_id": "ABER_031",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Do Not Conceal Corrections",
+    "rubric_category": "TRA",
+    "core_recommendation": "Do not use correction fluids or methods that obscure original notebook entries.",
+    "why_it_matters": "Preserving original entries maintains record integrity and allows changes to be audited.",
+    "supporting_concepts": "transparency; corrections; audit trail; record integrity",
+    "evidence": "NEVER use Tipp-ex or other white-out liquids.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Scenario; Reasoning",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "ABER_032",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Label Table Columns with Quantities and Units",
+    "rubric_category": "ORD",
+    "core_recommendation": "Label all table columns with the recorded quantity and its appropriate unit.",
+    "why_it_matters": "Properly labelled data tables improve interpretation and reduce ambiguity.",
+    "supporting_concepts": "tables; units; data presentation; labelling",
+    "evidence": "Tables must be written in vertical columns, each column being headed with the quantity and the appropriate units.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "ABER_033",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Create Clear and Labelled Drawings",
+    "rubric_category": "INT",
+    "core_recommendation": "Make drawings large enough for labelling and keep them simple and focused.",
+    "why_it_matters": "Clear diagrams improve understanding of experimental setups and observations.",
+    "supporting_concepts": "drawings; diagrams; labelling; clarity",
+    "evidence": "Drawings should be large enough to allow labelling. Drawings should be simple and to the point.",
+    "llm_assessability": "Partial",
+    "suggested_question_types": "Evaluation; Scenario",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "ABER_034",
+    "source_id": "Aberystwyth_LabNotebook",
+    "chunk_title": "Include Title and Date on Graphs",
+    "rubric_category": "EID",
+    "core_recommendation": "Ensure every graph contains the experimental title and date.",
+    "why_it_matters": "Graph identification supports traceability and links figures to the correct experiment.",
+    "supporting_concepts": "graphs; title; date; identification",
+    "evidence": "Each graph should have the experimental title and the date written clearly.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "chunk_id": "GLA_011",
+    "source_id": "Glasgow_LabNotebook",
+    "chunk_title": "State the Purpose of the Experiment",
+    "rubric_category": "CON",
+    "core_recommendation": "Include a brief statement describing the purpose or hypothesis of the experiment.",
+    "why_it_matters": "Documenting intent provides context for interpreting procedures, observations and conclusions.",
+    "supporting_concepts": "hypothesis; objective; purpose; context",
+    "evidence": "Hypothesis – a brief statement of the purpose of the experiment.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation; Scenario",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "GLA_012",
+    "source_id": "Glasgow_LabNotebook",
+    "chunk_title": "Record Planned Experimental Methods",
+    "rubric_category": "REP",
+    "core_recommendation": "Document how the experiment is intended to be performed, including protocols, materials and calculations.",
+    "why_it_matters": "The planned methodology provides the basis for reproducing and evaluating experimental work.",
+    "supporting_concepts": "methods; protocols; materials; calculations; equipment",
+    "evidence": "Details – this is where you record how you plan to do the experiment - protocols, reagents, materials, calculations and equipment.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation; Scenario",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "GLA_013",
+    "source_id": "Glasgow_LabNotebook",
+    "chunk_title": "Record Actual Experimental Observations",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record what actually happened during the experiment, including deviations from the plan.",
+    "why_it_matters": "Experimental records must capture reality rather than intended actions to support interpretation and troubleshooting.",
+    "supporting_concepts": "observations; deviations; actual outcomes; execution",
+    "evidence": "Observations – this is where you record what actually happened.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation; Scenario",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "GLA_014",
+    "source_id": "Glasgow_LabNotebook",
+    "chunk_title": "Record Raw Experimental Data",
+    "rubric_category": "ORD",
+    "core_recommendation": "Include raw experimental data or references to where the raw data are stored.",
+    "why_it_matters": "Raw data support validation, reanalysis and transparency.",
+    "supporting_concepts": "raw data; data files; observations; evidence",
+    "evidence": "raw experimental data (either actual data written or taped into the notebook, or a reference to the digital data file).",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  }
+]

@@ -1,0 +1,818 @@
+[
+  {
+    "example_id": "ABER_001_Q001_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\nnot_assessable\n\nQuestion:\nDoes the record lack immediate observations or reactions typically found in a contemporaneous entry?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "It’s impossible to determine whether any expected indicators are truly missing without further context.",
+      "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors.",
+      "There isn't enough information to conclude whether anything is conspicuously absent from the record."
+    ],
+    "model_answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q040_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q040",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What strategies could help minimize distractions and create a more focused environment for immediate documentation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\nnot_assessable\n\nQuestion:\nWhat strategies could help minimize distractions and create a more focused environment for immediate documentation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "No specific advice can be provided without further context or understanding of current practices.",
+      "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances.",
+      "The situation is unclear, so no targeted improvement suggestions are possible at this time."
+    ],
+    "model_answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q030_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q030",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Is there a visible sequence of entries that reflects the progression of the experimental work?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\nsatisfactory\n\nQuestion:\nIs there a visible sequence of entries that reflects the progression of the experimental work?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record contains clear evidence indicating contemporaneous recording.",
+      "Visible indicators strongly support a real-time recording process.",
+      "The available evidence conclusively demonstrates that this information was recorded during experimental work."
+    ],
+    "model_answer": "Visible indicators strongly support a real-time recording process.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q035_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q035",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be encouraged to use timestamps or other markers to indicate when entries were made?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\nnot_assessable\n\nQuestion:\nHow can the author be encouraged to use timestamps or other markers to indicate when entries were made?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "No specific advice can be provided without further context or understanding of current practices.",
+      "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances.",
+      "The situation is unclear, so no targeted improvement suggestions are possible at this time."
+    ],
+    "model_answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q040_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q040",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What strategies could help minimize distractions and create a more focused environment for immediate documentation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\ndeficient\n\nQuestion:\nWhat strategies could help minimize distractions and create a more focused environment for immediate documentation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later.",
+      "Make a conscious effort to record observations and details immediately after they occur.",
+      "Develop a habit of pausing briefly during experimental work to document findings directly into the notebook."
+    ],
+    "model_answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q035_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q035",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be encouraged to use timestamps or other markers to indicate when entries were made?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\nsatisfactory\n\nQuestion:\nHow can the author be encouraged to use timestamps or other markers to indicate when entries were made?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The current record keeping practice appears satisfactory; no immediate improvement is needed.",
+      "No specific improvements are required as the existing practices align with contemporaneous recording principles.",
+      "The notebook entry demonstrates good real-time recording habits, and no changes are necessary."
+    ],
+    "model_answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q051_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q051",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there a lack of contextual information that hinders our ability to determine when this record was created?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nIs there a lack of contextual information that hinders our ability to determine when this record was created?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion.",
+      "The evidence allows for some assessment, but limitations prevent complete certainty.",
+      "While there are indicators, the record doesn’t definitively confirm contemporaneous creation."
+    ],
+    "model_answer": "The evidence allows for some assessment, but limitations prevent complete certainty.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q030_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q030",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Is there a visible sequence of entries that reflects the progression of the experimental work?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\ndeficient\n\nQuestion:\nIs there a visible sequence of entries that reflects the progression of the experimental work?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Visible indicators suggest the record was created after the experimental work was completed.",
+      "Explicit statements or characteristics within the record demonstrate delayed recording.",
+      "The available evidence indicates that this information was not recorded during the experiment itself."
+    ],
+    "model_answer": "Explicit statements or characteristics within the record demonstrate delayed recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q002_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\nsatisfactory\n\nQuestion:\nAre details absent suggesting a delayed writing process rather than real-time recording?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent.",
+      "All anticipated elements are present, supporting the conclusion of real-time creation.",
+      "No information appears to be missing that would typically be found in a contemporaneously recorded entry."
+    ],
+    "model_answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q047_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q047",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What factors contribute to the uncertainty surrounding the timing of this record’s creation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\ndeficient\n\nQuestion:\nWhat factors contribute to the uncertainty surrounding the timing of this record’s creation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The lack of visible evidence prevents any reliable determination about recording time.",
+      "It is impossible to assess when this information was recorded based on the available data.",
+      "There’s no discernible evidence to support a conclusion regarding the timing of its creation."
+    ],
+    "model_answer": "The lack of visible evidence prevents any reliable determination about recording time.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q059_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q059",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What are the inherent limitations in determining the precise timing of laboratory notebook entries?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nWhat are the inherent limitations in determining the precise timing of laboratory notebook entries?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion.",
+      "The evidence allows for some assessment, but limitations prevent complete certainty.",
+      "While there are indicators, the record doesn’t definitively confirm contemporaneous creation."
+    ],
+    "model_answer": "The evidence allows for some assessment, but limitations prevent complete certainty.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q002_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nAre details absent suggesting a delayed writing process rather than real-time recording?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording.",
+      "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon.",
+      "There's a slight absence of certain features, but it’s not conclusive evidence of delayed recording."
+    ],
+    "model_answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q051_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q051",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Is there a lack of contextual information that hinders our ability to determine when this record was created?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\nsatisfactory\n\nQuestion:\nIs there a lack of contextual information that hinders our ability to determine when this record was created?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The available evidence allows for a confident determination of contemporaneous recording.",
+      "A clear assessment can be made based on visible indicators within the record.",
+      "It is possible to reliably conclude that this information was recorded during experimental work."
+    ],
+    "model_answer": "A clear assessment can be made based on visible indicators within the record.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q017_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q017",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nAre there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Some elements may suggest contemporaneous recording, but the evidence is not conclusive.",
+      "There are hints of real-time recording, but further clarity would be beneficial.",
+      "The record contains some features that might indicate contemporaneous creation, although this cannot be definitively confirmed."
+    ],
+    "model_answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q016_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q016",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the notebook contain timestamps or date/time entries indicating real-time recording?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\nsatisfactory\n\nQuestion:\nDoes the notebook contain timestamps or date/time entries indicating real-time recording?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record contains clear evidence indicating contemporaneous recording.",
+      "Visible indicators strongly support a real-time recording process.",
+      "The available evidence conclusively demonstrates that this information was recorded during experimental work."
+    ],
+    "model_answer": "Visible indicators strongly support a real-time recording process.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q016_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q016",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the notebook contain timestamps or date/time entries indicating real-time recording?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\nnot_assessable\n\nQuestion:\nDoes the notebook contain timestamps or date/time entries indicating real-time recording?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "There is insufficient visible evidence to determine whether the record was created contemporaneously.",
+      "The available record provides no clues regarding when this information was recorded.",
+      "It is impossible to ascertain from the visible record whether it was written during or after the experimental work."
+    ],
+    "model_answer": "The available record provides no clues regarding when this information was recorded.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q047_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q047",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What factors contribute to the uncertainty surrounding the timing of this record’s creation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nWhat factors contribute to the uncertainty surrounding the timing of this record’s creation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion.",
+      "The evidence allows for some assessment, but limitations prevent complete certainty.",
+      "While there are indicators, the record doesn’t definitively confirm contemporaneous creation."
+    ],
+    "model_answer": "The evidence allows for some assessment, but limitations prevent complete certainty.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q030_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q030",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Is there a visible sequence of entries that reflects the progression of the experimental work?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\nnot_assessable\n\nQuestion:\nIs there a visible sequence of entries that reflects the progression of the experimental work?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "There is insufficient visible evidence to determine whether the record was created contemporaneously.",
+      "The available record provides no clues regarding when this information was recorded.",
+      "It is impossible to ascertain from the visible record whether it was written during or after the experimental work."
+    ],
+    "model_answer": "The available record provides no clues regarding when this information was recorded.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q059_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q059",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What are the inherent limitations in determining the precise timing of laboratory notebook entries?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\nsatisfactory\n\nQuestion:\nWhat are the inherent limitations in determining the precise timing of laboratory notebook entries?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The available evidence allows for a confident determination of contemporaneous recording.",
+      "A clear assessment can be made based on visible indicators within the record.",
+      "It is possible to reliably conclude that this information was recorded during experimental work."
+    ],
+    "model_answer": "A clear assessment can be made based on visible indicators within the record.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q011_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q011",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are specific details omitted that would be expected if recorded while the experiment was in progress?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\nsatisfactory\n\nQuestion:\nAre specific details omitted that would be expected if recorded while the experiment was in progress?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent.",
+      "All anticipated elements are present, supporting the conclusion of real-time creation.",
+      "No information appears to be missing that would typically be found in a contemporaneously recorded entry."
+    ],
+    "model_answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q059_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q059",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What are the inherent limitations in determining the precise timing of laboratory notebook entries?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\nnot_assessable\n\nQuestion:\nWhat are the inherent limitations in determining the precise timing of laboratory notebook entries?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record provides insufficient information to determine whether it reflects contemporaneous recording.",
+      "It is not possible to make a reliable assessment about when this entry was created.",
+      "A conclusive determination about the timing of recording cannot be made from the available evidence."
+    ],
+    "model_answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q040_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q040",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What strategies could help minimize distractions and create a more focused environment for immediate documentation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nWhat strategies could help minimize distractions and create a more focused environment for immediate documentation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Consider briefly pausing to record key observations immediately after they occur.",
+      "Try incorporating more immediate reactions or reflections into the notebook entries.",
+      "A slight adjustment towards more immediate documentation could further enhance real-time recording."
+    ],
+    "model_answer": "Try incorporating more immediate reactions or reflections into the notebook entries.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q059_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q059",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What are the inherent limitations in determining the precise timing of laboratory notebook entries?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\ndeficient\n\nQuestion:\nWhat are the inherent limitations in determining the precise timing of laboratory notebook entries?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The lack of visible evidence prevents any reliable determination about recording time.",
+      "It is impossible to assess when this information was recorded based on the available data.",
+      "There’s no discernible evidence to support a conclusion regarding the timing of its creation."
+    ],
+    "model_answer": "The lack of visible evidence prevents any reliable determination about recording time.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q047_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q047",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What factors contribute to the uncertainty surrounding the timing of this record’s creation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\nsatisfactory\n\nQuestion:\nWhat factors contribute to the uncertainty surrounding the timing of this record’s creation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The available evidence allows for a confident determination of contemporaneous recording.",
+      "A clear assessment can be made based on visible indicators within the record.",
+      "It is possible to reliably conclude that this information was recorded during experimental work."
+    ],
+    "model_answer": "The available evidence allows for a confident determination of contemporaneous recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q001_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\nsatisfactory\n\nQuestion:\nDoes the record lack immediate observations or reactions typically found in a contemporaneous entry?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent.",
+      "All anticipated elements are present, supporting the conclusion of real-time creation.",
+      "No information appears to be missing that would typically be found in a contemporaneously recorded entry."
+    ],
+    "model_answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q040_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q040",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What strategies could help minimize distractions and create a more focused environment for immediate documentation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\nsatisfactory\n\nQuestion:\nWhat strategies could help minimize distractions and create a more focused environment for immediate documentation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The current record keeping practice appears satisfactory; no immediate improvement is needed.",
+      "No specific improvements are required as the existing practices align with contemporaneous recording principles.",
+      "The notebook entry demonstrates good real-time recording habits, and no changes are necessary."
+    ],
+    "model_answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q002_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\nnot_assessable\n\nQuestion:\nAre details absent suggesting a delayed writing process rather than real-time recording?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "It’s impossible to determine whether any expected indicators are truly missing without further context.",
+      "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors.",
+      "There isn't enough information to conclude whether anything is conspicuously absent from the record."
+    ],
+    "model_answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q043_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q043",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What feedback mechanisms could be implemented to reinforce the importance of real-time documentation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\nnot_assessable\n\nQuestion:\nWhat feedback mechanisms could be implemented to reinforce the importance of real-time documentation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "No specific advice can be provided without further context or understanding of current practices.",
+      "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances.",
+      "The situation is unclear, so no targeted improvement suggestions are possible at this time."
+    ],
+    "model_answer": "No specific advice can be provided without further context or understanding of current practices.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q043_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q043",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What feedback mechanisms could be implemented to reinforce the importance of real-time documentation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nWhat feedback mechanisms could be implemented to reinforce the importance of real-time documentation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Consider briefly pausing to record key observations immediately after they occur.",
+      "Try incorporating more immediate reactions or reflections into the notebook entries.",
+      "A slight adjustment towards more immediate documentation could further enhance real-time recording."
+    ],
+    "model_answer": "Consider briefly pausing to record key observations immediately after they occur.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q051_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q051",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Is there a lack of contextual information that hinders our ability to determine when this record was created?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\nnot_assessable\n\nQuestion:\nIs there a lack of contextual information that hinders our ability to determine when this record was created?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record provides insufficient information to determine whether it reflects contemporaneous recording.",
+      "It is not possible to make a reliable assessment about when this entry was created.",
+      "A conclusive determination about the timing of recording cannot be made from the available evidence."
+    ],
+    "model_answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q011_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q011",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are specific details omitted that would be expected if recorded while the experiment was in progress?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nAre specific details omitted that would be expected if recorded while the experiment was in progress?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording.",
+      "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon.",
+      "There's a slight absence of certain features, but it’s not conclusive evidence of delayed recording."
+    ],
+    "model_answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q016_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q016",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the notebook contain timestamps or date/time entries indicating real-time recording?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\ndeficient\n\nQuestion:\nDoes the notebook contain timestamps or date/time entries indicating real-time recording?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Visible indicators suggest the record was created after the experimental work was completed.",
+      "Explicit statements or characteristics within the record demonstrate delayed recording.",
+      "The available evidence indicates that this information was not recorded during the experiment itself."
+    ],
+    "model_answer": "Visible indicators suggest the record was created after the experimental work was completed.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q035_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q035",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be encouraged to use timestamps or other markers to indicate when entries were made?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nHow can the author be encouraged to use timestamps or other markers to indicate when entries were made?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Consider briefly pausing to record key observations immediately after they occur.",
+      "Try incorporating more immediate reactions or reflections into the notebook entries.",
+      "A slight adjustment towards more immediate documentation could further enhance real-time recording."
+    ],
+    "model_answer": "Try incorporating more immediate reactions or reflections into the notebook entries.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q017_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q017",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\nsatisfactory\n\nQuestion:\nAre there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record contains clear evidence indicating contemporaneous recording.",
+      "Visible indicators strongly support a real-time recording process.",
+      "The available evidence conclusively demonstrates that this information was recorded during experimental work."
+    ],
+    "model_answer": "Visible indicators strongly support a real-time recording process.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q017_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q017",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\ndeficient\n\nQuestion:\nAre there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Visible indicators suggest the record was created after the experimental work was completed.",
+      "Explicit statements or characteristics within the record demonstrate delayed recording.",
+      "The available evidence indicates that this information was not recorded during the experiment itself."
+    ],
+    "model_answer": "Explicit statements or characteristics within the record demonstrate delayed recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q035_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q035",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be encouraged to use timestamps or other markers to indicate when entries were made?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\ndeficient\n\nQuestion:\nHow can the author be encouraged to use timestamps or other markers to indicate when entries were made?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later.",
+      "Make a conscious effort to record observations and details immediately after they occur.",
+      "Develop a habit of pausing briefly during experimental work to document findings directly into the notebook."
+    ],
+    "model_answer": "Make a conscious effort to record observations and details immediately after they occur.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q001_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\ndeficient\n\nQuestion:\nDoes the record lack immediate observations or reactions typically found in a contemporaneous entry?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent.",
+      "The lack of several key details strongly suggests that this record was created after the experimental work.",
+      "Notable elements commonly found in real-time records are missing, raising concerns about its authenticity."
+    ],
+    "model_answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q043_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q043",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What feedback mechanisms could be implemented to reinforce the importance of real-time documentation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\nsatisfactory\n\nQuestion:\nWhat feedback mechanisms could be implemented to reinforce the importance of real-time documentation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The current record keeping practice appears satisfactory; no immediate improvement is needed.",
+      "No specific improvements are required as the existing practices align with contemporaneous recording principles.",
+      "The notebook entry demonstrates good real-time recording habits, and no changes are necessary."
+    ],
+    "model_answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q002_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\ndeficient\n\nQuestion:\nAre details absent suggesting a delayed writing process rather than real-time recording?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent.",
+      "The lack of several key details strongly suggests that this record was created after the experimental work.",
+      "Notable elements commonly found in real-time records are missing, raising concerns about its authenticity."
+    ],
+    "model_answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q011_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q011",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are specific details omitted that would be expected if recorded while the experiment was in progress?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\ndeficient\n\nQuestion:\nAre specific details omitted that would be expected if recorded while the experiment was in progress?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent.",
+      "The lack of several key details strongly suggests that this record was created after the experimental work.",
+      "Notable elements commonly found in real-time records are missing, raising concerns about its authenticity."
+    ],
+    "model_answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q030_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q030",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there a visible sequence of entries that reflects the progression of the experimental work?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nIs there a visible sequence of entries that reflects the progression of the experimental work?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Some elements may suggest contemporaneous recording, but the evidence is not conclusive.",
+      "There are hints of real-time recording, but further clarity would be beneficial.",
+      "The record contains some features that might indicate contemporaneous creation, although this cannot be definitively confirmed."
+    ],
+    "model_answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q017_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q017",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\nnot_assessable\n\nQuestion:\nAre there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "There is insufficient visible evidence to determine whether the record was created contemporaneously.",
+      "The available record provides no clues regarding when this information was recorded.",
+      "It is impossible to ascertain from the visible record whether it was written during or after the experimental work."
+    ],
+    "model_answer": "The available record provides no clues regarding when this information was recorded.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q051_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q051",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Is there a lack of contextual information that hinders our ability to determine when this record was created?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\ndeficient\n\nQuestion:\nIs there a lack of contextual information that hinders our ability to determine when this record was created?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The lack of visible evidence prevents any reliable determination about recording time.",
+      "It is impossible to assess when this information was recorded based on the available data.",
+      "There’s no discernible evidence to support a conclusion regarding the timing of its creation."
+    ],
+    "model_answer": "The lack of visible evidence prevents any reliable determination about recording time.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q047_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q047",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What factors contribute to the uncertainty surrounding the timing of this record’s creation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nUncertainty\n\nAssessment state:\nnot_assessable\n\nQuestion:\nWhat factors contribute to the uncertainty surrounding the timing of this record’s creation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "The record provides insufficient information to determine whether it reflects contemporaneous recording.",
+      "It is not possible to make a reliable assessment about when this entry was created.",
+      "A conclusive determination about the timing of recording cannot be made from the available evidence."
+    ],
+    "model_answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q016_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q016",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the notebook contain timestamps or date/time entries indicating real-time recording?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nEvidence\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nDoes the notebook contain timestamps or date/time entries indicating real-time recording?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Some elements may suggest contemporaneous recording, but the evidence is not conclusive.",
+      "There are hints of real-time recording, but further clarity would be beneficial.",
+      "The record contains some features that might indicate contemporaneous creation, although this cannot be definitively confirmed."
+    ],
+    "model_answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q011_not_assessable",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q011",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are specific details omitted that would be expected if recorded while the experiment was in progress?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\nnot_assessable\n\nQuestion:\nAre specific details omitted that would be expected if recorded while the experiment was in progress?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "It’s impossible to determine whether any expected indicators are truly missing without further context.",
+      "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors.",
+      "There isn't enough information to conclude whether anything is conspicuously absent from the record."
+    ],
+    "model_answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q001_partially_satisfactory",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nMissing Information\n\nAssessment state:\npartially_satisfactory\n\nQuestion:\nDoes the record lack immediate observations or reactions typically found in a contemporaneous entry?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording.",
+      "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon.",
+      "There's a slight absence of certain features, but it’s not conclusive evidence of delayed recording."
+    ],
+    "model_answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  },
+  {
+    "example_id": "ABER_001_Q043_deficient",
+    "chunk_id": "ABER_001",
+    "question_id": "ABER_001_Q043",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What feedback mechanisms could be implemented to reinforce the importance of real-time documentation?",
+    "prompt": "You are providing concise feedback about an electronic laboratory notebook.\n\nQuestion family:\nImprovement\n\nAssessment state:\ndeficient\n\nQuestion:\nWhat feedback mechanisms could be implemented to reinforce the importance of real-time documentation?\n\nProvide one concise feedback response.\n",
+    "reference_answers": [
+      "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later.",
+      "Make a conscious effort to record observations and details immediately after they occur.",
+      "Develop a habit of pausing briefly during experimental work to document findings directly into the notebook."
+    ],
+    "model_answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later.",
+    "base_model": "/iridisfs/home/la3g22/psdi_eln/models/Gemma-3-12B-IT",
+    "lora_adapter": "/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora"
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "example_id": "ABER_001_EX045",
+    "scenario_id": "ABER_001_EX045",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "family_purpose": "To provide constructive feedback on real-time recording practices.",
+    "assessment_state": "satisfactory",
+    "eln_entry": "2024-03-15 10:15: Initial setup complete. Sample 001 loaded. Baseline reading: 2.3V. Adjusted resistor to 10kΩ. 10:25: Voltage stabilized at 2.4V. 10:35: Minor fluctuation observed; recalibrated sensor. 10:45: Data logged. Next step: repeat with sample 002.",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "state_answer_panel": [
+      "The current record keeping practice appears satisfactory; no immediate improvement is needed.",
+      "No specific improvements are required as the existing practices align with contemporaneous recording principles.",
+      "The notebook entry demonstrates good real-time recording habits, and no changes are necessary."
+    ],
+    "target_answer": "The ELN entry includes timestamps and sequential observations, showing real-time recording. The immediate adjustments and troubleshooting notes confirm contemporaneous documentation, supporting satisfactory practices.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX001",
+    "scenario_id": "ABER_001_EX001",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "family_purpose": "To determine if specific elements indicative of contemporaneous recording are absent.",
+    "assessment_state": "satisfactory",
+    "eln_entry": "2024-03-15 10:12: Initial setup complete. Sample 1 loaded. Temperature stable at 25°C. Observing slight color change at 10:15. Adjusted pH to 7.2. Reaction started at 10:20. No visible precipitate. Stirring at 300 RPM. Note: Check pH again in 15 minutes.",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "state_answer_panel": [
+      "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent.",
+      "All anticipated elements are present, supporting the conclusion of real-time creation.",
+      "No information appears to be missing that would typically be found in a contemporaneously recorded entry."
+    ],
+    "target_answer": "The entry includes a timestamp, real-time observations, and immediate adjustments, indicating contemporaneous recording during the experiment.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX060",
+    "scenario_id": "ABER_001_EX060",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "family_purpose": "To assess the determinability of real-time recording from entries.",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "2024-03-15 14:20: Observed reaction initiation. Temperature rose to 35°C. Adjusted heater setting. Next step: monitor for 10 minutes. Note: forgot to record initial temp. Will add later.",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "state_answer_panel": [
+      "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion.",
+      "The evidence allows for some assessment, but limitations prevent complete certainty.",
+      "While there are indicators, the record doesn’t definitively confirm contemporaneous creation."
+    ],
+    "target_answer": "The entry includes a timestamp and immediate observation, suggesting real-time recording. However, the note about adding a missing initial temperature later introduces uncertainty about the timing of all entries.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX005",
+    "scenario_id": "ABER_001_EX005",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "family_purpose": "To determine if specific elements indicative of contemporaneous recording are absent.",
+    "assessment_state": "satisfactory",
+    "eln_entry": "2024-03-15 14:23: Initial setup complete. Sample 3B-7 loaded. Voltage at 1.8V. Observed slight flicker at 14:25. Adjusted resistor to 220Ω. Flicker resolved. Data logged at 14:30. Next step: repeat test with sample 3B-8.",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "state_answer_panel": [
+      "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent.",
+      "All anticipated elements are present, supporting the conclusion of real-time creation.",
+      "No information appears to be missing that would typically be found in a contemporaneously recorded entry."
+    ],
+    "target_answer": "The entry includes a timestamp, immediate observations, and real-time adjustments, indicating contemporaneous recording. The sequential log and troubleshooting notes support real-time creation.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX049",
+    "scenario_id": "ABER_001_EX049",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "family_purpose": "To assess the determinability of real-time recording from entries.",
+    "assessment_state": "deficient",
+    "eln_entry": "Experiment: pH Titration of Vinegar. Date: 2024-03-15. Observed endpoint at 25.3 mL. Calculated concentration: 0.098 M. Notes: Used 0.1 M NaOH. Initial pH 2.8. Endpoint confirmed with phenolphthalein. No further observations. Data compiled after lab session.",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "state_answer_panel": [
+      "The lack of visible evidence prevents any reliable determination about recording time.",
+      "It is impossible to assess when this information was recorded based on the available data.",
+      "There’s no discernible evidence to support a conclusion regarding the timing of its creation."
+    ],
+    "target_answer": "The entry shows data compiled after the lab session, including a calculated concentration and endpoint without real-time observations, making it impossible to determine the timing of the record.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX026",
+    "scenario_id": "ABER_001_EX026",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "family_purpose": "To determine if visible evidence supports contemporaneous recording.",
+    "assessment_state": "not_assessable",
+    "eln_entry": "2024-03-15 10:12: Initial setup complete. Sample 001 loaded. Observed baseline signal at 2.3V. Adjusted gain to 1.5x. No noise detected. Next step: apply stimulus. Note: need to check calibration before proceeding.",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "state_answer_panel": [
+      "There is insufficient visible evidence to determine whether the record was created contemporaneously.",
+      "The available record provides no clues regarding when this information was recorded.",
+      "It is impossible to ascertain from the visible record whether it was written during or after the experimental work."
+    ],
+    "target_answer": "The timestamp and immediate observations suggest the entry was made during the experiment. The mention of 'next step' and 'need to check calibration' indicates ongoing, real-time documentation.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX035",
+    "scenario_id": "ABER_001_EX035",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q035",
+    "question_family": "Improvement",
+    "family_purpose": "To provide constructive feedback on real-time recording practices.",
+    "assessment_state": "deficient",
+    "eln_entry": "Experiment on pH sensitivity of dye conducted on 10/5/23. Initial pH 6.5, color light blue. Added NaOH to reach pH 9.5; color shifted to dark blue. Noted temperature 22°C. Final observation: color change consistent with expected behavior. No further testing performed.",
+    "question": "How can the author be encouraged to use timestamps or other markers to indicate when entries were made?",
+    "state_answer_panel": [
+      "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later.",
+      "Make a conscious effort to record observations and details immediately after they occur.",
+      "Develop a habit of pausing briefly during experimental work to document findings directly into the notebook."
+    ],
+    "target_answer": "The entry lacks timestamps for key observations, suggesting delayed recording. The author should document findings immediately during experiments to ensure accurate and timely records.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX017",
+    "scenario_id": "ABER_001_EX017",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q017",
+    "question_family": "Evidence",
+    "family_purpose": "To determine if visible evidence supports contemporaneous recording.",
+    "assessment_state": "deficient",
+    "eln_entry": "2024-03-15 14:20: Initial setup complete. Sample 001 loaded. Observed slight discoloration at 14:25. Adjusted pH to 7.2. 14:30: Baseline stable. 14:45: Minor fluctuation detected; recalibrated sensor. 15:00: Data collection initiated.",
+    "question": "Are there visible annotations or corrections made directly within the experimental record, suggesting immediate adjustments?",
+    "state_answer_panel": [
+      "Visible indicators suggest the record was created after the experimental work was completed.",
+      "Explicit statements or characteristics within the record demonstrate delayed recording.",
+      "The available evidence indicates that this information was not recorded during the experiment itself."
+    ],
+    "target_answer": "The ELN entry includes timestamps and immediate observations, indicating notes were made during experimental work. The sequential adjustments and real-time data collection support contemporaneous recording.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX008",
+    "scenario_id": "ABER_001_EX008",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "family_purpose": "To determine if specific elements indicative of contemporaneous recording are absent.",
+    "assessment_state": "not_assessable",
+    "eln_entry": "2023-10-05 14:30: Initial setup complete. Sample 1 loaded. No visible contamination. 14:45: Run started. 15:10: Baseline established. 15:25: Anomaly detected. 15:35: Data saved. 16:00: End of experiment. Notes to be added later.",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "state_answer_panel": [
+      "It’s impossible to determine whether any expected indicators are truly missing without further context.",
+      "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors.",
+      "There isn't enough information to conclude whether anything is conspicuously absent from the record."
+    ],
+    "target_answer": "The absence of a clear timestamp on the final note and the mention of adding notes later suggest uncertainty about whether the record was completed during experimental work.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX002",
+    "scenario_id": "ABER_001_EX002",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "family_purpose": "To determine if specific elements indicative of contemporaneous recording are absent.",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "2024-03-15 10:15: Initial setup complete. Sample 001 loaded. Observed baseline signal at 1.2V. Adjusted gain to 10x. No significant noise. Next step: apply stimulus. [Note: Need to check calibration later today.]",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "state_answer_panel": [
+      "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording.",
+      "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon.",
+      "There's a slight absence of certain features, but it’s not conclusive evidence of delayed recording."
+    ],
+    "target_answer": "The entry includes a timestamp and immediate observations, suggesting real-time recording. However, the note about calibration is vague and lacks a specific time, creating uncertainty about when it was added.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX054",
+    "scenario_id": "ABER_001_EX054",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "family_purpose": "To assess the determinability of real-time recording from entries.",
+    "assessment_state": "not_assessable",
+    "eln_entry": "2024-03-15 14:23: Sample 03-15-2024 prepared. Initial pH 7.2. Adjusted to 7.4 with NaOH. Observed slight clouding. Rechecked after 10 min; clouding resolved. Next step: incubation at 37°C.",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "state_answer_panel": [
+      "The record provides insufficient information to determine whether it reflects contemporaneous recording.",
+      "It is not possible to make a reliable assessment about when this entry was created.",
+      "A conclusive determination about the timing of recording cannot be made from the available evidence."
+    ],
+    "target_answer": "The entry includes a timestamp and immediate observations, but lacks details on when the clouding was first noticed or if adjustments were made in real-time, creating uncertainty about contemporaneous recording.",
+    "generator_model": "qwen3:8b"
+  },
+  {
+    "example_id": "ABER_001_EX006",
+    "scenario_id": "ABER_001_EX006",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "family_purpose": "To determine if specific elements indicative of contemporaneous recording are absent.",
+    "assessment_state": "partially_satisfactory",
+    "eln_entry": "2024-03-15 10:15: Initial setup complete. Sample 1 loaded. Observed baseline signal at 2.3V. Adjusted gain to 1.5x. Uncertain if signal is stable; need to monitor further. No notes on calibration checks.",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "state_answer_panel": [
+      "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording.",
+      "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon.",
+      "There's a slight absence of certain features, but it’s not conclusive evidence of delayed recording."
+    ],
+    "target_answer": "The entry includes a timestamp and immediate observations, suggesting contemporaneous recording. However, the absence of calibration checks and uncertainty about signal stability introduces ambiguity about the timing of certain notes.",
+    "generator_model": "qwen3:8b"
+  }
+]

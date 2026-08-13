@@ -1,0 +1,28 @@
+[
+  {
+    "chunk_id": "PENN_012",
+    "source_id": "Pennsylvania_LabNotebook",
+    "chunk_title": "Record Experimental Aims and Rationale",
+    "rubric_category": "CON",
+    "core_recommendation": "Record the aim and rationale of the experiment.",
+    "why_it_matters": "The rationale provides context for experimental design decisions.",
+    "supporting_concepts": "aims; rationale; experimental purpose",
+    "evidence": "Aim: What was the rationale for designing the experiment in this way",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "PENN_013",
+    "source_id": "Pennsylvania_LabNotebook",
+    "chunk_title": "Record Detailed Methods",
+    "rubric_category": "REP",
+    "core_recommendation": "Record methods in as much detail as possible.",
+    "why_it_matters": "Detailed methods are essential for reproducing experiments.",
+    "supporting_concepts": "methods; procedures; reproducibility",
+    "evidence": "Material and Methods: Please be as detailed as possible",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Missing Information; Scenario",
+    "source_tier": "B"
+  }
+]

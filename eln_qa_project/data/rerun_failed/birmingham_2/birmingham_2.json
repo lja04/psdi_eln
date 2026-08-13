@@ -1,0 +1,15 @@
+[
+  {
+    "chunk_id": "BHAM_020",
+    "source_id": "Birmingham_LabNotebook",
+    "chunk_title": "Suggest Experimental Improvements",
+    "rubric_category": "ANL",
+    "core_recommendation": "Document possible improvements to the experiment.",
+    "why_it_matters": "Improvement suggestions support learning and future experimental design.",
+    "supporting_concepts": "improvement; experimental design; reflection",
+    "evidence": "possible improvements etc.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Scenario; Reasoning; Evaluation",
+    "source_tier": "B"
+  }
+]

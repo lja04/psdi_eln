@@ -1,0 +1,54 @@
+[
+  {
+    "chunk_id": "WISC_005",
+    "source_id": "Wisconsin_LabNotebook",
+    "chunk_title": "Describe Goals and Approach",
+    "rubric_category": "CON",
+    "core_recommendation": "Describe what is being accomplished and how it will be achieved.",
+    "why_it_matters": "Understanding goals and intended methods improves interpretability.",
+    "supporting_concepts": "objectives; methods; planning",
+    "evidence": "Description of what you’re trying to accomplish and how",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "WISC_006",
+    "source_id": "Wisconsin_LabNotebook",
+    "chunk_title": "Record Detailed Experimental Information",
+    "rubric_category": "REP",
+    "core_recommendation": "Record detailed experimental information.",
+    "why_it_matters": "Detailed documentation supports interpretation and reproduction of research.",
+    "supporting_concepts": "detail; methods; reproducibility",
+    "evidence": "Details, details, details",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Reasoning",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "WISC_017",
+    "source_id": "Wisconsin_LabNotebook",
+    "chunk_title": "Record Mistakes and Data Collection Problems",
+    "rubric_category": "TRA",
+    "core_recommendation": "Record mistakes, problems and lapses in data collection.",
+    "why_it_matters": "Recording problems provides transparency and supports interpretation of results.",
+    "supporting_concepts": "mistakes; problems; data collection",
+    "evidence": "Details of mistakes, problems, or lapses in data collection",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Reasoning; Scenario",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "WISC_018",
+    "source_id": "Wisconsin_LabNotebook",
+    "chunk_title": "Record Protocol Changes",
+    "rubric_category": "REP",
+    "core_recommendation": "Record changes in protocol.",
+    "why_it_matters": "Protocol deviations may influence outcomes and are necessary for reproducibility.",
+    "supporting_concepts": "protocol changes; deviations; methods",
+    "evidence": "Changes in protocol",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation; Scenario",
+    "source_tier": "B"
+  }
+]

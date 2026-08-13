@@ -1,0 +1,54 @@
+[
+  {
+    "chunk_id": "READ_027",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Processed Raw Data",
+    "rubric_category": "ORD",
+    "core_recommendation": "Record processed raw data.",
+    "why_it_matters": "Processed data provide a bridge between raw measurements and conclusions.",
+    "supporting_concepts": "processed data; analysis; results",
+    "evidence": "Raw data processed",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "READ_028",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Outstanding Tasks",
+    "rubric_category": "ORG",
+    "core_recommendation": "Record key tasks that need to be completed.",
+    "why_it_matters": "Task tracking helps manage project progress and priorities.",
+    "supporting_concepts": "tasks; planning; project management",
+    "evidence": "Key tasks to complete",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Scenario",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "READ_029",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Information Sources",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record facts and figures together with their source.",
+    "why_it_matters": "Source attribution allows information to be verified and revisited.",
+    "supporting_concepts": "facts; figures; source attribution",
+    "evidence": "Facts and figures, along with where the information was obtained from",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation; Reasoning",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "READ_030",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Task Guidance",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record guidance used to complete specific tasks.",
+    "why_it_matters": "Documenting guidance provides traceability for project decisions and methods.",
+    "supporting_concepts": "guidance; procedures; traceability",
+    "evidence": "Guidance on how to complete specific tasks",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  }
+]

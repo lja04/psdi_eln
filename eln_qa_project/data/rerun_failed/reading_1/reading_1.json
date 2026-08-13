@@ -1,0 +1,41 @@
+[
+  {
+    "chunk_id": "READ_013",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Make Records Understandable to Others",
+    "rubric_category": "INT",
+    "core_recommendation": "Write records so that others can continue the work from where it stopped.",
+    "why_it_matters": "Research continuity depends on records being understandable by other people.",
+    "supporting_concepts": "continuity; understandability; collaboration",
+    "evidence": "your lab-book should be understandable by other people, so somebody could continue the work from the point where you finished.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Scenario; Reasoning",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "READ_014",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Record Notes During the Experiment",
+    "rubric_category": "ORD",
+    "core_recommendation": "Write notes while carrying out the experiment rather than later.",
+    "why_it_matters": "Real-time note taking reduces the likelihood of forgotten details.",
+    "supporting_concepts": "real-time notes; observations; documentation",
+    "evidence": "write your notes in your book in the lab at the time you are doing the experiment, not later on.",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Scenario",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "READ_015",
+    "source_id": "Reading_LabNotebook",
+    "chunk_title": "Date Every Page",
+    "rubric_category": "EID",
+    "core_recommendation": "Date every page of the notebook.",
+    "why_it_matters": "Consistent dating improves chronology and record navigation.",
+    "supporting_concepts": "dates; pages; chronology",
+    "evidence": "Remember to date every page",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  }
+]

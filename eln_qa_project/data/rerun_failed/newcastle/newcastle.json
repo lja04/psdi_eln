@@ -1,0 +1,41 @@
+[
+  {
+    "chunk_id": "NEWC_011",
+    "source_id": "Newcastle_LabNotebook",
+    "chunk_title": "Include Non-Text Experimental Outputs",
+    "rubric_category": "TRC",
+    "core_recommendation": "Record photographs, graphs and other non-easily recordable data within the research record.",
+    "why_it_matters": "Supporting outputs often contain important experimental evidence.",
+    "supporting_concepts": "graphs; photographs; supporting data",
+    "evidence": "Include photographs, graphs and other non-easily recordable data",
+    "llm_assessability": "Partial",
+    "suggested_question_types": "Missing Information; Evaluation",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "NEWC_012",
+    "source_id": "Newcastle_LabNotebook",
+    "chunk_title": "Do Not Erase Incorrect Entries",
+    "rubric_category": "TRA",
+    "core_recommendation": "Do not erase incorrect entries.",
+    "why_it_matters": "Maintaining the original record preserves transparency and auditability.",
+    "supporting_concepts": "audit trail; record integrity; errors",
+    "evidence": "Have incorrect entries erased. These instead should be struck through with a single line",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Reasoning; Scenario",
+    "source_tier": "B"
+  },
+  {
+    "chunk_id": "NEWC_013",
+    "source_id": "Newcastle_LabNotebook",
+    "chunk_title": "Correct Errors with a Single Strike-Through",
+    "rubric_category": "TRA",
+    "core_recommendation": "Correct errors by striking through them with a single line.",
+    "why_it_matters": "Single-line corrections preserve readability of the original content.",
+    "supporting_concepts": "corrections; error handling; audit trail",
+    "evidence": "These instead should be struck through with a single line",
+    "llm_assessability": "Yes",
+    "suggested_question_types": "Evaluation; Scenario",
+    "source_tier": "B"
+  }
+]

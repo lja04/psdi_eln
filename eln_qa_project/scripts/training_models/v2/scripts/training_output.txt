@@ -1,0 +1,59 @@
+(training_env) (training_env) [la3g22@cotton01 scripts]$ python train_aber_001_gemma.py 
+Loaded training rows: 384
+Formatted training examples: 384
+
+Example training prompt:
+You are providing concise feedback about an electronic laboratory notebook.
+
+Question family:
+Missing Information
+
+Assessment state:
+deficient
+
+Question:
+Is there a lack of detail regarding initial observations and reactions to the experiment?
+
+Provide one concise feedback response.
+
+Expected completion:
+The lack of several key details strongly suggests that this record was created after the experimental work.
+
+Loading tokeniser...
+Loading Gemma 3 12B in 4-bit...
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 1065/1065 [00:15<00:00, 70.92it/s]
+Base model loaded in 4-bit.
+Adding EOS to train dataset: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 384/384 [00:00<00:00, 54118.23 examples/s]
+Tokenizing train dataset: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 384/384 [00:00<00:00, 6589.07 examples/s]
+Building labels for train dataset: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████| 384/384 [00:00<00:00, 15074.43 examples/s]
+Truncating train dataset: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 384/384 [00:00<00:00, 18725.01 examples/s]
+Dropping fully masked examples from train dataset: 100%|████████████████████████████████████████████████████████████████████████████████████████████| 384/384 [00:00<00:00, 29347.90 examples/s]
+[RANK 0] Detected kernel version 4.18.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+trainable params: 68,456,448 || all params: 12,255,781,488 || trainable%: 0.5586
+
+Starting QLoRA training...
+[transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'eos_token_id': 1, 'bos_token_id': 2}.
+{'loss': '3.502', 'grad_norm': '5.062', 'learning_rate': '9.583e-05', 'entropy': '2.136', 'num_tokens': '1421', 'mean_token_accuracy': '0.3644', 'epoch': '0.05208'}                            
+{'loss': '2.131', 'grad_norm': '5.281', 'learning_rate': '9.063e-05', 'entropy': '2.153', 'num_tokens': '2852', 'mean_token_accuracy': '0.4794', 'epoch': '0.1042'}                             
+{'loss': '1.495', 'grad_norm': '5.625', 'learning_rate': '8.542e-05', 'entropy': '1.637', 'num_tokens': '4338', 'mean_token_accuracy': '0.6215', 'epoch': '0.1562'}                             
+{'loss': '1.349', 'grad_norm': '12.12', 'learning_rate': '8.021e-05', 'entropy': '1.22', 'num_tokens': '5808', 'mean_token_accuracy': '0.6293', 'epoch': '0.2083'}                              
+{'loss': '0.9421', 'grad_norm': '3.719', 'learning_rate': '7.5e-05', 'entropy': '0.9713', 'num_tokens': '7240', 'mean_token_accuracy': '0.7058', 'epoch': '0.2604'}                             
+{'loss': '0.8598', 'grad_norm': '3.984', 'learning_rate': '6.979e-05', 'entropy': '0.9295', 'num_tokens': '8666', 'mean_token_accuracy': '0.7513', 'epoch': '0.3125'}                           
+{'loss': '0.5831', 'grad_norm': '4.656', 'learning_rate': '6.458e-05', 'entropy': '0.8515', 'num_tokens': '1.009e+04', 'mean_token_accuracy': '0.8176', 'epoch': '0.3646'}                      
+{'loss': '0.4867', 'grad_norm': '2.953', 'learning_rate': '5.937e-05', 'entropy': '0.572', 'num_tokens': '1.152e+04', 'mean_token_accuracy': '0.8623', 'epoch': '0.4167'}                       
+{'loss': '0.4899', 'grad_norm': '5.625', 'learning_rate': '5.417e-05', 'entropy': '0.3916', 'num_tokens': '1.298e+04', 'mean_token_accuracy': '0.8386', 'epoch': '0.4688'}                      
+{'loss': '0.2995', 'grad_norm': '5.25', 'learning_rate': '4.896e-05', 'entropy': '0.3917', 'num_tokens': '1.442e+04', 'mean_token_accuracy': '0.8862', 'epoch': '0.5208'}                       
+{'loss': '0.3061', 'grad_norm': '4', 'learning_rate': '4.375e-05', 'entropy': '0.3066', 'num_tokens': '1.589e+04', 'mean_token_accuracy': '0.8982', 'epoch': '0.5729'}                          
+{'loss': '0.2849', 'grad_norm': '3.656', 'learning_rate': '3.854e-05', 'entropy': '0.2653', 'num_tokens': '1.729e+04', 'mean_token_accuracy': '0.9085', 'epoch': '0.625'}                       
+{'loss': '0.2097', 'grad_norm': '10.62', 'learning_rate': '3.333e-05', 'entropy': '0.185', 'num_tokens': '1.877e+04', 'mean_token_accuracy': '0.9272', 'epoch': '0.6771'}                       
+{'loss': '0.1203', 'grad_norm': '2.328', 'learning_rate': '2.813e-05', 'entropy': '0.1522', 'num_tokens': '2.022e+04', 'mean_token_accuracy': '0.9474', 'epoch': '0.7292'}                      
+{'loss': '0.2289', 'grad_norm': '3.406', 'learning_rate': '2.292e-05', 'entropy': '0.1858', 'num_tokens': '2.165e+04', 'mean_token_accuracy': '0.929', 'epoch': '0.7812'}                       
+{'loss': '0.1899', 'grad_norm': '2.016', 'learning_rate': '1.771e-05', 'entropy': '0.1666', 'num_tokens': '2.307e+04', 'mean_token_accuracy': '0.9317', 'epoch': '0.8333'}                      
+{'loss': '0.1011', 'grad_norm': '1.383', 'learning_rate': '1.25e-05', 'entropy': '0.1342', 'num_tokens': '2.449e+04', 'mean_token_accuracy': '0.9535', 'epoch': '0.8854'}                       
+{'loss': '0.1322', 'grad_norm': '2.594', 'learning_rate': '7.292e-06', 'entropy': '0.1465', 'num_tokens': '2.595e+04', 'mean_token_accuracy': '0.9477', 'epoch': '0.9375'}                      
+{'loss': '0.08469', 'grad_norm': '1.883', 'learning_rate': '2.083e-06', 'entropy': '0.134', 'num_tokens': '2.741e+04', 'mean_token_accuracy': '0.9665', 'epoch': '0.9896'}                      
+{'train_runtime': '262', 'train_samples_per_second': '1.465', 'train_steps_per_second': '0.366', 'train_loss': '0.7191', 'entropy': '0.1062', 'num_tokens': '2.77e+04', 'mean_token_accuracy': '0.9808', 'epoch': '1'}
+100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 96/96 [04:22<00:00,  2.73s/it]
+
+Training finished.
+LoRA adapter saved to: /iridisfs/home/la3g22/psdi_eln/eln_qa_project/scripts/second_training_model_test/scripts/ABER_001_gemma3_12b_qlora

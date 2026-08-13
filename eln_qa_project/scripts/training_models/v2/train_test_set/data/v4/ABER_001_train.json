@@ -1,0 +1,3842 @@
+[
+  {
+    "example_id": "ABER_001_Q015_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q015",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there a lack of detail regarding initial observations and reactions to the experiment?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q013_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q013",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack any indication of immediate troubleshooting or adjustments made during the experimental process?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q048_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q048",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "To what extent can we rely on the visible evidence to determine when this information was recorded?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q041_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q037_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q037",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be supported in developing a consistent routine for documenting their work as it progresses?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q060_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q034_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q034",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What techniques would help ensure that all relevant details are captured in real-time, rather than being overlooked or forgotten?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q009_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q009",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there an absence of any indication of iterative thinking or adjustments made during the experiment?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q028_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q028",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there any notes indicating that observations were recorded immediately after they were made?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q023_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q023",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there any notes indicating immediate troubleshooting or problem-solving steps taken during the experimental process?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q021_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q021",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the record contain references to specific equipment settings or environmental conditions recorded during the experiment?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q034_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q034",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What techniques would help ensure that all relevant details are captured in real-time, rather than being overlooked or forgotten?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q024_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q024",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the record contain descriptions of unexpected results or deviations from the planned procedure, documented in real-time?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q041_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q031_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q031",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be encouraged to incorporate more immediate observations and reflections into their notebook entries?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q029_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q029",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record contain references to specific individuals present during the experiment, suggesting real-time collaboration and documentation?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q038_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q038",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What resources or training would be helpful in improving real-time record keeping skills?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q029_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q029",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record contain references to specific individuals present during the experiment, suggesting real-time collaboration and documentation?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q038_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q038",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What resources or training would be helpful in improving real-time record keeping skills?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q021_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q021",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the record contain references to specific equipment settings or environmental conditions recorded during the experiment?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q028_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q028",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there any notes indicating that observations were recorded immediately after they were made?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q015_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q015",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there a lack of detail regarding initial observations and reactions to the experiment?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q029_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q029",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the record contain references to specific individuals present during the experiment, suggesting real-time collaboration and documentation?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q012_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q012",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there a noticeable gap between observations and their documentation, suggesting delayed recording?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q014_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q014",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there missing descriptions of unexpected results or deviations from the planned procedure?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q053_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q026_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q022_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q022",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Is there evidence of iterative thinking and adjustments made directly within the notebook as the experiment progressed?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q008_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q003_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q003",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there an absence of spontaneous notes or reflections indicative of immediate documentation?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q018_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q018",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Can you identify any sequential numbering or page references that indicate a continuous recording process?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q009_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q009",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there an absence of any indication of iterative thinking or adjustments made during the experiment?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q009_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q009",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there an absence of any indication of iterative thinking or adjustments made during the experiment?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q012_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q012",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there a noticeable gap between observations and their documentation, suggesting delayed recording?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q006_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q060_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q032_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q049_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q031_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q031",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be encouraged to incorporate more immediate observations and reflections into their notebook entries?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q037_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q037",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be supported in developing a consistent routine for documenting their work as it progresses?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q054_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q009_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q009",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there an absence of any indication of iterative thinking or adjustments made during the experiment?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q003_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q003",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there an absence of spontaneous notes or reflections indicative of immediate documentation?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q053_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q039_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q027_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q027",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there evidence of immediate data capture and analysis as it occurred?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q029_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q029",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the record contain references to specific individuals present during the experiment, suggesting real-time collaboration and documentation?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q055_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q055",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "To what degree can we be certain about the timing of creation for this particular record, considering potential biases or inaccuracies?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q004_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q004",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack the immediacy and detail expected from contemporaneous entries?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q052_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q052",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "How reliable is the available evidence in establishing whether this entry reflects real-time data capture?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q027_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q027",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there evidence of immediate data capture and analysis as it occurred?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q012_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q012",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there a noticeable gap between observations and their documentation, suggesting delayed recording?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q037_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q037",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be supported in developing a consistent routine for documenting their work as it progresses?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q055_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q055",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "To what degree can we be certain about the timing of creation for this particular record, considering potential biases or inaccuracies?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q008_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q013_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q013",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack any indication of immediate troubleshooting or adjustments made during the experimental process?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q019_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q026_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q042_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q042",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "Could providing templates or structured formats facilitate more efficient contemporaneous recording?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q046_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q046",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Given the available information, is it possible to confidently assert whether this entry reflects contemporaneous data capture?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q018_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q018",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Can you identify any sequential numbering or page references that indicate a continuous recording process?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q027_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q027",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Is there evidence of immediate data capture and analysis as it occurred?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q054_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q048_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q048",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "To what extent can we rely on the visible evidence to determine when this information was recorded?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q042_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q042",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "Could providing templates or structured formats facilitate more efficient contemporaneous recording?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q052_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q052",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "How reliable is the available evidence in establishing whether this entry reflects real-time data capture?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q023_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q023",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there any notes indicating immediate troubleshooting or problem-solving steps taken during the experimental process?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q033_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q033",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be reminded to pause briefly during experimental work to document key findings and observations?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q055_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q055",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "To what degree can we be certain about the timing of creation for this particular record, considering potential biases or inaccuracies?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q038_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q038",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What resources or training would be helpful in improving real-time record keeping skills?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q041_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q012_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q012",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there a noticeable gap between observations and their documentation, suggesting delayed recording?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q010_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q010",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack the sense of immediacy and directness associated with contemporaneous writing?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q041_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q020_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q053_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q020_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q046_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q046",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Given the available information, is it possible to confidently assert whether this entry reflects contemporaneous data capture?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q053_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q013_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q013",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack any indication of immediate troubleshooting or adjustments made during the experimental process?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q026_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q021_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q021",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the record contain references to specific equipment settings or environmental conditions recorded during the experiment?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q036_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q036",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What organizational methods could facilitate more efficient and immediate recording of experimental data?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q027_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q027",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Is there evidence of immediate data capture and analysis as it occurred?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q010_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q010",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack the sense of immediacy and directness associated with contemporaneous writing?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q026_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q036_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q036",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What organizational methods could facilitate more efficient and immediate recording of experimental data?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q039_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q048_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q048",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "To what extent can we rely on the visible evidence to determine when this information was recorded?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q012_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q012",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there a noticeable gap between observations and their documentation, suggesting delayed recording?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q041_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q033_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q033",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be reminded to pause briefly during experimental work to document key findings and observations?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q031_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q031",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be encouraged to incorporate more immediate observations and reflections into their notebook entries?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q058_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q015_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q015",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there a lack of detail regarding initial observations and reactions to the experiment?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q033_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q033",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be reminded to pause briefly during experimental work to document key findings and observations?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q034_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q034",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What techniques would help ensure that all relevant details are captured in real-time, rather than being overlooked or forgotten?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q045_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q006_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q060_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q058_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q028_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q028",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any notes indicating that observations were recorded immediately after they were made?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q031_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q031",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be encouraged to incorporate more immediate observations and reflections into their notebook entries?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q005_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q007_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q007",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack the sequential flow and immediate responses characteristic of real-time documentation?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q034_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q034",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What techniques would help ensure that all relevant details are captured in real-time, rather than being overlooked or forgotten?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q032_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q010_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q010",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack the sense of immediacy and directness associated with contemporaneous writing?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q024_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q024",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the record contain descriptions of unexpected results or deviations from the planned procedure, documented in real-time?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q021_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q021",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the record contain references to specific equipment settings or environmental conditions recorded during the experiment?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q056_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q056",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What additional information would be needed to definitively determine when this entry was created?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q006_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q014_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q014",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there missing descriptions of unexpected results or deviations from the planned procedure?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q032_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q045_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q056_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q056",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What additional information would be needed to definitively determine when this entry was created?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q004_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q004",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack the immediacy and detail expected from contemporaneous entries?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q007_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q007",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack the sequential flow and immediate responses characteristic of real-time documentation?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q004_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q004",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack the immediacy and detail expected from contemporaneous entries?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q024_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q024",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record contain descriptions of unexpected results or deviations from the planned procedure, documented in real-time?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q022_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q022",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there evidence of iterative thinking and adjustments made directly within the notebook as the experiment progressed?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q044_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q044",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be encouraged to actively engage with their notebook during experimental work, rather than treating it as a passive repository for later entries?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q045_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q052_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q052",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "How reliable is the available evidence in establishing whether this entry reflects real-time data capture?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q019_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q042_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q042",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "Could providing templates or structured formats facilitate more efficient contemporaneous recording?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q004_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q004",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack the immediacy and detail expected from contemporaneous entries?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q042_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q042",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "Could providing templates or structured formats facilitate more efficient contemporaneous recording?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q013_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q013",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack any indication of immediate troubleshooting or adjustments made during the experimental process?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q008_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q020_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q054_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q037_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q037",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be supported in developing a consistent routine for documenting their work as it progresses?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q054_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q037_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q037",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be supported in developing a consistent routine for documenting their work as it progresses?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q046_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q046",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Given the available information, is it possible to confidently assert whether this entry reflects contemporaneous data capture?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q024_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q024",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the record contain descriptions of unexpected results or deviations from the planned procedure, documented in real-time?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q058_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q026_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q019_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q014_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q014",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are there missing descriptions of unexpected results or deviations from the planned procedure?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q006_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q004_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q004",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack the immediacy and detail expected from contemporaneous entries?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q027_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q027",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Is there evidence of immediate data capture and analysis as it occurred?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q015_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q015",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there a lack of detail regarding initial observations and reactions to the experiment?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q026_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q050_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q050",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What assumptions are being made about the timing of recording, and how might these assumptions be challenged?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q053_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q046_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q046",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Given the available information, is it possible to confidently assert whether this entry reflects contemporaneous data capture?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q055_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q055",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "To what degree can we be certain about the timing of creation for this particular record, considering potential biases or inaccuracies?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q010_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q010",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack the sense of immediacy and directness associated with contemporaneous writing?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q018_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q018",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Can you identify any sequential numbering or page references that indicate a continuous recording process?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q056_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q056",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What additional information would be needed to definitively determine when this entry was created?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q018_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q018",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Can you identify any sequential numbering or page references that indicate a continuous recording process?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q041_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q038_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q038",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What resources or training would be helpful in improving real-time record keeping skills?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q032_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q034_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q034",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What techniques would help ensure that all relevant details are captured in real-time, rather than being overlooked or forgotten?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q037_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q037",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be supported in developing a consistent routine for documenting their work as it progresses?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q034_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q034",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What techniques would help ensure that all relevant details are captured in real-time, rather than being overlooked or forgotten?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q057_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q057",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "How might external factors influence our assessment of the timing of recording?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q013_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q013",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack any indication of immediate troubleshooting or adjustments made during the experimental process?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q053_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q055_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q055",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "To what degree can we be certain about the timing of creation for this particular record, considering potential biases or inaccuracies?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q009_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q009",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there an absence of any indication of iterative thinking or adjustments made during the experiment?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q034_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q034",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What techniques would help ensure that all relevant details are captured in real-time, rather than being overlooked or forgotten?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q032_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q014_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q014",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are there missing descriptions of unexpected results or deviations from the planned procedure?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q019_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q022_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q022",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Is there evidence of iterative thinking and adjustments made directly within the notebook as the experiment progressed?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q025_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q025",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there any indications that the notebook was physically present and used during the experiment?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q008_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q036_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q036",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What organizational methods could facilitate more efficient and immediate recording of experimental data?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q025_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q025",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there any indications that the notebook was physically present and used during the experiment?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q034_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q034",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What techniques would help ensure that all relevant details are captured in real-time, rather than being overlooked or forgotten?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q048_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q048",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "To what extent can we rely on the visible evidence to determine when this information was recorded?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q052_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q052",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "How reliable is the available evidence in establishing whether this entry reflects real-time data capture?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q036_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q036",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What organizational methods could facilitate more efficient and immediate recording of experimental data?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q025_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q025",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any indications that the notebook was physically present and used during the experiment?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q049_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q039_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q006_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q044_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q044",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be encouraged to actively engage with their notebook during experimental work, rather than treating it as a passive repository for later entries?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q007_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q007",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack the sequential flow and immediate responses characteristic of real-time documentation?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q057_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q057",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "How might external factors influence our assessment of the timing of recording?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q018_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q018",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Can you identify any sequential numbering or page references that indicate a continuous recording process?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q042_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q042",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "Could providing templates or structured formats facilitate more efficient contemporaneous recording?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q007_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q007",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack the sequential flow and immediate responses characteristic of real-time documentation?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q054_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q029_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q029",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the record contain references to specific individuals present during the experiment, suggesting real-time collaboration and documentation?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q024_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q024",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the record contain descriptions of unexpected results or deviations from the planned procedure, documented in real-time?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q014_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q014",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are there missing descriptions of unexpected results or deviations from the planned procedure?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q044_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q044",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be encouraged to actively engage with their notebook during experimental work, rather than treating it as a passive repository for later entries?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q050_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q050",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What assumptions are being made about the timing of recording, and how might these assumptions be challenged?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q028_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q028",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there any notes indicating that observations were recorded immediately after they were made?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q057_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q057",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "How might external factors influence our assessment of the timing of recording?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q012_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q012",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there a noticeable gap between observations and their documentation, suggesting delayed recording?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q028_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q028",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there any notes indicating that observations were recorded immediately after they were made?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q024_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q024",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the record contain descriptions of unexpected results or deviations from the planned procedure, documented in real-time?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q048_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q048",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "To what extent can we rely on the visible evidence to determine when this information was recorded?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q048_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q048",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "To what extent can we rely on the visible evidence to determine when this information was recorded?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q006_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q028_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q028",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there any notes indicating that observations were recorded immediately after they were made?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q039_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q039_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q003_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q003",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there an absence of spontaneous notes or reflections indicative of immediate documentation?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q023_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q023",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there any notes indicating immediate troubleshooting or problem-solving steps taken during the experimental process?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q021_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q021",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record contain references to specific equipment settings or environmental conditions recorded during the experiment?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q021_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q021",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record contain references to specific equipment settings or environmental conditions recorded during the experiment?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q054_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q055_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q055",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "To what degree can we be certain about the timing of creation for this particular record, considering potential biases or inaccuracies?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q044_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q044",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be encouraged to actively engage with their notebook during experimental work, rather than treating it as a passive repository for later entries?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q031_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q031",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be encouraged to incorporate more immediate observations and reflections into their notebook entries?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q023_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q023",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there any notes indicating immediate troubleshooting or problem-solving steps taken during the experimental process?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q032_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q060_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q003_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q003",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there an absence of spontaneous notes or reflections indicative of immediate documentation?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q020_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q041_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q036_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q036",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What organizational methods could facilitate more efficient and immediate recording of experimental data?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q014_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q014",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are there missing descriptions of unexpected results or deviations from the planned procedure?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q008_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q032_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q014_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q014",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are there missing descriptions of unexpected results or deviations from the planned procedure?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q057_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q057",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "How might external factors influence our assessment of the timing of recording?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q046_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q046",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Given the available information, is it possible to confidently assert whether this entry reflects contemporaneous data capture?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q008_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q058_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q053_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q049_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q056_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q056",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What additional information would be needed to definitively determine when this entry was created?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q022_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q022",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Is there evidence of iterative thinking and adjustments made directly within the notebook as the experiment progressed?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q058_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q056_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q056",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What additional information would be needed to definitively determine when this entry was created?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q005_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q049_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q033_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q033",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be reminded to pause briefly during experimental work to document key findings and observations?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q003_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q003",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there an absence of spontaneous notes or reflections indicative of immediate documentation?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q007_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q007",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack the sequential flow and immediate responses characteristic of real-time documentation?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q025_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q025",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any indications that the notebook was physically present and used during the experiment?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q020_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q041_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q048_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q048",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "To what extent can we rely on the visible evidence to determine when this information was recorded?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q012_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q012",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there a noticeable gap between observations and their documentation, suggesting delayed recording?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q060_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q024_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q024",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record contain descriptions of unexpected results or deviations from the planned procedure, documented in real-time?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q018_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q018",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Can you identify any sequential numbering or page references that indicate a continuous recording process?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q004_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q004",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack the immediacy and detail expected from contemporaneous entries?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q027_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q027",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Is there evidence of immediate data capture and analysis as it occurred?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q050_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q050",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What assumptions are being made about the timing of recording, and how might these assumptions be challenged?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q027_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q027",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Is there evidence of immediate data capture and analysis as it occurred?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q050_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q050",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What assumptions are being made about the timing of recording, and how might these assumptions be challenged?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q038_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q038",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What resources or training would be helpful in improving real-time record keeping skills?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q055_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q055",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "To what degree can we be certain about the timing of creation for this particular record, considering potential biases or inaccuracies?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q045_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q057_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q057",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "How might external factors influence our assessment of the timing of recording?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q052_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q052",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "How reliable is the available evidence in establishing whether this entry reflects real-time data capture?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q057_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q057",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "How might external factors influence our assessment of the timing of recording?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q005_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q032_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q010_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q010",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack the sense of immediacy and directness associated with contemporaneous writing?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q010_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q010",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack the sense of immediacy and directness associated with contemporaneous writing?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q055_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q055",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "To what degree can we be certain about the timing of creation for this particular record, considering potential biases or inaccuracies?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q044_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q044",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be encouraged to actively engage with their notebook during experimental work, rather than treating it as a passive repository for later entries?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q013_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q013",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack any indication of immediate troubleshooting or adjustments made during the experimental process?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q050_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q050",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What assumptions are being made about the timing of recording, and how might these assumptions be challenged?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q023_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q023",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any notes indicating immediate troubleshooting or problem-solving steps taken during the experimental process?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q007_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q007",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack the sequential flow and immediate responses characteristic of real-time documentation?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q023_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q023",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any notes indicating immediate troubleshooting or problem-solving steps taken during the experimental process?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q026_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q048_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q048",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "To what extent can we rely on the visible evidence to determine when this information was recorded?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q058_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q014_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q014",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are there missing descriptions of unexpected results or deviations from the planned procedure?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q044_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q044",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be encouraged to actively engage with their notebook during experimental work, rather than treating it as a passive repository for later entries?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q029_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q029",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the record contain references to specific individuals present during the experiment, suggesting real-time collaboration and documentation?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q009_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q009",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there an absence of any indication of iterative thinking or adjustments made during the experiment?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q037_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q037",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be supported in developing a consistent routine for documenting their work as it progresses?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q033_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q033",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be reminded to pause briefly during experimental work to document key findings and observations?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q005_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q019_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q052_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q052",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "How reliable is the available evidence in establishing whether this entry reflects real-time data capture?",
+    "answer": "The record provides insufficient information to determine whether it reflects contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q018_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q018",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Can you identify any sequential numbering or page references that indicate a continuous recording process?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q060_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q026_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q006_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q036_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q036",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What organizational methods could facilitate more efficient and immediate recording of experimental data?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q012_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q012",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there a noticeable gap between observations and their documentation, suggesting delayed recording?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q036_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q036",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What organizational methods could facilitate more efficient and immediate recording of experimental data?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q056_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q056",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What additional information would be needed to definitively determine when this entry was created?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q009_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q009",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there an absence of any indication of iterative thinking or adjustments made during the experiment?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q050_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q050",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What assumptions are being made about the timing of recording, and how might these assumptions be challenged?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q005_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q042_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q042",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "Could providing templates or structured formats facilitate more efficient contemporaneous recording?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q021_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q021",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the record contain references to specific equipment settings or environmental conditions recorded during the experiment?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q003_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q003",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there an absence of spontaneous notes or reflections indicative of immediate documentation?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q024_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q024",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the record contain descriptions of unexpected results or deviations from the planned procedure, documented in real-time?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q046_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q046",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Given the available information, is it possible to confidently assert whether this entry reflects contemporaneous data capture?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q033_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q033",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be reminded to pause briefly during experimental work to document key findings and observations?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q003_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q003",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there an absence of spontaneous notes or reflections indicative of immediate documentation?",
+    "answer": "While most expected indicators are present, some minor details might be absent, but this doesn’t definitively suggest delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q009_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q009",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there an absence of any indication of iterative thinking or adjustments made during the experiment?",
+    "answer": "The lack of several key details strongly suggests that this record was created after the experimental work."
+  },
+  {
+    "example_id": "ABER_001_Q031_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q031",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be encouraged to incorporate more immediate observations and reflections into their notebook entries?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q020_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q037_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q037",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be supported in developing a consistent routine for documenting their work as it progresses?",
+    "answer": "No specific advice can be provided without further context or understanding of current practices."
+  },
+  {
+    "example_id": "ABER_001_Q045_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q038_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q038",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What resources or training would be helpful in improving real-time record keeping skills?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q038_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q038",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What resources or training would be helpful in improving real-time record keeping skills?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q015_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q015",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there a lack of detail regarding initial observations and reactions to the experiment?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q052_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q052",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "How reliable is the available evidence in establishing whether this entry reflects real-time data capture?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q042_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q042",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "Could providing templates or structured formats facilitate more efficient contemporaneous recording?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q005_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q004_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q004",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack the immediacy and detail expected from contemporaneous entries?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q003_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q003",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there an absence of spontaneous notes or reflections indicative of immediate documentation?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q007_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q007",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack the sequential flow and immediate responses characteristic of real-time documentation?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q013_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q013",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack any indication of immediate troubleshooting or adjustments made during the experimental process?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q044_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q044",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be encouraged to actively engage with their notebook during experimental work, rather than treating it as a passive repository for later entries?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q036_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q036",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What organizational methods could facilitate more efficient and immediate recording of experimental data?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q010_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q010",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack the sense of immediacy and directness associated with contemporaneous writing?",
+    "answer": "It’s impossible to determine whether any expected indicators are truly missing without further context."
+  },
+  {
+    "example_id": "ABER_001_Q060_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q019_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q039_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q054_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q042_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q042",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "Could providing templates or structured formats facilitate more efficient contemporaneous recording?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q054_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q054",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there alternative explanations for the record’s characteristics that could challenge the assumption of contemporaneous recording?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q020_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q033_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q033",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be reminded to pause briefly during experimental work to document key findings and observations?",
+    "answer": "Try incorporating more immediate reactions or reflections into the notebook entries."
+  },
+  {
+    "example_id": "ABER_001_Q031_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q031",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be encouraged to incorporate more immediate observations and reflections into their notebook entries?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q023_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q023",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there any notes indicating immediate troubleshooting or problem-solving steps taken during the experimental process?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q010_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q010",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack the sense of immediacy and directness associated with contemporaneous writing?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q020_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q004_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q004",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack the immediacy and detail expected from contemporaneous entries?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q045_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q057_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q057",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "How might external factors influence our assessment of the timing of recording?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q039_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q044_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q044",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be encouraged to actively engage with their notebook during experimental work, rather than treating it as a passive repository for later entries?",
+    "answer": "It’s difficult to suggest improvements without more information about the author’s workflow and circumstances."
+  },
+  {
+    "example_id": "ABER_001_Q049_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q049_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q058_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q028_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q028",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there any notes indicating that observations were recorded immediately after they were made?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q015_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q015",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Is there a lack of detail regarding initial observations and reactions to the experiment?",
+    "answer": "All anticipated elements are present, supporting the conclusion of real-time creation."
+  },
+  {
+    "example_id": "ABER_001_Q022_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q022",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Is there evidence of iterative thinking and adjustments made directly within the notebook as the experiment progressed?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q039_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q029_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q029",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the record contain references to specific individuals present during the experiment, suggesting real-time collaboration and documentation?",
+    "answer": "Visible indicators strongly support a real-time recording process."
+  },
+  {
+    "example_id": "ABER_001_Q008_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q025_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q025",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there any indications that the notebook was physically present and used during the experiment?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q007_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q007",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack the sequential flow and immediate responses characteristic of real-time documentation?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q029_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q029",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the record contain references to specific individuals present during the experiment, suggesting real-time collaboration and documentation?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q025_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q025",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there any indications that the notebook was physically present and used during the experiment?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q031_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q031",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be encouraged to incorporate more immediate observations and reflections into their notebook entries?",
+    "answer": "Make a conscious effort to record observations and details immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q056_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q056",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What additional information would be needed to definitively determine when this entry was created?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q022_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q022",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there evidence of iterative thinking and adjustments made directly within the notebook as the experiment progressed?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q050_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q050",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What assumptions are being made about the timing of recording, and how might these assumptions be challenged?",
+    "answer": "The lack of visible evidence prevents any reliable determination about recording time."
+  },
+  {
+    "example_id": "ABER_001_Q045_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "answer": "Prioritize writing in the laboratory as experiments are performed, rather than delaying until later."
+  },
+  {
+    "example_id": "ABER_001_Q046_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q046",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Given the available information, is it possible to confidently assert whether this entry reflects contemporaneous data capture?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q023_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q023",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there any notes indicating immediate troubleshooting or problem-solving steps taken during the experimental process?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q033_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q033",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be reminded to pause briefly during experimental work to document key findings and observations?",
+    "answer": "No specific improvements are required as the existing practices align with contemporaneous recording principles."
+  },
+  {
+    "example_id": "ABER_001_Q005_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q050_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q050",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What assumptions are being made about the timing of recording, and how might these assumptions be challenged?",
+    "answer": "A clear assessment can be made based on visible indicators within the record."
+  },
+  {
+    "example_id": "ABER_001_Q052_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q052",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "How reliable is the available evidence in establishing whether this entry reflects real-time data capture?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q015_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q015",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Is there a lack of detail regarding initial observations and reactions to the experiment?",
+    "answer": "Significant indicators expected in a contemporaneously recorded entry are conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q057_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q057",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "How might external factors influence our assessment of the timing of recording?",
+    "answer": "The evidence allows for some assessment, but limitations prevent complete certainty."
+  },
+  {
+    "example_id": "ABER_001_Q060_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q053_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q022_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q022",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Is there evidence of iterative thinking and adjustments made directly within the notebook as the experiment progressed?",
+    "answer": "The record contains clear evidence indicating contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q049_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  },
+  {
+    "example_id": "ABER_001_Q028_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q028",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any notes indicating that observations were recorded immediately after they were made?",
+    "answer": "There are hints of real-time recording, but further clarity would be beneficial."
+  },
+  {
+    "example_id": "ABER_001_Q027_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q027",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Is there evidence of immediate data capture and analysis as it occurred?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q019_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "Explicit statements or characteristics within the record demonstrate delayed recording."
+  },
+  {
+    "example_id": "ABER_001_Q005_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q005",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there missing contextual details that would be present if recorded during the experiment?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q019_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q056_deficient_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q056",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What additional information would be needed to definitively determine when this entry was created?",
+    "answer": "It is impossible to assess when this information was recorded based on the available data."
+  },
+  {
+    "example_id": "ABER_001_Q045_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q045",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What practical tips could help the author overcome common barriers to real-time record keeping?",
+    "answer": "The current record keeping practice appears satisfactory; no immediate improvement is needed."
+  },
+  {
+    "example_id": "ABER_001_Q022_not_assessable_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q022",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Is there evidence of iterative thinking and adjustments made directly within the notebook as the experiment progressed?",
+    "answer": "There is insufficient visible evidence to determine whether the record was created contemporaneously."
+  },
+  {
+    "example_id": "ABER_001_Q038_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q038",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What resources or training would be helpful in improving real-time record keeping skills?",
+    "answer": "Consider briefly pausing to record key observations immediately after they occur."
+  },
+  {
+    "example_id": "ABER_001_Q006_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q006",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there a noticeable absence of any initial thoughts or questions arising directly from the experimental process?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q025_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q025",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there any indications that the notebook was physically present and used during the experiment?",
+    "answer": "The available record provides no clues regarding when this information was recorded."
+  },
+  {
+    "example_id": "ABER_001_Q013_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q013",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack any indication of immediate troubleshooting or adjustments made during the experimental process?",
+    "answer": "The record contains all expected indicators for contemporaneous recording; nothing is conspicuously absent."
+  },
+  {
+    "example_id": "ABER_001_Q021_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q021",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the record contain references to specific equipment settings or environmental conditions recorded during the experiment?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q025_deficient_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q025",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there any indications that the notebook was physically present and used during the experiment?",
+    "answer": "Visible indicators suggest the record was created after the experimental work was completed."
+  },
+  {
+    "example_id": "ABER_001_Q049_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q049",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any ambiguities or inconsistencies in the record that make it difficult to ascertain its timing?",
+    "answer": "Some elements suggest real-time recording, but uncertainty remains regarding a definitive conclusion."
+  },
+  {
+    "example_id": "ABER_001_Q008_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q008",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are there missing details that would typically be captured during a live recording of events?",
+    "answer": "The absence of certain features doesn’t necessarily indicate delayed recording; it could be due to other factors."
+  },
+  {
+    "example_id": "ABER_001_Q015_partially_satisfactory_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q015",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Is there a lack of detail regarding initial observations and reactions to the experiment?",
+    "answer": "The record is mostly consistent with contemporaneous creation, though some elements could be elaborated upon."
+  },
+  {
+    "example_id": "ABER_001_Q046_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q046",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Given the available information, is it possible to confidently assert whether this entry reflects contemporaneous data capture?",
+    "answer": "The available evidence allows for a confident determination of contemporaneous recording."
+  },
+  {
+    "example_id": "ABER_001_Q018_partially_satisfactory_A1",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q018",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Can you identify any sequential numbering or page references that indicate a continuous recording process?",
+    "answer": "Some elements may suggest contemporaneous recording, but the evidence is not conclusive."
+  },
+  {
+    "example_id": "ABER_001_Q058_not_assessable_A2",
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "It is not possible to make a reliable assessment about when this entry was created."
+  }
+]

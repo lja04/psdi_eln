@@ -62,3 +62,5 @@ Loads the base model with the trained LoRA adapter and evaluates it on the same 
 ### evaluate_results.py
 
 Compares the baseline and fine-tuned model using assessment accuracy, human-rated answer quality, concept coverage, and accuracy by assessment state.
+
+The final model is saved in the folder `ABER_001_qwen3_lora`.

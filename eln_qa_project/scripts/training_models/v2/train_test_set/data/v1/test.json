@@ -1,0 +1,338 @@
+[
+  {
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "answer": "No information appears to be missing that would typically be found in a contemporaneously recorded entry."
+  },
+  {
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "answer": "There's a slight absence of certain features, but it’s not conclusive evidence of delayed recording."
+  },
+  {
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "answer": "Notable elements commonly found in real-time records are missing, raising concerns about its authenticity."
+  },
+  {
+    "question_id": "ABER_001_Q001",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Does the record lack immediate observations or reactions typically found in a contemporaneous entry?",
+    "answer": "There isn't enough information to conclude whether anything is conspicuously absent from the record."
+  },
+  {
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "answer": "No information appears to be missing that would typically be found in a contemporaneously recorded entry."
+  },
+  {
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "answer": "There's a slight absence of certain features, but it’s not conclusive evidence of delayed recording."
+  },
+  {
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "answer": "Notable elements commonly found in real-time records are missing, raising concerns about its authenticity."
+  },
+  {
+    "question_id": "ABER_001_Q002",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are details absent suggesting a delayed writing process rather than real-time recording?",
+    "answer": "There isn't enough information to conclude whether anything is conspicuously absent from the record."
+  },
+  {
+    "question_id": "ABER_001_Q011",
+    "question_family": "Missing Information",
+    "assessment_state": "satisfactory",
+    "question": "Are specific details omitted that would be expected if recorded while the experiment was in progress?",
+    "answer": "No information appears to be missing that would typically be found in a contemporaneously recorded entry."
+  },
+  {
+    "question_id": "ABER_001_Q011",
+    "question_family": "Missing Information",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are specific details omitted that would be expected if recorded while the experiment was in progress?",
+    "answer": "There's a slight absence of certain features, but it’s not conclusive evidence of delayed recording."
+  },
+  {
+    "question_id": "ABER_001_Q011",
+    "question_family": "Missing Information",
+    "assessment_state": "deficient",
+    "question": "Are specific details omitted that would be expected if recorded while the experiment was in progress?",
+    "answer": "Notable elements commonly found in real-time records are missing, raising concerns about its authenticity."
+  },
+  {
+    "question_id": "ABER_001_Q011",
+    "question_family": "Missing Information",
+    "assessment_state": "not_assessable",
+    "question": "Are specific details omitted that would be expected if recorded while the experiment was in progress?",
+    "answer": "There isn't enough information to conclude whether anything is conspicuously absent from the record."
+  },
+  {
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "The available evidence conclusively demonstrates that this information was recorded during experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "The record contains some features that might indicate contemporaneous creation, although this cannot be definitively confirmed."
+  },
+  {
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "The available evidence indicates that this information was not recorded during the experiment itself."
+  },
+  {
+    "question_id": "ABER_001_Q020",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Are there visible signs of immediate data entry, such as handwritten notes or calculations directly related to experimental observations?",
+    "answer": "It is impossible to ascertain from the visible record whether it was written during or after the experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "The available evidence conclusively demonstrates that this information was recorded during experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "The record contains some features that might indicate contemporaneous creation, although this cannot be definitively confirmed."
+  },
+  {
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "The available evidence indicates that this information was not recorded during the experiment itself."
+  },
+  {
+    "question_id": "ABER_001_Q026",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the writing style suggest a continuous recording process rather than a retrospective account?",
+    "answer": "It is impossible to ascertain from the visible record whether it was written during or after the experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "satisfactory",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "The available evidence conclusively demonstrates that this information was recorded during experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "partially_satisfactory",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "The record contains some features that might indicate contemporaneous creation, although this cannot be definitively confirmed."
+  },
+  {
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "deficient",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "The available evidence indicates that this information was not recorded during the experiment itself."
+  },
+  {
+    "question_id": "ABER_001_Q019",
+    "question_family": "Evidence",
+    "assessment_state": "not_assessable",
+    "question": "Does the notebook contain sketches or diagrams drawn during the experiment, indicating real-time observation and documentation?",
+    "answer": "It is impossible to ascertain from the visible record whether it was written during or after the experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "The notebook entry demonstrates good real-time recording habits, and no changes are necessary."
+  },
+  {
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "A slight adjustment towards more immediate documentation could further enhance real-time recording."
+  },
+  {
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "Develop a habit of pausing briefly during experimental work to document findings directly into the notebook."
+  },
+  {
+    "question_id": "ABER_001_Q041",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How might incorporating checklists or prompts encourage more complete real-time record keeping?",
+    "answer": "The situation is unclear, so no targeted improvement suggestions are possible at this time."
+  },
+  {
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "The notebook entry demonstrates good real-time recording habits, and no changes are necessary."
+  },
+  {
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "A slight adjustment towards more immediate documentation could further enhance real-time recording."
+  },
+  {
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "Develop a habit of pausing briefly during experimental work to document findings directly into the notebook."
+  },
+  {
+    "question_id": "ABER_001_Q032",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "What specific strategies could promote a habit of recording data as it is generated during experiments?",
+    "answer": "The situation is unclear, so no targeted improvement suggestions are possible at this time."
+  },
+  {
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "satisfactory",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "The notebook entry demonstrates good real-time recording habits, and no changes are necessary."
+  },
+  {
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "partially_satisfactory",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "A slight adjustment towards more immediate documentation could further enhance real-time recording."
+  },
+  {
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "deficient",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "Develop a habit of pausing briefly during experimental work to document findings directly into the notebook."
+  },
+  {
+    "question_id": "ABER_001_Q039",
+    "question_family": "Improvement",
+    "assessment_state": "not_assessable",
+    "question": "How can the author be motivated to prioritize contemporaneous recording over post-experiment writing?",
+    "answer": "The situation is unclear, so no targeted improvement suggestions are possible at this time."
+  },
+  {
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "It is possible to reliably conclude that this information was recorded during experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "While there are indicators, the record doesn’t definitively confirm contemporaneous creation."
+  },
+  {
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "There’s no discernible evidence to support a conclusion regarding the timing of its creation."
+  },
+  {
+    "question_id": "ABER_001_Q060",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "How confident can we be in concluding that this entry accurately reflects the time of experimental work?",
+    "answer": "A conclusive determination about the timing of recording cannot be made from the available evidence."
+  },
+  {
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "It is possible to reliably conclude that this information was recorded during experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "While there are indicators, the record doesn’t definitively confirm contemporaneous creation."
+  },
+  {
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "There’s no discernible evidence to support a conclusion regarding the timing of its creation."
+  },
+  {
+    "question_id": "ABER_001_Q053",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "What limitations exist in assessing the timing of this recorded information based solely on visible clues?",
+    "answer": "A conclusive determination about the timing of recording cannot be made from the available evidence."
+  },
+  {
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "satisfactory",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "It is possible to reliably conclude that this information was recorded during experimental work."
+  },
+  {
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "partially_satisfactory",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "While there are indicators, the record doesn’t definitively confirm contemporaneous creation."
+  },
+  {
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "deficient",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "There’s no discernible evidence to support a conclusion regarding the timing of its creation."
+  },
+  {
+    "question_id": "ABER_001_Q058",
+    "question_family": "Uncertainty",
+    "assessment_state": "not_assessable",
+    "question": "Are there any potential sources of error or misinterpretation that could affect our judgment about when this record was created?",
+    "answer": "A conclusive determination about the timing of recording cannot be made from the available evidence."
+  }
+]
