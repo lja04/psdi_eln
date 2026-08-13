@@ -24,6 +24,9 @@ if len(sys.argv) < 2:
         "python full_generation.py /path/to/input.json"
     )
 
+MAX_CHUNKS = None
+MAX_EXAMPLES_PER_CHUNK = None
+
 INPUT_FILE = Path(sys.argv[1])
 
 RUN_NAME = INPUT_FILE.stem
