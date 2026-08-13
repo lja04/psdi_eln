@@ -1,2 +1,7 @@
 eln_qa_project/software/
 eln_qa_project/qas
+eln_qa_project/scripts/training_env
+eln_qa_project/scripts/first_training_model_test/ABER_001_qwen3_lora
+models
+eln_qa_project/scripts/main/slurms
+eln_qa_project/logs
