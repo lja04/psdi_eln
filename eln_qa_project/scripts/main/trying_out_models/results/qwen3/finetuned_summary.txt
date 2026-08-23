@@ -1,0 +1,7 @@
+BEFORE VALIDATION SET
+"finetuned_accuracy": 0.4313,
+"finetuned_macro_f1": 0.4162,
+
+POST VALIDATION SET
+"finetuned_accuracy": 0.4931,
+"finetuned_macro_f1": 0.4722

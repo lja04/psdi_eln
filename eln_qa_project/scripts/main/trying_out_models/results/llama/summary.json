@@ -1,0 +1,12 @@
+{
+  "model": "Llama-3.1-8B-Instruct",
+  "training_examples": 2838,
+  "testing_examples": 728,
+  "baseline_accuracy": 0.294,
+  "baseline_macro_f1": 0.1987,
+  "finetuned_accuracy": 0.4148,
+  "finetuned_macro_f1": 0.3863,
+  "accuracy_improvement": 0.1209,
+  "f1_improvement": 0.1875,
+  "training_time_minutes": 37.04
+}

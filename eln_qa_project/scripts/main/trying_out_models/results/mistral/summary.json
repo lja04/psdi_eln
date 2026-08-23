@@ -1,0 +1,12 @@
+{
+  "model": "Mistral-7B-Instruct-v0.3",
+  "training_examples": 2838,
+  "testing_examples": 728,
+  "baseline_accuracy": 0.2981,
+  "baseline_macro_f1": 0.1883,
+  "finetuned_accuracy": 0.4258,
+  "finetuned_macro_f1": 0.3968,
+  "accuracy_improvement": 0.1277,
+  "f1_improvement": 0.2085,
+  "training_time_minutes": 35.54
+}

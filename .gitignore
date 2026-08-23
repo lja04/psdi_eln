@@ -13,3 +13,15 @@ eln_qa_project/scripts/main/testing_models/results/granite/lora_adapter
 eln_qa_project/scripts/main/testing_models/results/mistral/lora_adapter
 eln_qa_project/scripts/main/testing_models/results/qwen3/lora_adapter
 eln_qa_project/scripts/main/testing_models/test_train
+eln_qa_project/scripts/main/testing_models
+eln_qa_project/scripts/main/trying_out_models/benchmark_env
+eln_qa_project/scripts/main/trying_out_models/logs
+eln_qa_project/scripts/main/trying_out_models/slurms
+eln_qa_project/scripts/main/trying_out_models/results/gemma3/lora_adapter
+eln_qa_project/scripts/main/trying_out_models/results/granite/lora_adapter
+eln_qa_project/scripts/main/trying_out_models/results/llama/lora_adapter
+eln_qa_project/scripts/main/trying_out_models/results/mistral/lora_adapter
+eln_qa_project/scripts/main/trying_out_models/results/qwen3/lora_adapter
+eln_qa_project/scripts/main/trying_out_models/test_train
+eln_qa_project/scripts/main/training_model/qwen3
+eln_qa_project/scripts/main/training_model/qwen3_without_not_assessable
