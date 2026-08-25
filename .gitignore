@@ -26,3 +26,4 @@ eln_qa_project/scripts/main/trying_out_models/test_train
 eln_qa_project/scripts/main/training_model/qwen3
 eln_qa_project/scripts/main/testing_model/qwen3/test_generated_feedback.json
 eln_qa_project/scripts/main/training_model/qwen3_without_not_assessable/checkpoints/
+eln_qa_project/scripts/main/training_model/qwen3_without_not_assessable

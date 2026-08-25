@@ -1,0 +1,59 @@
+{
+  "model": "Qwen3-8B",
+  "model_checkpoint": "best_model",
+  "test_examples": 1943,
+  "test_feedback_loss": 1.143981210354426,
+  "test_state_accuracy": 0.6881111682964488,
+  "test_state_macro_f1": 0.6870975704648408,
+  "worst_predicted_state": "deficient",
+  "worst_state_f1": 0.6379310344827586,
+  "class_metrics": {
+    "satisfactory": {
+      "total_true_examples": 564,
+      "correct_predictions": 445,
+      "precision": 0.71658615136876,
+      "recall": 0.7890070921985816,
+      "f1": 0.7510548523206751,
+      "average_feedback_loss": 1.0337805804789912
+    },
+    "partially_satisfactory": {
+      "total_true_examples": 897,
+      "correct_predictions": 596,
+      "precision": 0.680365296803653,
+      "recall": 0.6644370122630993,
+      "f1": 0.6723068245910886,
+      "average_feedback_loss": 1.193136214910941
+    },
+    "deficient": {
+      "total_true_examples": 482,
+      "correct_predictions": 296,
+      "precision": 0.6636771300448431,
+      "recall": 0.6141078838174274,
+      "f1": 0.6379310344827586,
+      "average_feedback_loss": 1.1814524057124165
+    }
+  },
+  "confusion_matrix": [
+    [
+      445,
+      110,
+      9
+    ],
+    [
+      160,
+      596,
+      141
+    ],
+    [
+      16,
+      170,
+      296
+    ]
+  ],
+  "confusion_matrix_labels": [
+    "satisfactory",
+    "partially_satisfactory",
+    "deficient"
+  ],
+  "testing_time_minutes": 69.69128620624542
+}
