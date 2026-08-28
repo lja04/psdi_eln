@@ -18,13 +18,11 @@ from sentence_transformers import SentenceTransformer
 # Settings
 
 INPUT_FILE = Path(
-    "/home/la3g22/psdi_eln/eln_qa_project/scripts/main/"
-    "testing_model/qwen3/test_generated_feedback.json"
+    "/home/la3g22/psdi_eln/eln_qa_project/scripts/main/testing_model/qwen3_without_not_assessable/test_generated_feedback.json"
 )
 
 OUTPUT_FILE = Path(
-    "/home/la3g22/psdi_eln/eln_qa_project/scripts/main/"
-    "testing_model/qwen3/test_generated_feedback_scored.json"
+    "/home/la3g22/psdi_eln/eln_qa_project/scripts/main/testing_model/qwen3_without_not_assessable/test_generated_feedback_scroed.json"
 )
 
 SUMMARY_FILE = Path(
@@ -60,6 +58,7 @@ print("Loading embedding model...")
 
 model = SentenceTransformer(
     EMBEDDING_MODEL,
+    device="cuda",
     local_files_only=True
 )
 

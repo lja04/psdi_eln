@@ -1,0 +1,26 @@
+{
+  "examples": 1943,
+  "mean_semantic_similarity": 0.6502824425697327,
+  "median_semantic_similarity": 0.663805365562439,
+  "standard_deviation": 0.16628806293010712,
+  "by_assessment_state": {
+    "partially_satisfactory": {
+      "examples": 897,
+      "mean_similarity": 0.6246322934228176,
+      "median_similarity": 0.6379637718200684,
+      "standard_deviation": 0.17111441046498255
+    },
+    "deficient": {
+      "examples": 482,
+      "mean_similarity": 0.6498034505243123,
+      "median_similarity": 0.666109025478363,
+      "standard_deviation": 0.16470472024962898
+    },
+    "satisfactory": {
+      "examples": 564,
+      "mean_similarity": 0.6914865255144471,
+      "median_similarity": 0.7037162482738495,
+      "standard_deviation": 0.15088190634841528
+    }
+  }
+}

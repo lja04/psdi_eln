@@ -1,0 +1,1402 @@
+[
+  {
+    "example_id": "READ_020_EX073",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.23321221768856049,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX102",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6325865983963013,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_009_EX003",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.39263471961021423,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX058",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6927236318588257,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX118",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5672718286514282,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX080",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7833807468414307,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_020_EX044",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5051311254501343,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX059",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.4301930069923401,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX095",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8030990958213806,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_003_EX025",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7290549278259277,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_007_EX005",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8146193027496338,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_020_EX041",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7785826921463013,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX003",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.891447901725769,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_008_EX056",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.4015457034111023,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_020_EX019",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5372594594955444,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX084",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.44125086069107056,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX056",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7324239611625671,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX034",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.35429465770721436,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_003_EX059",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8412506580352783,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX002",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8521050810813904,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_021_EX041",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6527013778686523,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_020_EX054",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7189997434616089,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_016_EX031",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7994294166564941,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_018_EX076",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.3811209201812744,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX070",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6214628219604492,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX009",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.9697413444519043,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_034_EX007",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6876901388168335,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_034_EX039",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6418354511260986,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_008_EX016",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5637496709823608,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX021",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8306126594543457,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_020_EX040",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.36889830231666565,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_021_EX056",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6960023641586304,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX022",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8294042348861694,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX047",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.3651582598686218,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_041_EX084",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.9208240509033203,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX029",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6198760271072388,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_020_EX015",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7755200862884521,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX064",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5564727783203125,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "NEWC_011_EX005",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8727512955665588,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX007",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5581011176109314,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX045",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.9011502861976624,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_034_EX033",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8293114304542542,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_020_EX034",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7402671575546265,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_016_EX069",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5119550228118896,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_020_EX017",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7785331010818481,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_041_EX027",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5121942162513733,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_019_EX014",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.759063720703125,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX060",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.9485762715339661,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_020_EX031",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6981380581855774,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX070",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.3024328052997589,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX002",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5498858094215393,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_020_EX029",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8322680592536926,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_018_EX030",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.602470338344574,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX087",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.9599376916885376,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_007_EX006",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6394399404525757,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_020_EX019",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6461535692214966,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX019",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6484436988830566,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_009_EX002",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.3407309651374817,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_016_EX037",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5286171436309814,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX033",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.4401349723339081,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX027",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.3071427345275879,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX035",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7386841177940369,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_032_EX070",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6421494483947754,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX031",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5784834623336792,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX100",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5340664982795715,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX034",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8051818609237671,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX003",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5389748811721802,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_019_EX025",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5887631773948669,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_019_EX003",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.8345916867256165,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_008_EX002",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8036550283432007,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX060",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5057560205459595,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_020_EX016",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.9162535667419434,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX076",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6524369716644287,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX021",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5741609334945679,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_008_EX059",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6985208988189697,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX066",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8338179588317871,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_032_EX008",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6438767910003662,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_041_EX097",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6584196090698242,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX073",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8979312181472778,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_019_EX047",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7469651699066162,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX068",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7361248135566711,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX124",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8473519682884216,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX064",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.09954973310232162,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_020_EX067",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.46289128065109253,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX070",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8734427690505981,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_009_EX026",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5074324607849121,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX047",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.672607421875,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX038",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8780750632286072,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX071",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8651236295700073,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_011_EX031",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.527053713798523,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_003_EX051",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8219746947288513,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_016_EX057",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5566156506538391,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "NEWC_011_EX056",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6122771501541138,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_032_EX007",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.9149787425994873,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_020_EX045",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.492908775806427,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_032_EX087",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.9377539753913879,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_019_EX027",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6411902904510498,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_008_EX052",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.600367546081543,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX052",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6442789435386658,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_041_EX091",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.8624672889709473,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX005",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8566776514053345,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX055",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6505373120307922,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "WISC_014_EX045",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5527923107147217,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_007_EX079",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5851321220397949,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX031",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.4424777626991272,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX066",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.9074040651321411,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_032_EX017",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5664023160934448,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX060",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7253328561782837,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_034_EX028",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8014165163040161,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX074",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6444236040115356,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_018_EX027",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.48591023683547974,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_009_EX066",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.655857503414154,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX063",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5526667833328247,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX001",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6767425537109375,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX035",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5119378566741943,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX058",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6055530309677124,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX078",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5676678419113159,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_041_EX103",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6657226085662842,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX092",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7898697853088379,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_041_EX098",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7192070484161377,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX015",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.647200345993042,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX021",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6197088360786438,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_003_EX045",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5348194241523743,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX123",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6827517747879028,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_008_EX068",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7975265383720398,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "WISC_014_EX006",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5880532264709473,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX033",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.49222829937934875,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX003",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7815492153167725,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_011_EX028",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.44318193197250366,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX045",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7894718050956726,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX031",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6397694945335388,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX094",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5882141590118408,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX072",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.2306789755821228,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "WISC_014_EX021",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.766295313835144,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX015",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7324542999267578,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_016_EX033",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7924072742462158,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX116",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5229343175888062,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_011_EX051",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.8382465243339539,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX011",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7652842998504639,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_021_EX054",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.811328649520874,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX086",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.8887358903884888,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX017",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7317661643028259,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_041_EX074",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7459105253219604,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_034_EX062",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5942425727844238,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX019",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6609172821044922,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_003_EX005",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8205053210258484,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_020_EX009",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5228585004806519,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_032_EX010",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.788179874420166,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_021_EX055",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8180492520332336,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_021_EX044",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7806418538093567,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX080",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6280749440193176,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_020_EX038",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8285041451454163,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX074",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.9384430050849915,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX071",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6062045693397522,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_021_EX050",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7431520223617554,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX074",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.48248744010925293,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX077",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7383089661598206,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX045",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6595422029495239,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_020_EX060",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8210459351539612,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_034_EX049",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.29009687900543213,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_018_EX047",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7367071509361267,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_020_EX060",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5698097944259644,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX023",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7601456046104431,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_007_EX086",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6411300897598267,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_003_EX066",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6191868782043457,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX093",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7640649080276489,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_028_EX083",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5050536394119263,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_011_EX046",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.691164493560791,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX055",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.8621629476547241,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX089",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.42757248878479004,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_011_EX001",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.845600426197052,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_011_EX083",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7284964323043823,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "YORK_019_EX063",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.8259230852127075,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX012",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.48532912135124207,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX051",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.4834670126438141,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_011_EX075",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.5479323863983154,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_007_EX070",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.6741504073143005,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_021_EX064",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.8027397394180298,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_007_EX015",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7611143589019775,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "BHAM_018_EX009",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.9004104137420654,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_034_EX067",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.624093234539032,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX070",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6521108150482178,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "WISC_014_EX047",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.4353395700454712,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "NEWC_011_EX016",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6200870275497437,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_032_EX021",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.7509198784828186,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX017",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.673022449016571,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "COLUMBIA_011_EX029",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.9280844926834106,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "NEWC_011_EX009",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.9140623807907104,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX026",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.5323366522789001,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX046",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.7348754405975342,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_029_EX092",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.4646357595920563,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "PENN_011_EX047",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.8899017572402954,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX035",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.7099195122718811,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_021_EX007",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5625461339950562,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_020_EX038",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6740017533302307,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX002",
+    "assessment_state": "partially_satisfactory",
+    "semantic_similarity": 0.6323858499526978,
+    "match_score": 2,
+    "notes": ""
+  },
+  {
+    "example_id": "READ_005_EX007",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6564862132072449,
+    "match_score": 1,
+    "notes": ""
+  },
+  {
+    "example_id": "UKY_003_EX025",
+    "assessment_state": "satisfactory",
+    "semantic_similarity": 0.46590372920036316,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "ABER_008_EX039",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.6362032294273376,
+    "match_score": 3,
+    "notes": ""
+  },
+  {
+    "example_id": "OXF_011_EX069",
+    "assessment_state": "deficient",
+    "semantic_similarity": 0.5722087621688843,
+    "match_score": 3,
+    "notes": ""
+  }
+]

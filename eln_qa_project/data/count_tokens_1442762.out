@@ -1,0 +1,47 @@
+Running SLURM prolog script on cotton01
+===============================================================================
+Job started on Tue Aug 25 17:16:53 BST 2026
+Job ID          : 1442762
+Job name        : count_tokens
+WorkDir         : /iridisfs/home/la3g22/psdi_eln
+Command         : /iridisfs/home/la3g22/psdi_eln/eln_qa_project/data/estimate.slurm
+Partition       : l4
+Num hosts       : 1
+Num cores       : 4
+Num of tasks    : 1
+Hosts allocated : cotton01
+Job Output Follows ...
+===============================================================================
+Loading tokenizer...
+
+TOKEN ESTIMATE COMPLETE
+
+Processed chunks:         255
+QA files:                 0
+
+Estimated input tokens:   67,273
+Estimated output tokens:  0
+Estimated total tokens:   67,273
+
+25% buffer:               16,818
+Recommended request:      84,091
+==============================================================================
+Running epilogue script on cotton01.
+
+Submit time  : 2026-08-25T17:16:17
+Start time   : 2026-08-25T17:16:53
+End time     : 2026-08-25T17:17:10
+Elapsed time : 00:00:17 (Timelimit=00:20:00)
+
+Job ID: 1442762
+Cluster: iridis_x
+User/Group: la3g22/eb
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 4
+CPU Utilized: 00:00:05
+CPU Efficiency: 7.35% of 00:01:08 core-walltime
+Job Wall-clock time: 00:00:17
+Memory Utilized: 5.80 MB
+Memory Efficiency: 0.04% of 16.00 GB (16.00 GB/node)
+
