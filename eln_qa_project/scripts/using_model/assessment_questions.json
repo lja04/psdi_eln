@@ -1,0 +1,1570 @@
+[
+  {
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_001_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To make a holistic judgement about the extent to which the criterion is met.",
+    "question": "Considering all visible aspects, to what degree does this entry comply with the guidance on contemporaneous recording?"
+  },
+  {
+    "chunk_id": "ABER_002",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_002_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and presence of reflections and analyses.",
+    "question": "To what degree does the record demonstrate thoughtful consideration of the experiment's outcome?"
+  },
+  {
+    "chunk_id": "ABER_004",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_004_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the quality and clarity of the formulated hypothesis.",
+    "question": "Assess the hypothesis presented in this entry: is it readily understandable and testable?"
+  },
+  {
+    "chunk_id": "ABER_005",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_005_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about whether the criterion is met.",
+    "question": "Considering the entire record, how well does the experiment address the hypothesis?"
+  },
+  {
+    "chunk_id": "ABER_006",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_006_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about criterion fulfillment.",
+    "question": "Overall, does this section of the notebook meet the standard for documenting experiments and results?"
+  },
+  {
+    "chunk_id": "ABER_007",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_007_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and clarity of the hypothesis evaluation.",
+    "question": "Does the entry provide an explicit judgement on whether the hypothesis is supported or refuted?"
+  },
+  {
+    "chunk_id": "ABER_008",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_008_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality of the connection between conclusions and hypotheses.",
+    "question": "To what extent does the entry convincingly establish a relationship between observations and subsequent reasoning?"
+  },
+  {
+    "chunk_id": "ABER_009",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_009_Q059",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about whether the criterion is met.",
+    "question": "Considering all aspects of the record, how well does it fulfill the requirement to detail actions and their timing?"
+  },
+  {
+    "chunk_id": "ABER_010",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_010_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of personnel identification.",
+    "question": "To what extent does the record effectively convey authorship and responsibility?"
+  },
+  {
+    "chunk_id": "ABER_015",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_015_Q059",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the glossary's value and effectiveness.",
+    "question": "How valuable is this glossary in facilitating comprehension of the notebook’s content?"
+  },
+  {
+    "chunk_id": "ABER_018",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_018_Q054",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on the criterion's fulfillment.",
+    "question": "What is your overall assessment of the adherence to this labeling practice?"
+  },
+  {
+    "chunk_id": "ABER_019",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_019_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the quality and effectiveness of the problem/task statement.",
+    "question": "Does the problem statement adequately frame the purpose of this experiment?"
+  },
+  {
+    "chunk_id": "ABER_021",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_021_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the experimental plan documentation.",
+    "question": "Considering all aspects, how well is the experimental plan documented?"
+  },
+  {
+    "chunk_id": "ABER_023",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_023_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of action statements in conveying planned steps.",
+    "question": "Overall, to what extent are the stated actions focused and clear?"
+  },
+  {
+    "chunk_id": "ABER_024",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_024_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about whether the criterion is met.",
+    "question": "Considering all aspects of the record, has the criterion been sufficiently addressed?"
+  },
+  {
+    "chunk_id": "ABER_025",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_025_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the honesty of the recorded observations and data.",
+    "question": "Based on your assessment, does this record inspire confidence in its integrity?"
+  },
+  {
+    "chunk_id": "ABER_026",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_026_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment regarding adherence to the immediate recording criterion.",
+    "question": "Overall, to what extent does this record demonstrate prompt documentation?"
+  },
+  {
+    "chunk_id": "ABER_027",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_027_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgement on the extent to which the criterion was met, considering all available evidence.",
+    "question": "Considering all visible elements, what is your assessment of the record's compliance with contemporaneous recording?"
+  },
+  {
+    "chunk_id": "ABER_028",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_028_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement regarding adherence to the criterion.",
+    "question": "Considering all available information, did the author adhere to the guideline of direct recording?"
+  },
+  {
+    "chunk_id": "ABER_030",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_030_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgement on whether the error correction method was followed correctly.",
+    "question": "Does the record consistently follow the prescribed method for correcting errors?"
+  },
+  {
+    "chunk_id": "ABER_031",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_031_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of compliance with the criterion.",
+    "question": "Based on the visible record, does this entry adhere to the principle of not obscuring previous entries?"
+  },
+  {
+    "chunk_id": "ABER_033",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_033_Q076",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of adherence to the criterion regarding drawings and diagrams.",
+    "question": "Considering all aspects, how effectively are the drawing guidelines followed in this record?"
+  },
+  {
+    "chunk_id": "ABER_034",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_034_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+    "question": "Considering all visible graphs, how well does this record adhere to the guideline regarding graph identification?"
+  },
+  {
+    "chunk_id": "ABER_035",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_035_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the criterion is met.",
+    "question": "Considering all aspects of the axis labels, do they effectively convey both the measured quantity and its units?"
+  },
+  {
+    "chunk_id": "ABER_036",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_036_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge whether the inclusion of error information aligns with the criterion and its purpose.",
+    "question": "Given what is known about the experiment, are the displayed uncertainties appropriate for this graph?"
+  },
+  {
+    "chunk_id": "ABER_037",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_037_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the criterion's fulfillment.",
+    "question": "Considering all aspects, how well does this record meet the standard for providing data tables with graphs?"
+  },
+  {
+    "chunk_id": "ABER_039",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_039_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall quality of the relationship established between results and hypothesis.",
+    "question": "How well does the entry integrate the experimental findings with the initial hypothesis?"
+  },
+  {
+    "chunk_id": "ABER_040",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_040_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall effectiveness of idea recording based on the source guidance.",
+    "question": "Does the entry effectively capture ideas in a timely manner?"
+  },
+  {
+    "chunk_id": "ABER_041",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_041_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall clarity and effectiveness of the stated findings.",
+    "question": "How well do the stated findings convey the experimental outcome?"
+  },
+  {
+    "chunk_id": "ABER_042",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_042_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall clarity and completeness of the hypothesis support statement.",
+    "question": "How would you rate the clarity of the conclusion regarding the hypothesis?"
+  },
+  {
+    "chunk_id": "ABER_043",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_043_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the quality of error limit reporting and quantitative assessments.",
+    "question": "To what extent are reported error limits clear and understandable within this record?"
+  },
+  {
+    "chunk_id": "ABER_044",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_044_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the quality and relevance of any suggestions for improvement that are present.",
+    "question": "Are the suggested improvements practical and likely to yield positive results?"
+  },
+  {
+    "chunk_id": "ABER_045",
+    "source_id": "Aberystwyth_LabNotebook",
+    "question_id": "ABER_045_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the appropriateness and usefulness of recorded future work suggestions.",
+    "question": "Do the proposed future actions logically follow from the results presented?"
+  },
+  {
+    "chunk_id": "BHAM_002",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_002_Q031",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall adherence to the criterion and its impact on the record's value.",
+    "question": "Considering the entire initial section, how effectively has the experiment been identified?"
+  },
+  {
+    "chunk_id": "BHAM_003",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_003_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall adherence to the criterion.",
+    "question": "Considering the guidance, how effectively has the date been recorded for this workday?"
+  },
+  {
+    "chunk_id": "BHAM_004",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_004_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about whether the criterion is met based on the visible record.",
+    "question": "Does this entry demonstrate that planning occurred prior to execution?"
+  },
+  {
+    "chunk_id": "BHAM_005",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_005_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the quality of the error source identification.",
+    "question": "Does the record demonstrate a thoughtful evaluation of identified error sources?"
+  },
+  {
+    "chunk_id": "BHAM_006",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_006_Q060",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the record demonstrates adherence to the criterion.",
+    "question": "Considering all available evidence, how well does this entry fulfill the requirement of planning data recording and processing?"
+  },
+  {
+    "chunk_id": "BHAM_007",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_007_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess overall adherence to the criterion and its impact on data integrity.",
+    "question": "Overall, how well does this entry demonstrate contemporaneous recording of observations?"
+  },
+  {
+    "chunk_id": "BHAM_009",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_009_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on the extent to which the criterion is met.",
+    "question": "Considering the entire notebook entry, to what degree are graphs demonstrably plotted during data collection?"
+  },
+  {
+    "chunk_id": "BHAM_011",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_011_Q051",
+    "question_family": "Evaluation",
+    "family_purpose": "Provides an overall assessment of how well the criterion is met, considering all available evidence.",
+    "question": "Considering all aspects of the entry, how effectively does it address the need for recording equipment identification details?"
+  },
+  {
+    "chunk_id": "BHAM_012",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_012_Q058",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of unit inclusion.",
+    "question": "Overall, how well does the record adhere to the guidance on including units?"
+  },
+  {
+    "chunk_id": "BHAM_013",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_013_Q054",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess overall adherence to the criterion regarding incorrect results.",
+    "question": "Considering all visible evidence, how well does this record adhere to the principle of preserving incorrect results with explanations?"
+  },
+  {
+    "chunk_id": "BHAM_014",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_014_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall value and contribution of the qualitative observations.",
+    "question": "Do the qualitative observations enhance understanding of the experiment’s results?"
+  },
+  {
+    "chunk_id": "BHAM_015",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_015_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and completeness of the result analysis.",
+    "question": "How well does the entry explain the significance of the results?"
+  },
+  {
+    "chunk_id": "BHAM_016",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_016_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and appropriateness of the comparison.",
+    "question": "To what extent are the experimental findings benchmarked against known standards?"
+  },
+  {
+    "chunk_id": "BHAM_017",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_017_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the quality and completeness of the explanation provided for discrepancies.",
+    "question": "Considering the available information, how convincing is the attempt to account for differences in results?"
+  },
+  {
+    "chunk_id": "BHAM_018",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_018_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality of the experimental conclusion.",
+    "question": "To what extent does the conclusion effectively encapsulate the experiment's results?"
+  },
+  {
+    "chunk_id": "BHAM_019",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_019_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of the error source documentation.",
+    "question": "To what degree does the entry effectively communicate potential error influences?"
+  },
+  {
+    "chunk_id": "BHAM_020",
+    "source_id": "Birmingham_LabNotebook",
+    "question_id": "BHAM_020_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the quality and specificity of suggested improvements.",
+    "question": "Are the proposed changes likely to lead to a better outcome in future experiments?"
+  },
+  {
+    "chunk_id": "COLUMBIA_001",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_001_Q053",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on the record's ability to facilitate replication and validation.",
+    "question": "Considering all aspects of the record, how suitable is it for enabling independent verification?"
+  },
+  {
+    "chunk_id": "COLUMBIA_002",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_002_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall adequacy of the recorded date and title in identifying the experiment.",
+    "question": "Considering the available information, how well do the date and title convey the essence of this experimental work?"
+  },
+  {
+    "chunk_id": "COLUMBIA_004",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_004_Q024",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge how well the stated objectives guide the work.",
+    "question": "To what extent do the documented objectives provide context for the actions taken?"
+  },
+  {
+    "chunk_id": "COLUMBIA_006",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_006_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the recorded protocols are satisfactory.",
+    "question": "Considering all aspects, does this record effectively document the protocol?"
+  },
+  {
+    "chunk_id": "COLUMBIA_008",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_008_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the adequacy of reagent recording.",
+    "question": "Considering all aspects, is the reagent documentation sufficient for understanding the work?"
+  },
+  {
+    "chunk_id": "COLUMBIA_011",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_011_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment about the recording of raw data.",
+    "question": "Considering all aspects, how effectively has raw data been recorded in this section?"
+  },
+  {
+    "chunk_id": "COLUMBIA_012",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_012_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality of the recorded conclusions in relation to the experimental objectives.",
+    "question": "Overall, how well do the conclusions summarize the findings?"
+  },
+  {
+    "chunk_id": "COLUMBIA_013",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_013_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall quality and clarity of the stated objective or purpose.",
+    "question": "To what extent is the experimental objective clearly conveyed in this record?"
+  },
+  {
+    "chunk_id": "COLUMBIA_014",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_014_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the value of the experimental plan.",
+    "question": "Does the presence of a plan enhance the clarity and understandability of the record?"
+  },
+  {
+    "chunk_id": "COLUMBIA_016",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_016_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "Assess overall adherence to the criterion.",
+    "question": "Considering all aspects of the record, has the requirement for recording conditions been met?"
+  },
+  {
+    "chunk_id": "COLUMBIA_019",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_019_Q059",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the quality and completeness of the citation record.",
+    "question": "Considering all aspects, is the citation record adequate for understanding this experiment?"
+  },
+  {
+    "chunk_id": "COLUMBIA_021",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_021_Q038",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about adherence to the criterion.",
+    "question": "Considering all aspects, is the recording of data sources satisfactory?"
+  },
+  {
+    "chunk_id": "COLUMBIA_022",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_022_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall effectiveness of the results presentation.",
+    "question": "Does the presentation of results contribute to a clear understanding of the experiment's outcome?"
+  },
+  {
+    "chunk_id": "COLUMBIA_023",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_023_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality of unit inclusion.",
+    "question": "To what extent are units integrated into the recorded data entries?"
+  },
+  {
+    "chunk_id": "COLUMBIA_024",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_024_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall clarity and completeness of the objective achievement statement.",
+    "question": "Does the entry provide a clear assessment of objective attainment?"
+  },
+  {
+    "chunk_id": "COLUMBIA_025",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_025_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about the quality of the recorded suggestions.",
+    "question": "Considering all aspects, how useful would these suggestions be to a subsequent researcher?"
+  },
+  {
+    "chunk_id": "COLUMBIA_026",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_026_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the effectiveness of the abbreviation definitions.",
+    "question": "To what extent do the defined abbreviations contribute to the clarity and comprehension of this record?"
+  },
+  {
+    "chunk_id": "COLUMBIA_027",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_027_Q054",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment about the extent to which the criterion was met.",
+    "question": "Overall, how well does this entry align with the expectation of contemporaneous recording?"
+  },
+  {
+    "chunk_id": "COLUMBIA_029",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_029_Q080",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on the fulfillment of the criterion.",
+    "question": "Considering the entire entry, to what extent is it evident that all data was recorded?"
+  },
+  {
+    "chunk_id": "COLUMBIA_030",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_030_Q054",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the adequacy of documenting failed experiments and negative results.",
+    "question": "Considering all aspects, is there adequate documentation of failures within this record?"
+  },
+  {
+    "chunk_id": "COLUMBIA_031",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_031_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall balance between factual reporting and opinion within the ELN entry.",
+    "question": "Overall, would you describe this record as fact-based or opinionated?"
+  },
+  {
+    "chunk_id": "COLUMBIA_032",
+    "source_id": "Columbia_LabNotebook",
+    "question_id": "COLUMBIA_032_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgement on whether the record demonstrates honesty and integrity.",
+    "question": "Overall, to what extent does this laboratory notebook entry appear honest and accurate?"
+  },
+  {
+    "chunk_id": "GLA_001",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_001_Q072",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide a holistic assessment of whether the record adequately supports reproducibility.",
+    "question": "Based on the available information, how confident are you that someone else could successfully repeat this experiment and obtain similar outcomes?"
+  },
+  {
+    "chunk_id": "GLA_003",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_003_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide a holistic judgment on the overall adherence to the criterion.",
+    "question": "Considering all aspects of the record, what is your assessment of its thoroughness in documenting experimental details?"
+  },
+  {
+    "chunk_id": "GLA_004",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_004_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+    "question": "Overall, does this entry effectively demonstrate proper error correction practices?"
+  },
+  {
+    "chunk_id": "GLA_005",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_005_Q060",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgement of the criterion's fulfillment.",
+    "question": "Considering all visible elements, how well does the entry convey its information?"
+  },
+  {
+    "chunk_id": "GLA_006",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_006_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about whether the criterion was met based on a holistic review of the entry.",
+    "question": "Considering all aspects of the entry, would you assess it as faithfully representing observed phenomena?"
+  },
+  {
+    "chunk_id": "GLA_007",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_007_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of retaining unexpected data based on visible record content.",
+    "question": "Overall, to what extent does this record exemplify the practice of retaining unusual findings?"
+  },
+  {
+    "chunk_id": "GLA_008",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_008_Q081",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on the adequacy of deviation documentation.",
+    "question": "Overall, how well does this section address protocol deviations?"
+  },
+  {
+    "chunk_id": "GLA_010",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_010_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the identifier's quality and suitability.",
+    "question": "Does the identifier adequately represent this specific experimental work?"
+  },
+  {
+    "chunk_id": "GLA_011",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_011_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the quality and effectiveness of any stated purpose.",
+    "question": "Does the stated purpose provide sufficient context for understanding the experimental work?"
+  },
+  {
+    "chunk_id": "GLA_012",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_012_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on whether the criterion has been met.",
+    "question": "Considering all available information, how well does this record fulfill the requirement to document planned methods?"
+  },
+  {
+    "chunk_id": "GLA_013",
+    "source_id": "Glasgow_LabNotebook",
+    "question_id": "GLA_013_Q046",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on the adequacy of recording actual events.",
+    "question": "Considering all aspects of the record, to what extent does it accurately reflect experimental reality?"
+  },
+  {
+    "chunk_id": "NEWC_002",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_002_Q054",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about the level of detail.",
+    "question": "Considering all aspects of the record, is sufficient detail provided to understand the work?"
+  },
+  {
+    "chunk_id": "NEWC_003",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_003_Q059",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of the record in facilitating reproduction.",
+    "question": "Considering all aspects, to what extent is this record effective for enabling replication?"
+  },
+  {
+    "chunk_id": "NEWC_004",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_004_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide a general judgment on whether the criterion is met.",
+    "question": "Considering all visible information, has the date recording requirement been fulfilled?"
+  },
+  {
+    "chunk_id": "NEWC_005",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_005_Q053",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the quality and usefulness of recorded ideas and plans.",
+    "question": "Overall, how well does this section document potential future work?"
+  },
+  {
+    "chunk_id": "NEWC_006",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_006_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and clarity of the stated purposes.",
+    "question": "To what extent are the experimental purposes clearly understandable from the record?"
+  },
+  {
+    "chunk_id": "NEWC_007",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_007_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess overall adherence to the criterion and its impact on record quality.",
+    "question": "Overall, how effectively does this section demonstrate real-time documentation practices?"
+  },
+  {
+    "chunk_id": "NEWC_008",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_008_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about whether the criterion was met.",
+    "question": "Considering all available evidence, would you say this record fulfills the requirement for immediate entry?"
+  },
+  {
+    "chunk_id": "NEWC_010",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_010_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about adherence to the criterion.",
+    "question": "Considering all visible evidence, would you assess this record as meeting the guideline regarding prompt recording of external data?"
+  },
+  {
+    "chunk_id": "NEWC_011",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_011_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of including non-textual data in supporting the record.",
+    "question": "To what extent do any included visuals enhance the clarity and completeness of this entry?"
+  },
+  {
+    "chunk_id": "NEWC_013",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_013_Q058",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on the adherence to the criterion.",
+    "question": "Considering all visible aspects of the record, how well does it adhere to the error correction guideline?"
+  },
+  {
+    "chunk_id": "NEWC_014",
+    "source_id": "Newcastle_LabNotebook",
+    "question_id": "NEWC_014_Q080",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the adherence to the criterion.",
+    "question": "Overall, how effectively does this entry adhere to the guidelines for documenting corrections?"
+  },
+  {
+    "chunk_id": "OXF_002",
+    "source_id": "Oxford_LabNotebook",
+    "question_id": "OXF_002_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of the dating practice.",
+    "question": "To what extent does this record fulfill the requirement for contemporaneous dating?"
+  },
+  {
+    "chunk_id": "OXF_003",
+    "source_id": "Oxford_LabNotebook",
+    "question_id": "OXF_003_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the criterion’s adherence.",
+    "question": "Overall, does this notebook entry effectively demonstrate a commitment to preserving mistakes and their subsequent corrections?"
+  },
+  {
+    "chunk_id": "OXF_004",
+    "source_id": "Oxford_LabNotebook",
+    "question_id": "OXF_004_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of the transparency measures used in correcting the entry.",
+    "question": "Does the method of correction adequately convey the nature of the change?"
+  },
+  {
+    "chunk_id": "OXF_005",
+    "source_id": "Oxford_LabNotebook",
+    "question_id": "OXF_005_Q069",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about the adherence to the criterion.",
+    "question": "Considering all aspects of this record, how well does it fulfill the requirement to document experimental intent beforehand?"
+  },
+  {
+    "chunk_id": "OXF_006",
+    "source_id": "Oxford_LabNotebook",
+    "question_id": "OXF_006_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide a holistic judgment about adherence to chronological recording.",
+    "question": "Considering all available evidence, how well does this record fulfill the requirement of chronological method recording?"
+  },
+  {
+    "chunk_id": "OXF_011",
+    "source_id": "Oxford_LabNotebook",
+    "question_id": "OXF_011_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the quality and effectiveness of the summary, assuming it exists.",
+    "question": "Does the summary adequately convey what was achieved during the experiment?"
+  },
+  {
+    "chunk_id": "PENN_002",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_002_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall impression of honesty conveyed by the record.",
+    "question": "What is your overall assessment of the record’s integrity?"
+  },
+  {
+    "chunk_id": "PENN_003",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_003_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about whether the criterion is met.",
+    "question": "Does this entry adequately fulfill the legibility requirement?"
+  },
+  {
+    "chunk_id": "PENN_004",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_004_Q074",
+    "question_family": "Evaluation",
+    "family_purpose": "Provide an overall judgment on the entry's organization for future readers.",
+    "question": "To what extent is this record understandable to a reader unfamiliar with the original research?"
+  },
+  {
+    "chunk_id": "PENN_005",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_005_Q058",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about adherence to the criterion.",
+    "question": "Overall, does the evidence suggest a pre-experiment planning process?"
+  },
+  {
+    "chunk_id": "PENN_006",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_006_Q059",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about compliance with the criterion.",
+    "question": "Considering all available evidence, did the author fulfill the requirement of pre-experiment calculation?"
+  },
+  {
+    "chunk_id": "PENN_007",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_007_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall adherence to the criterion and its impact on organization.",
+    "question": "Considering the entire notebook, how well is this experimental record separated from others?"
+  },
+  {
+    "chunk_id": "PENN_008",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_008_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the overall adherence to the criterion and its impact on traceability.",
+    "question": "Considering the entire record, how consistently are entries dated?"
+  },
+  {
+    "chunk_id": "PENN_009",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_009_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of the practice in maintaining experimental context.",
+    "question": "To what degree does this record exemplify best practices for linking annotations to prior entries?"
+  },
+  {
+    "chunk_id": "PENN_010",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_010_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about whether the experiment identifiers meet the criterion.",
+    "question": "Considering all aspects of identifier usage, how well does this entry adhere to the recommendation?"
+  },
+  {
+    "chunk_id": "PENN_011",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_011_Q031",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of the titles in facilitating understanding and retrieval.",
+    "question": "Overall, how useful are the titles for quickly understanding the content of these experiments?"
+  },
+  {
+    "chunk_id": "PENN_012",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_012_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality of the stated aims and rationale.",
+    "question": "How well does the record explain why this experiment was conducted?"
+  },
+  {
+    "chunk_id": "PENN_016",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_016_Q063",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on whether the criterion has been met.",
+    "question": "Overall, how well does this entry adhere to the recommendation of referencing prior protocols and summarizing changes?"
+  },
+  {
+    "chunk_id": "PENN_017",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_017_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgement on the recording of raw experimental data.",
+    "question": "Considering all aspects of the visible record, how effectively has raw data been documented?"
+  },
+  {
+    "chunk_id": "PENN_018",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_018_Q054",
+    "question_family": "Evaluation",
+    "family_purpose": "Provides an overall judgment on adherence to the criterion.",
+    "question": "How well does this record fulfill the requirement of documenting data locations?"
+  },
+  {
+    "chunk_id": "PENN_020",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_020_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and effectiveness of the conclusions, summaries, and results section.",
+    "question": "Assess the clarity and completeness of the presented conclusions, summaries, and results."
+  },
+  {
+    "chunk_id": "PENN_021",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_021_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the adequacy and quality of recorded interpretive limitations.",
+    "question": "Does the discussion of limitations demonstrate a comprehensive understanding of potential issues?"
+  },
+  {
+    "chunk_id": "PENN_022",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_022_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall quality and value of the suggestions for improvement.",
+    "question": "How valuable are the suggested improvements to the experimental design process?"
+  },
+  {
+    "chunk_id": "PENN_023",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_023_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality of the failure analysis recorded.",
+    "question": "To what extent does the entry demonstrate a comprehensive evaluation of possible causes for the experiment’s outcome?"
+  },
+  {
+    "chunk_id": "PENN_024",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_024_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall judgment of whether the recorded next steps are truly critical for advancing the work.",
+    "question": "Do these steps appear essential for continued research?"
+  },
+  {
+    "chunk_id": "PENN_025",
+    "source_id": "Pennsylvania_LabNotebook",
+    "question_id": "PENN_025_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess whether the criterion is met overall, considering all available evidence.",
+    "question": "Overall, how well does this entry fulfill the requirement for periodic result summaries?"
+  },
+  {
+    "chunk_id": "READ_001",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_001_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "Assesses the overall effectiveness of plan recording.",
+    "question": "How well does this record convey the initial intentions for the work?"
+  },
+  {
+    "chunk_id": "READ_002",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_002_Q058",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the adequacy of work documentation.",
+    "question": "To what extent is this record adequate for understanding the project's activities?"
+  },
+  {
+    "chunk_id": "READ_003",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_003_Q031",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall adequacy of the recorded meeting notes in relation to traceability.",
+    "question": "To what extent do the notes contribute to understanding the rationale behind project choices?"
+  },
+  {
+    "chunk_id": "READ_004",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_004_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the criterion’s fulfillment within the entry.",
+    "question": "Overall, how well does this entry demonstrate regular recording of project advancement?"
+  },
+  {
+    "chunk_id": "READ_006",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_006_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of dating practices in relation to chronology and reconstruction.",
+    "question": "Considering the available dates, how well can the sequence of events be understood?"
+  },
+  {
+    "chunk_id": "READ_009",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_009_Q070",
+    "question_family": "Evaluation",
+    "family_purpose": "Provides an overall assessment of the criterion's fulfillment within the record.",
+    "question": "Considering all available information, how well does this record adhere to the guideline regarding protocol documentation?"
+  },
+  {
+    "chunk_id": "READ_010",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_010_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall assessment of the record's adherence to the criterion.",
+    "question": "Considering all available information, is the inclusion of results satisfactory?"
+  },
+  {
+    "chunk_id": "READ_011",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_011_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgement on whether the inclusion of observations is effective and appropriate.",
+    "question": "Do the observations enhance the clarity and understanding of the experiment?"
+  },
+  {
+    "chunk_id": "READ_012",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_012_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "Assess overall organization and informativeness of the notebook.",
+    "question": "What is your overall impression of the clarity and structure of this record?"
+  },
+  {
+    "chunk_id": "READ_014",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_014_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall degree to which contemporaneous recording was achieved.",
+    "question": "Considering all visible aspects, how effectively does this entry reflect real-time note taking?"
+  },
+  {
+    "chunk_id": "READ_015",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_015_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment on whether the notebook meets the dating requirement.",
+    "question": "Considering all aspects of the record, is the practice of dating pages effectively implemented?"
+  },
+  {
+    "chunk_id": "READ_017",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_017_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the effectiveness of the experiment titles.",
+    "question": "Considering all aspects, is the recorded title satisfactory?"
+  },
+  {
+    "chunk_id": "READ_018",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_018_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge whether the stated purpose aligns with the subsequent work.",
+    "question": "Is there consistency between the stated purpose and the actual work performed?"
+  },
+  {
+    "chunk_id": "READ_020",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_020_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the overall appropriateness and effectiveness of including (or not) machine-generated results.",
+    "question": "Given the experimental design, would including machine-generated data have enhanced the record's clarity and completeness?"
+  },
+  {
+    "chunk_id": "READ_021",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_021_Q059",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+    "question": "Considering all aspects, how well does this entry fulfill the requirement to record information sources?"
+  },
+  {
+    "chunk_id": "READ_022",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_022_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of recording search keywords.",
+    "question": "What is your overall assessment of the keyword recording practices in this section?"
+  },
+  {
+    "chunk_id": "READ_023",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_023_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the adherence to the criterion.",
+    "question": "Considering all available information, how well does this record fulfill the requirement of documenting sources?"
+  },
+  {
+    "chunk_id": "READ_024",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_024_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the quality and usefulness of the reference summaries.",
+    "question": "Considering all aspects, what is your evaluation of the effectiveness of these reference summaries?"
+  },
+  {
+    "chunk_id": "READ_025",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_025_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of the adequacy of website recording.",
+    "question": "Considering all aspects, is the website recording adequate for traceability?"
+  },
+  {
+    "chunk_id": "READ_026",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_026_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the adherence to the criterion.",
+    "question": "Considering the available evidence, how well does this section fulfill the requirement to record tables and graphs?"
+  },
+  {
+    "chunk_id": "READ_028",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_028_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about task recording.",
+    "question": "How effective is this entry in documenting outstanding tasks?"
+  },
+  {
+    "chunk_id": "READ_030",
+    "source_id": "Reading_LabNotebook",
+    "question_id": "READ_030_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess whether the inclusion of guidance improves clarity and understanding.",
+    "question": "Does citing the guidance make the process easier to follow?"
+  },
+  {
+    "chunk_id": "SOTON_001",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_001_Q031",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about the extent to which the criterion is met.",
+    "question": "Considering all available evidence, to what degree does this entry fulfill the requirement of contemporaneous recording?"
+  },
+  {
+    "chunk_id": "SOTON_002",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_002_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the quality and usefulness of the recorded conclusion.",
+    "question": "Does the conclusion adequately reflect the findings of the experiment?"
+  },
+  {
+    "chunk_id": "SOTON_003",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_003_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality of observational recording based on visible evidence.",
+    "question": "What is your overall assessment of the accuracy of the recorded observations?"
+  },
+  {
+    "chunk_id": "SOTON_005",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_005_Q059",
+    "question_family": "Evaluation",
+    "family_purpose": "Provides an overall judgement on whether the criterion has been met.",
+    "question": "Considering all aspects, is the description of the work satisfactory?"
+  },
+  {
+    "chunk_id": "SOTON_006",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_006_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness and appropriateness of the assigned title.",
+    "question": "Is the title informative and reflective of the experimental work?"
+  },
+  {
+    "chunk_id": "SOTON_007",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_007_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall quality of the stated research question and hypothesis.",
+    "question": "To what extent are the research question and hypothesis clearly explained in this entry?"
+  },
+  {
+    "chunk_id": "SOTON_010",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_010_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess overall adherence to the criterion.",
+    "question": "Considering both the table and its explanation, how well does this entry fulfill the requirement?"
+  },
+  {
+    "chunk_id": "SOTON_011",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_011_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess whether the overall presentation effectively contributes to understanding the hypothesis.",
+    "question": "Does the presented analysis effectively advance our understanding of the hypothesis?"
+  },
+  {
+    "chunk_id": "SOTON_012",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_012_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "Assess the quality and depth of the hypothesis evaluation and proposed improvements.",
+    "question": "To what extent does the record assess the validity of the hypothesis given the obtained results?"
+  },
+  {
+    "chunk_id": "SOTON_013",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_013_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the overall adequacy of the date recording based on the criterion.",
+    "question": "Considering the need for dates, what is your assessment of this entry’s compliance?"
+  },
+  {
+    "chunk_id": "SOTON_015",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_015_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess overall adherence to the criterion regarding corrections and explanations.",
+    "question": "Does this record exemplify best practices for correcting mistakes and explaining changes?"
+  },
+  {
+    "chunk_id": "SOTON_016",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_016_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of drawing usage in clarifying complex aspects of the record.",
+    "question": "Overall, would you say that drawings are used appropriately within this notebook entry?"
+  },
+  {
+    "chunk_id": "SOTON_017",
+    "source_id": "Southampton_LabReports",
+    "question_id": "SOTON_017_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality of the evaluation, conclusion-drawing, improvement suggestions, and error analysis within the notebook entry.",
+    "question": "To what extent are the recorded results critically evaluated?"
+  },
+  {
+    "chunk_id": "UKY_001",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_001_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall effectiveness of the dating practice in relation to chronology and tracking experimental work.",
+    "question": "Considering the record, how well does the date (or lack thereof) support chronological clarity?"
+  },
+  {
+    "chunk_id": "UKY_002",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_002_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of how well the record adheres to chronological principles.",
+    "question": "How successful is the notebook at conveying the sequence of events?"
+  },
+  {
+    "chunk_id": "UKY_003",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_003_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of using English within the context of the laboratory notebook.",
+    "question": "Does the choice of English as the language enhance the value of this record?"
+  },
+  {
+    "chunk_id": "UKY_004",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_004_Q081",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about whether the entry meets the self-contained criterion.",
+    "question": "Considering all aspects, is this entry truly self-sufficient?"
+  },
+  {
+    "chunk_id": "UKY_005",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_005_Q059",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about the effectiveness of the notebook's organization.",
+    "question": "Considering all aspects, how well does the structure enhance understanding?"
+  },
+  {
+    "chunk_id": "UKY_008",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_008_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess overall adherence to the criterion.",
+    "question": "Considering all visible information, how successfully does this record fulfill the requirement?"
+  },
+  {
+    "chunk_id": "UKY_009",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_009_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the overall effectiveness of the abbreviation explanation strategy.",
+    "question": "Is the approach to explaining abbreviations effective in ensuring clarity?"
+  },
+  {
+    "chunk_id": "UKY_010",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_010_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "Assesses the quality of the stated objectives and rationale.",
+    "question": "To what extent does the record convey a clear understanding of why this experiment was performed?"
+  },
+  {
+    "chunk_id": "UKY_011",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_011_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and usefulness of any factual summaries present.",
+    "question": "How well do the notebook's summaries communicate essential results?"
+  },
+  {
+    "chunk_id": "UKY_012",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_012_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgment regarding adherence to the criterion.",
+    "question": "Considering all available evidence, how well does the record meet the requirement for immediate observation capture?"
+  },
+  {
+    "chunk_id": "UKY_013",
+    "source_id": "Kentucky_LabNotebook",
+    "question_id": "UKY_013_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall effectiveness of the discussion summaries and attributions.",
+    "question": "Overall, how well does this entry capture the essence of lab discussions and attribute contributions?"
+  },
+  {
+    "chunk_id": "WISC_002",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_002_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about adherence to the dating criterion.",
+    "question": "Considering the entire record, how effectively are entries dated?"
+  },
+  {
+    "chunk_id": "WISC_004",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_004_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and clarity of the stated purpose, aims and hypotheses.",
+    "question": "To what extent is the experimental intent clearly conveyed in this record?"
+  },
+  {
+    "chunk_id": "WISC_005",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_005_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall clarity and completeness of the stated goals and methods.",
+    "question": "Considering the entire entry, how well are the objectives and planned actions explained?"
+  },
+  {
+    "chunk_id": "WISC_006",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_006_Q065",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the detailed recording meets expectations.",
+    "question": "Considering all aspects, how well does this entry fulfill the requirement to record detailed experimental information?"
+  },
+  {
+    "chunk_id": "WISC_007",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_007_Q031",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the quality and usefulness of recorded improvement ideas.",
+    "question": "To what extent are the recorded suggestions likely to lead to meaningful improvements in future work?"
+  },
+  {
+    "chunk_id": "WISC_008",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_008_Q078",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the criterion is met.",
+    "question": "Considering all aspects, has the requirement to document equations, formulas, and assumptions been fulfilled?"
+  },
+  {
+    "chunk_id": "WISC_010",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_010_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and adequacy of recorded experimental observations.",
+    "question": "To what extent do the recorded observations contribute to understanding the experiment?"
+  },
+  {
+    "chunk_id": "WISC_011",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_011_Q079",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement on whether calculations are recorded appropriately.",
+    "question": "Considering all aspects, is the recording of calculations satisfactory?"
+  },
+  {
+    "chunk_id": "WISC_012",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_012_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the quality and effectiveness of recorded discussions in relation to decisions and reasoning.",
+    "question": "Do the discussion notes adequately explain the rationale for choices made during the experiment?"
+  },
+  {
+    "chunk_id": "WISC_013",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_013_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the inclusion of visual data records is appropriate and effective.",
+    "question": "Do the charts, graphs, diagrams or photos meaningfully enhance understanding of the experimental process and results?"
+  },
+  {
+    "chunk_id": "WISC_014",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_014_Q060",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of equipment setting recording.",
+    "question": "What is your overall impression of the quality of the equipment setting documentation?"
+  },
+  {
+    "chunk_id": "WISC_015",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_015_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgement about the recording of test measurements.",
+    "question": "Considering all visible content, what is your assessment of the measurement recording quality?"
+  },
+  {
+    "chunk_id": "WISC_016",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_016_Q056",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+    "question": "Considering all aspects, how well does this record comply with the guidance on recording coworkers?"
+  },
+  {
+    "chunk_id": "WISC_017",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_017_Q031",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall effectiveness of the record in addressing mistakes and problems.",
+    "question": "Considering the context of the experiment, is the record's treatment of issues adequate?"
+  },
+  {
+    "chunk_id": "WISC_018",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_018_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the criterion is met.",
+    "question": "Considering all aspects, does the record effectively communicate protocol modifications?"
+  },
+  {
+    "chunk_id": "WISC_019",
+    "source_id": "Wisconsin_LabNotebook",
+    "question_id": "WISC_019_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge overall adherence to the criterion and its impact on understanding.",
+    "question": "To what extent does this record adequately capture the essence of any lab or team meetings?"
+  },
+  {
+    "chunk_id": "YORK_002",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_002_Q057",
+    "question_family": "Evaluation",
+    "family_purpose": "To form an overall judgment about the factual completeness of the entry.",
+    "question": "Considering all aspects of the record, is it a factually complete account?"
+  },
+  {
+    "chunk_id": "YORK_003",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_003_Q077",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the procedure description meets the standard for reproducibility.",
+    "question": "Taking everything into account, is the level of detail sufficient to allow another researcher to replicate the experiment?"
+  },
+  {
+    "chunk_id": "YORK_004",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_004_Q054",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall judgement regarding the adequacy of condition documentation within the context of the criterion.",
+    "question": "Considering the entire record, is the documentation of experimental conditions satisfactory?"
+  },
+  {
+    "chunk_id": "YORK_005",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_005_Q046",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about whether the criterion has been met.",
+    "question": "Considering all available information, how well does the record fulfill the requirement to record apparatus?"
+  },
+  {
+    "chunk_id": "YORK_006",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_006_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall effectiveness of visual aids in enhancing understanding.",
+    "question": "How well does this entry leverage visuals for improved comprehension?"
+  },
+  {
+    "chunk_id": "YORK_009",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_009_Q044",
+    "question_family": "Evaluation",
+    "family_purpose": "To make an overall judgment about whether the criterion has been met.",
+    "question": "Considering the entire entry, was there sufficient documentation of observations?"
+  },
+  {
+    "chunk_id": "YORK_010",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_010_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of whether the criterion is met.",
+    "question": "Considering the entire record, has the author sufficiently documented references to analytical data?"
+  },
+  {
+    "chunk_id": "YORK_011",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_011_Q055",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the overall quality and adequacy of the recorded calculations.",
+    "question": "Considering all aspects, is the recording of calculations sufficient for validation purposes?"
+  },
+  {
+    "chunk_id": "YORK_013",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_013_Q045",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall effectiveness of linking subsequent data to original entries.",
+    "question": "To what extent does the record successfully connect later-generated data with its initial source?"
+  },
+  {
+    "chunk_id": "YORK_014",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_014_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To assess the quality and relevance of recorded concepts and ideas.",
+    "question": "To what extent do the documented ideas enhance comprehension of the experiment's context?"
+  },
+  {
+    "chunk_id": "YORK_015",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_015_Q001",
+    "question_family": "Evaluation",
+    "family_purpose": "Assess overall adherence to the preference for factual records.",
+    "question": "Overall, does this entry lean more towards presenting facts or expressing opinions?"
+  },
+  {
+    "chunk_id": "YORK_016",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_016_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+    "question": "Overall, does this notebook entry effectively prioritize factual reporting?"
+  },
+  {
+    "chunk_id": "YORK_019",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_019_Q030",
+    "question_family": "Evaluation",
+    "family_purpose": "To judge the overall compliance with the criterion.",
+    "question": "Does the entry appear to comply with the principle of preserving original records without erasure?"
+  },
+  {
+    "chunk_id": "YORK_021",
+    "source_id": "York_LabNotebook",
+    "question_id": "YORK_021_Q029",
+    "question_family": "Evaluation",
+    "family_purpose": "To evaluate the quality and completeness of error explanations.",
+    "question": "To what extent are the reasons for corrections clearly articulated?"
+  }
+]

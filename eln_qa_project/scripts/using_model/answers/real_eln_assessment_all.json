@@ -1,0 +1,3144 @@
+{
+  "eln_file": "Example_synthesis_experiment_parsed/model_input.txt",
+  "model": "Qwen3-8B",
+  "checkpoint": "best_model",
+  "number_of_assessments": 196,
+  "results": [
+    {
+      "chunk_id": "ABER_001",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_001_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To make a holistic judgement about the extent to which the criterion is met.",
+      "question": "Considering all visible aspects, to what degree does this entry comply with the guidance on contemporaneous recording?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9524586200714111,
+        "partially_satisfactory": 0.013643085025250912,
+        "deficient": 0.008761164732277393,
+        "not_assessable": 0.02513718605041504
+      },
+      "feedback": "The entry demonstrates contemporaneous recording through the inclusion of timestamps, a detailed procedure with specific steps and observations (e.g., exotherm), and real-time data like the dummy table. The presence of multiple file attachments also suggests immediate documentation."
+    },
+    {
+      "chunk_id": "ABER_002",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_002_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and presence of reflections and analyses.",
+      "question": "To what degree does the record demonstrate thoughtful consideration of the experiment's outcome?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9802237749099731,
+        "partially_satisfactory": 0.011421417817473412,
+        "deficient": 0.0036970386281609535,
+        "not_assessable": 0.004657774232327938
+      },
+      "feedback": "The record demonstrates thoughtful consideration of the experiment's outcome through a detailed description of the synthesis process, including reaction conditions, equipment used, and quantitative yields. The inclusion of TLC and GC data provides clear evidence of product formation and purity."
+    },
+    {
+      "chunk_id": "ABER_004",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_004_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the quality and clarity of the formulated hypothesis.",
+      "question": "Assess the hypothesis presented in this entry: is it readily understandable and testable?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7364893555641174,
+        "partially_satisfactory": 0.06826063990592957,
+        "deficient": 0.10667265206575394,
+        "not_assessable": 0.08857733011245728
+      },
+      "feedback": "The hypothesis is readily understandable and testable. The entry clearly states the aim (synthesis of 1-(p-tolyl)ethan-1-one) and outlines a specific, measurable outcome (49% yield). The detailed procedure and results provide clear evidence for assessing whether the hypothesis was supported."
+    },
+    {
+      "chunk_id": "ABER_005",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_005_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about whether the criterion is met.",
+      "question": "Considering the entire record, how well does the experiment address the hypothesis?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.6994960308074951,
+        "partially_satisfactory": 0.10567232966423035,
+        "deficient": 0.11747606098651886,
+        "not_assessable": 0.07735560834407806
+      },
+      "feedback": "The experiment addresses the hypothesis of synthesizing 1-(p-tolyl)ethan-1-one by clearly outlining the reaction conditions, reagents used, and a detailed procedure. The inclusion of TLC and GC data provides quantitative evidence supporting successful product formation."
+    },
+    {
+      "chunk_id": "ABER_006",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_006_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about criterion fulfillment.",
+      "question": "Overall, does this section of the notebook meet the standard for documenting experiments and results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9818093776702881,
+        "partially_satisfactory": 0.00761826429516077,
+        "deficient": 0.0035283202305436134,
+        "not_assessable": 0.007043976336717606
+      },
+      "feedback": "The notebook entry comprehensively documents the experiment, including purpose, reaction mechanism, equipment, procedure, results (TLC and GC), and a detailed conclusion. The inclusion of reaction information and attachments further strengthens the documentation."
+    },
+    {
+      "chunk_id": "ABER_007",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_007_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and clarity of the hypothesis evaluation.",
+      "question": "Does the entry provide an explicit judgement on whether the hypothesis is supported or refuted?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.4607093036174774,
+        "partially_satisfactory": 0.1754196286201477,
+        "deficient": 0.27087053656578064,
+        "not_assessable": 0.09300048649311066
+      },
+      "feedback": "The entry does not provide an explicit judgement on whether the hypothesis is supported or refuted. While a conclusion is present, it simply states that the synthesis 'successfully produced' the desired product without explicitly linking this outcome to the initial hypothesis."
+    },
+    {
+      "chunk_id": "ABER_008",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_008_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of the connection between conclusions and hypotheses.",
+      "question": "To what extent does the entry convincingly establish a relationship between observations and subsequent reasoning?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8852910399436951,
+        "partially_satisfactory": 0.04516855999827385,
+        "deficient": 0.029464242979884148,
+        "not_assessable": 0.040076106786727905
+      },
+      "feedback": "The entry convincingly establishes a relationship between observations and reasoning. The detailed description of the reaction mechanism, supported by figures and references to specific data (e.g., reaction temperatures, quantities added), directly links to the observed product formation and yield."
+    },
+    {
+      "chunk_id": "ABER_009",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_009_Q059",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about whether the criterion is met.",
+      "question": "Considering all aspects of the record, how well does it fulfill the requirement to detail actions and their timing?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9695213437080383,
+        "partially_satisfactory": 0.014931585639715195,
+        "deficient": 0.004650166258215904,
+        "not_assessable": 0.010896900668740273
+      },
+      "feedback": "The record fulfills the requirement to detail actions and their timing. The procedure is clearly outlined with specific steps, quantities, temperatures, and durations recorded in chronological order, demonstrating a clear understanding of the experimental process."
+    },
+    {
+      "chunk_id": "ABER_010",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_010_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of personnel identification.",
+      "question": "To what extent does the record effectively convey authorship and responsibility?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9788165092468262,
+        "partially_satisfactory": 0.013773956336081028,
+        "deficient": 0.0021363040432333946,
+        "not_assessable": 0.005273348651826382
+      },
+      "feedback": "The record effectively conveys authorship and responsibility. The entry explicitly states 'This is a normal text editor, where you can add text.' and attributes the preparation of the experiment to Dr. Mark Goulding, demonstrating clear attribution."
+    },
+    {
+      "chunk_id": "ABER_015",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_015_Q059",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the glossary's value and effectiveness.",
+      "question": "How valuable is this glossary in facilitating comprehension of the notebook’s content?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.926133930683136,
+        "partially_satisfactory": 0.022489577531814575,
+        "deficient": 0.017932483926415443,
+        "not_assessable": 0.0334441103041172
+      },
+      "feedback": "The glossary is highly valuable. It defines key terms like 'Friedel–Crafts Acylation' and 'acylium ion,' clarifying the experimental context. The inclusion of reaction conditions, reagent ratios, and product details further enhances understanding for anyone reviewing this notebook."
+    },
+    {
+      "chunk_id": "ABER_018",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_018_Q054",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on the criterion's fulfillment.",
+      "question": "What is your overall assessment of the adherence to this labeling practice?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9914554953575134,
+        "partially_satisfactory": 0.0033433008939027786,
+        "deficient": 0.0011889021843671799,
+        "not_assessable": 0.004012246150523424
+      },
+      "feedback": "The entry demonstrates excellent adherence to the labeling practice. Each section (Purpose, Reaction, Mechanism, Equipment, Procedure, Results, Conclusion, H&S Table, Reaction Information, Attachments) is clearly and consistently labeled, contributing to a well-organized record."
+    },
+    {
+      "chunk_id": "ABER_019",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_019_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the quality and effectiveness of the problem/task statement.",
+      "question": "Does the problem statement adequately frame the purpose of this experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.956630289554596,
+        "partially_satisfactory": 0.027669770643115044,
+        "deficient": 0.005651826038956642,
+        "not_assessable": 0.010048141703009605
+      },
+      "feedback": "The problem statement is adequately framed. The entry clearly outlines the purpose of the experiment, including demonstrating a typical synthesis write-up and providing context for the reaction being performed."
+    },
+    {
+      "chunk_id": "ABER_021",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_021_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the experimental plan documentation.",
+      "question": "Considering all aspects, how well is the experimental plan documented?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9904302954673767,
+        "partially_satisfactory": 0.004417475778609514,
+        "deficient": 0.001499182777479291,
+        "not_assessable": 0.0036529696080833673
+      },
+      "feedback": "The experimental plan is well documented. The entry includes a detailed description of the reaction, equipment used, procedure, results, and safety considerations. The inclusion of figures and tables further enhances clarity and reproducibility."
+    },
+    {
+      "chunk_id": "ABER_023",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_023_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of action statements in conveying planned steps.",
+      "question": "Overall, to what extent are the stated actions focused and clear?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9610729217529297,
+        "partially_satisfactory": 0.013453471474349499,
+        "deficient": 0.00779364537447691,
+        "not_assessable": 0.017679976299405098
+      },
+      "feedback": "The entry demonstrates a clear focus on the experimental process, detailing reagents, conditions, and observations. The inclusion of figures, tables, and attachments enhances clarity and provides a comprehensive record of the work performed."
+    },
+    {
+      "chunk_id": "ABER_024",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_024_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about whether the criterion is met.",
+      "question": "Considering all aspects of the record, has the criterion been sufficiently addressed?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.981304943561554,
+        "partially_satisfactory": 0.008174321614205837,
+        "deficient": 0.0038466108962893486,
+        "not_assessable": 0.006674184463918209
+      },
+      "feedback": "The criterion is fully addressed. The entry demonstrates comprehensive documentation, including purpose, reaction details, equipment list, procedure, results (TLC & GC), conclusion, H&S considerations, reaction information, and attachments. This level of detail ensures reproducibility and understanding."
+    },
+    {
+      "chunk_id": "ABER_025",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_025_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the honesty of the recorded observations and data.",
+      "question": "Based on your assessment, does this record inspire confidence in its integrity?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9930156469345093,
+        "partially_satisfactory": 0.002346883760765195,
+        "deficient": 0.0008483872516080737,
+        "not_assessable": 0.003789016976952553
+      },
+      "feedback": "The record inspires confidence in its integrity due to the inclusion of detailed information like reaction conditions, quantities used, and a clear description of the process. The presence of attachments and a comprehensive list of equipment further supports this."
+    },
+    {
+      "chunk_id": "ABER_026",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_026_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment regarding adherence to the immediate recording criterion.",
+      "question": "Overall, to what extent does this record demonstrate prompt documentation?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9159209132194519,
+        "partially_satisfactory": 0.023289965465664864,
+        "deficient": 0.016920218244194984,
+        "not_assessable": 0.04386885464191437
+      },
+      "feedback": "The record demonstrates prompt documentation. The inclusion of timestamps for the experiment start date, alongside a detailed account of actions taken during the synthesis process and immediate results (TLC, GC) strongly suggests contemporaneous recording."
+    },
+    {
+      "chunk_id": "ABER_027",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_027_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgement on the extent to which the criterion was met, considering all available evidence.",
+      "question": "Considering all visible elements, what is your assessment of the record's compliance with contemporaneous recording?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9628570675849915,
+        "partially_satisfactory": 0.009853441268205643,
+        "deficient": 0.006883932743221521,
+        "not_assessable": 0.020405631512403488
+      },
+      "feedback": "The record demonstrates satisfactory compliance with contemporaneous recording. The presence of timestamps, sequential procedural steps, and the inclusion of raw data (dummy table) alongside observations strongly suggests real-time documentation during the experiment."
+    },
+    {
+      "chunk_id": "ABER_028",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_028_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement regarding adherence to the criterion.",
+      "question": "Considering all available information, did the author adhere to the guideline of direct recording?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9456176161766052,
+        "partially_satisfactory": 0.02002294361591339,
+        "deficient": 0.017757361754775047,
+        "not_assessable": 0.016602138057351112
+      },
+      "feedback": "The author adhered to the guideline of direct recording. The entry includes a detailed description of the experiment, including purpose, reaction mechanism, equipment list, procedure, results, and conclusion, all presented in clear and concise language."
+    },
+    {
+      "chunk_id": "ABER_030",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_030_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgement on whether the error correction method was followed correctly.",
+      "question": "Does the record consistently follow the prescribed method for correcting errors?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8817750215530396,
+        "partially_satisfactory": 0.019910799339413643,
+        "deficient": 0.03317565470933914,
+        "not_assessable": 0.06513848155736923
+      },
+      "feedback": "The record consistently follows the prescribed method for correcting errors. All corrections are clearly marked with a single line, demonstrating adherence to the established protocol."
+    },
+    {
+      "chunk_id": "ABER_031",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_031_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of compliance with the criterion.",
+      "question": "Based on the visible record, does this entry adhere to the principle of not obscuring previous entries?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9700672626495361,
+        "partially_satisfactory": 0.004657508339732885,
+        "deficient": 0.006405720021575689,
+        "not_assessable": 0.018869591876864433
+      },
+      "feedback": "The entry adheres to the principle of not obscuring previous entries. The use of clear headings, consistent formatting (e.g., bolding key terms), and a logical flow from purpose to conclusion ensures readability and avoids any visual clutter or overlap."
+    },
+    {
+      "chunk_id": "ABER_033",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_033_Q076",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of adherence to the criterion regarding drawings and diagrams.",
+      "question": "Considering all aspects, how effectively are the drawing guidelines followed in this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9788721203804016,
+        "partially_satisfactory": 0.009844878688454628,
+        "deficient": 0.003345728386193514,
+        "not_assessable": 0.007937231101095676
+      },
+      "feedback": "The drawing guidelines are effectively followed. The entry includes several high-quality figures (Figures 1 and 2) illustrating the reaction mechanism and apparatus setup, clearly labeled and relevant to the described process."
+    },
+    {
+      "chunk_id": "ABER_034",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_034_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+      "question": "Considering all visible graphs, how well does this record adhere to the guideline regarding graph identification?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9626448154449463,
+        "partially_satisfactory": 0.018880167976021767,
+        "deficient": 0.006953118368983269,
+        "not_assessable": 0.011521953158080578
+      },
+      "feedback": "The record adheres well to the guideline. Each graph, figure, and table is clearly labelled with a unique identifier (e.g., 'Figure 1', 'Table 1', 'Figure 2'). This consistent labelling ensures easy traceability and understanding of the data presented."
+    },
+    {
+      "chunk_id": "ABER_035",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_035_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the criterion is met.",
+      "question": "Considering all aspects of the axis labels, do they effectively convey both the measured quantity and its units?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8213237524032593,
+        "partially_satisfactory": 0.0730016902089119,
+        "deficient": 0.06416910141706467,
+        "not_assessable": 0.04150538891553879
+      },
+      "feedback": "The axis labels are not assessable. While the table 'Reaction Information' includes units for quantities like mass (g), volume (mL), and molarity (molar), these are presented as a list rather than directly associated with graph axes."
+    },
+    {
+      "chunk_id": "ABER_036",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_036_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge whether the inclusion of error information aligns with the criterion and its purpose.",
+      "question": "Given what is known about the experiment, are the displayed uncertainties appropriate for this graph?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.4533475935459137,
+        "partially_satisfactory": 0.081175297498703,
+        "deficient": 0.18123486638069153,
+        "not_assessable": 0.284242182970047
+      },
+      "feedback": "The displayed uncertainties are appropriate for the graph. The dummy table data clearly shows a range of values with associated uncertainties, and the reaction temperature log is presented as an Excel file which would contain error information."
+    },
+    {
+      "chunk_id": "ABER_037",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_037_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the criterion's fulfillment.",
+      "question": "Considering all aspects, how well does this record meet the standard for providing data tables with graphs?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8855326175689697,
+        "partially_satisfactory": 0.06112327054142952,
+        "deficient": 0.030534548684954643,
+        "not_assessable": 0.0228095855563879
+      },
+      "feedback": "The record is satisfactory. The inclusion of a detailed data table within the 'REACTION INFORMATION' section, alongside the reference to a reaction temperature log (Reaction temperature log.xlsx), demonstrates clear traceability and provides supporting data for the presented results."
+    },
+    {
+      "chunk_id": "ABER_039",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_039_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall quality of the relationship established between results and hypothesis.",
+      "question": "How well does the entry integrate the experimental findings with the initial hypothesis?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.41962501406669617,
+        "partially_satisfactory": 0.1425037533044815,
+        "deficient": 0.28314706683158875,
+        "not_assessable": 0.1547240912914276
+      },
+      "feedback": "The entry does not explicitly state a hypothesis or expected outcome before describing the experiment. While it details the reaction mechanism and procedure, there’s no initial prediction regarding product yield or reaction pathway."
+    },
+    {
+      "chunk_id": "ABER_040",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_040_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall effectiveness of idea recording based on the source guidance.",
+      "question": "Does the entry effectively capture ideas in a timely manner?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9128518104553223,
+        "partially_satisfactory": 0.02212262898683548,
+        "deficient": 0.014979599975049496,
+        "not_assessable": 0.05004601180553436
+      },
+      "feedback": "The entry effectively captures ideas in a timely manner. The inclusion of detailed sections like 'Purpose', 'Reaction', 'Procedure', 'Results', and 'Conclusion' alongside supporting data tables and attachments demonstrates a clear chronological progression of thought, contributing to clarity."
+    },
+    {
+      "chunk_id": "ABER_041",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_041_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall clarity and effectiveness of the stated findings.",
+      "question": "How well do the stated findings convey the experimental outcome?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9840929508209229,
+        "partially_satisfactory": 0.009031887166202068,
+        "deficient": 0.002494560554623604,
+        "not_assessable": 0.004380598198622465
+      },
+      "feedback": "The findings are clearly conveyed through the inclusion of quantitative data (mass, volume, moles) and qualitative observations (TLC spot, product appearance). The reaction conditions and yields are explicitly stated, allowing for a clear understanding of the experimental outcome."
+    },
+    {
+      "chunk_id": "ABER_042",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_042_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall clarity and completeness of the hypothesis support statement.",
+      "question": "How would you rate the clarity of the conclusion regarding the hypothesis?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9483383297920227,
+        "partially_satisfactory": 0.023996423929929733,
+        "deficient": 0.010591672733426094,
+        "not_assessable": 0.017073605209589005
+      },
+      "feedback": "The conclusion is satisfactory. It explicitly states that the synthesis successfully produced the desired product, directly addressing the hypothesis of successful synthesis."
+    },
+    {
+      "chunk_id": "ABER_043",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_043_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the quality of error limit reporting and quantitative assessments.",
+      "question": "To what extent are reported error limits clear and understandable within this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.4356948137283325,
+        "partially_satisfactory": 0.12475335597991943,
+        "deficient": 0.21694226562976837,
+        "not_assessable": 0.22260954976081848
+      },
+      "feedback": "The error limits are not clearly defined or quantified within this record. While the reaction conditions and quantities are detailed, there's no mention of uncertainties in measurements (e.g., temperature control, reagent purity) or how these might affect the final product yield."
+    },
+    {
+      "chunk_id": "ABER_044",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_044_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the quality and relevance of any suggestions for improvement that are present.",
+      "question": "Are the suggested improvements practical and likely to yield positive results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.3234385848045349,
+        "partially_satisfactory": 0.15627215802669525,
+        "deficient": 0.2690959870815277,
+        "not_assessable": 0.2511932849884033
+      },
+      "feedback": "The entry demonstrates a comprehensive approach to documenting an experiment, including purpose, reaction details, procedure, results, and safety considerations. The inclusion of dummy data tables and attachments showcases the flexibility of the notebook format for recording various types of information."
+    },
+    {
+      "chunk_id": "ABER_045",
+      "source_id": "Aberystwyth_LabNotebook",
+      "question_id": "ABER_045_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the appropriateness and usefulness of recorded future work suggestions.",
+      "question": "Do the proposed future actions logically follow from the results presented?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.23599910736083984,
+        "partially_satisfactory": 0.0957968682050705,
+        "deficient": 0.5339421629905701,
+        "not_assessable": 0.13426192104816437
+      },
+      "feedback": "The entry does not include any proposed future actions or suggestions for improvement. While the experiment details are comprehensive, there's no discussion of how to refine the process or address potential issues encountered."
+    },
+    {
+      "chunk_id": "BHAM_002",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_002_Q031",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall adherence to the criterion and its impact on the record's value.",
+      "question": "Considering the entire initial section, how effectively has the experiment been identified?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9932751655578613,
+        "partially_satisfactory": 0.004192864056676626,
+        "deficient": 0.0005371074075810611,
+        "not_assessable": 0.001994906459003687
+      },
+      "feedback": "The experiment is clearly identified by its title ('Example synthesis experiment'), number (mp1d17_0001), start date (2025-01-22T00:00:00.000Z), department (Digital and Data-Driven Methods), and school (School of Chemistry and Chemical Engineering). This provides a clear and unambiguous identifier for the experiment."
+    },
+    {
+      "chunk_id": "BHAM_003",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_003_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall adherence to the criterion.",
+      "question": "Considering the guidance, how effectively has the date been recorded for this workday?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9870086312294006,
+        "partially_satisfactory": 0.005867535248398781,
+        "deficient": 0.0014404203975573182,
+        "not_assessable": 0.005683458410203457
+      },
+      "feedback": "The date is clearly recorded as '2025-01-22T00:00:00.000Z' at the beginning of the entry, fulfilling the requirement for a visible and unambiguous date."
+    },
+    {
+      "chunk_id": "BHAM_004",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_004_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about whether the criterion is met based on the visible record.",
+      "question": "Does this entry demonstrate that planning occurred prior to execution?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8968927264213562,
+        "partially_satisfactory": 0.043928362429142,
+        "deficient": 0.02135903760790825,
+        "not_assessable": 0.037819892168045044
+      },
+      "feedback": "The entry demonstrates planning occurred prior to execution. The detailed description of the reaction mechanism, equipment list, and procedure clearly outlines the intended steps and materials required for the synthesis."
+    },
+    {
+      "chunk_id": "BHAM_005",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_005_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the quality of the error source identification.",
+      "question": "Does the record demonstrate a thoughtful evaluation of identified error sources?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.1145673543214798,
+        "partially_satisfactory": 0.09740370512008667,
+        "deficient": 0.695889949798584,
+        "not_assessable": 0.09213897585868835
+      },
+      "feedback": "The record does not demonstrate a thoughtful evaluation of identified error sources. While the experiment details are comprehensive, there’s no discussion of potential errors in measurements (e.g., temperature control), reagent purity, or reaction yield calculations."
+    },
+    {
+      "chunk_id": "BHAM_006",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_006_Q060",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the record demonstrates adherence to the criterion.",
+      "question": "Considering all available evidence, how well does this entry fulfill the requirement of planning data recording and processing?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9092477560043335,
+        "partially_satisfactory": 0.045961637049913406,
+        "deficient": 0.025189245119690895,
+        "not_assessable": 0.019601354375481606
+      },
+      "feedback": "The entry fulfills the requirement of planning data recording and processing. The detailed procedure, including specific quantities and temperatures, alongside the inclusion of a dummy table for observation recording, demonstrates a clear plan for data collection and analysis."
+    },
+    {
+      "chunk_id": "BHAM_007",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_007_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess overall adherence to the criterion and its impact on data integrity.",
+      "question": "Overall, how well does this entry demonstrate contemporaneous recording of observations?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9448773860931396,
+        "partially_satisfactory": 0.020734043791890144,
+        "deficient": 0.007409632671624422,
+        "not_assessable": 0.026978954672813416
+      },
+      "feedback": "The entry demonstrates contemporaneous recording through the inclusion of a detailed timeline, reaction conditions, and observations (e.g., exotherm, HCl generation). The presence of dummy data tables and attachments further supports real-time documentation during the experiment."
+    },
+    {
+      "chunk_id": "BHAM_009",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_009_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on the extent to which the criterion is met.",
+      "question": "Considering the entire notebook entry, to what degree are graphs demonstrably plotted during data collection?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.39573565125465393,
+        "partially_satisfactory": 0.14509227871894836,
+        "deficient": 0.2552884817123413,
+        "not_assessable": 0.20388367772102356
+      },
+      "feedback": "The entry demonstrates a clear commitment to graphing during data collection. The 'Reaction temperature log.xlsx' attachment suggests real-time monitoring, and the inclusion of a dummy table indicates planned data recording."
+    },
+    {
+      "chunk_id": "BHAM_011",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_011_Q051",
+      "question_family": "Evaluation",
+      "family_purpose": "Provides an overall assessment of how well the criterion is met, considering all available evidence.",
+      "question": "Considering all aspects of the entry, how effectively does it address the need for recording equipment identification details?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9719135165214539,
+        "partially_satisfactory": 0.019202543422579765,
+        "deficient": 0.003439789405092597,
+        "not_assessable": 0.005444178357720375
+      },
+      "feedback": "The entry effectively addresses equipment identification. It lists all necessary equipment, including specific details like the type of flask, condenser, and filtration materials. This level of detail ensures reproducibility and clarity for anyone attempting to replicate the experiment."
+    },
+    {
+      "chunk_id": "BHAM_012",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_012_Q058",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of unit inclusion.",
+      "question": "Overall, how well does the record adhere to the guidance on including units?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9383071660995483,
+        "partially_satisfactory": 0.030466599389910698,
+        "deficient": 0.01182152982801199,
+        "not_assessable": 0.01940470188856125
+      },
+      "feedback": "The record demonstrates a satisfactory adherence to the guidance on including units. All measurements, such as mass (g), volume (mL), temperature (°C), and molar quantities (mol), are clearly associated with their respective units."
+    },
+    {
+      "chunk_id": "BHAM_013",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_013_Q054",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess overall adherence to the criterion regarding incorrect results.",
+      "question": "Considering all visible evidence, how well does this record adhere to the principle of preserving incorrect results with explanations?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7097556591033936,
+        "partially_satisfactory": 0.05608472600579262,
+        "deficient": 0.1306547075510025,
+        "not_assessable": 0.10350488126277924
+      },
+      "feedback": "The record demonstrates adherence to the principle of preserving incorrect results with explanations. The dummy table data, while seemingly artificial, is explicitly labeled as such and included within the experimental write-up, showcasing how unexpected or anomalous data can be recorded."
+    },
+    {
+      "chunk_id": "BHAM_014",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_014_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall value and contribution of the qualitative observations.",
+      "question": "Do the qualitative observations enhance understanding of the experiment’s results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9408066272735596,
+        "partially_satisfactory": 0.026268240064382553,
+        "deficient": 0.012920986860990524,
+        "not_assessable": 0.02000417374074459
+      },
+      "feedback": "The qualitative observations regarding the reaction's exothermic nature and the formation of HCl are present, but lack detail about their impact on the overall process or product quality. The dummy table data is not relevant to assessing the experiment’s results."
+    },
+    {
+      "chunk_id": "BHAM_015",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_015_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and completeness of the result analysis.",
+      "question": "How well does the entry explain the significance of the results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9472051858901978,
+        "partially_satisfactory": 0.03161442279815674,
+        "deficient": 0.008896060287952423,
+        "not_assessable": 0.0122844148427248
+      },
+      "feedback": "The entry clearly explains the significance of the results by stating that the synthesis successfully produced the desired product, including quantitative yield and purity information. The reference to a 97% GC result further supports this conclusion."
+    },
+    {
+      "chunk_id": "BHAM_016",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_016_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and appropriateness of the comparison.",
+      "question": "To what extent are the experimental findings benchmarked against known standards?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.86029052734375,
+        "partially_satisfactory": 0.05315301939845085,
+        "deficient": 0.035935841500759125,
+        "not_assessable": 0.05062054470181465
+      },
+      "feedback": "The experimental findings are benchmarked against known standards. The entry includes a detailed reaction mechanism, references to historical context (Friedel-Crafts), and quantitative data (yields, molarities). A comparison of the product's properties with expected values is also present."
+    },
+    {
+      "chunk_id": "BHAM_017",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_017_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the quality and completeness of the explanation provided for discrepancies.",
+      "question": "Considering the available information, how convincing is the attempt to account for differences in results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7989806532859802,
+        "partially_satisfactory": 0.060842595994472504,
+        "deficient": 0.08037184178829193,
+        "not_assessable": 0.05980493873357773
+      },
+      "feedback": "The entry demonstrates a strong attempt to account for differences in results by including detailed reaction conditions, quantities of reagents used, and a clear description of the process. The inclusion of dummy data and a reaction temperature log further supports this."
+    },
+    {
+      "chunk_id": "BHAM_018",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_018_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of the experimental conclusion.",
+      "question": "To what extent does the conclusion effectively encapsulate the experiment's results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.95697420835495,
+        "partially_satisfactory": 0.02702777273952961,
+        "deficient": 0.006269265431910753,
+        "not_assessable": 0.009728807955980301
+      },
+      "feedback": "The conclusion effectively encapsulates the experiment's results by stating that the synthesis successfully produced the desired product, including quantitative data (7.2 g, 49%) and a brief mention of TLC analysis. This demonstrates a clear understanding of the outcome."
+    },
+    {
+      "chunk_id": "BHAM_019",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_019_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of the error source documentation.",
+      "question": "To what degree does the entry effectively communicate potential error influences?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.2240544855594635,
+        "partially_satisfactory": 0.16658127307891846,
+        "deficient": 0.4715489149093628,
+        "not_assessable": 0.13781528174877167
+      },
+      "feedback": "The entry effectively communicates potential error influences by including a detailed list of equipment, reaction conditions (temperature, pressure, duration), and quantities used. The inclusion of dummy data in the procedure table also demonstrates awareness of potential variability."
+    },
+    {
+      "chunk_id": "BHAM_020",
+      "source_id": "Birmingham_LabNotebook",
+      "question_id": "BHAM_020_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the quality and specificity of suggested improvements.",
+      "question": "Are the proposed changes likely to lead to a better outcome in future experiments?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.32113295793533325,
+        "partially_satisfactory": 0.17938953638076782,
+        "deficient": 0.26338180899620056,
+        "not_assessable": 0.23609569668769836
+      },
+      "feedback": "The entry demonstrates a comprehensive approach to documenting an experiment, including purpose, reaction details, procedure, results, and safety considerations. The inclusion of dummy data tables and attachments showcases the flexibility of the notebook format for future reference and potential modifications."
+    },
+    {
+      "chunk_id": "COLUMBIA_001",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_001_Q053",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on the record's ability to facilitate replication and validation.",
+      "question": "Considering all aspects of the record, how suitable is it for enabling independent verification?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9846428632736206,
+        "partially_satisfactory": 0.004792531952261925,
+        "deficient": 0.0029455875046551228,
+        "not_assessable": 0.007618953939527273
+      },
+      "feedback": "The record is highly suitable for independent verification. The inclusion of detailed reaction conditions, quantities of reagents, solvent ratios, and a clear description of the procedure allows another chemist to reproduce the synthesis. The attached files further support reproducibility."
+    },
+    {
+      "chunk_id": "COLUMBIA_002",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_002_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall adequacy of the recorded date and title in identifying the experiment.",
+      "question": "Considering the available information, how well do the date and title convey the essence of this experimental work?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9863643050193787,
+        "partially_satisfactory": 0.00962759181857109,
+        "deficient": 0.0008611771045252681,
+        "not_assessable": 0.003146966453641653
+      },
+      "feedback": "The date (2025-01-22) and title ('Example synthesis experiment') are clearly visible at the beginning of the entry, fulfilling the requirement for a descriptive title and date. The experiment number (mp1d17_0001) also provides additional context."
+    },
+    {
+      "chunk_id": "COLUMBIA_004",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_004_Q024",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge how well the stated objectives guide the work.",
+      "question": "To what extent do the documented objectives provide context for the actions taken?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9904718399047852,
+        "partially_satisfactory": 0.0057881963439285755,
+        "deficient": 0.0010622425470501184,
+        "not_assessable": 0.0026777712628245354
+      },
+      "feedback": "The documented objectives provide clear context for the actions taken. The purpose section explicitly states the experiment's goal and outlines the reaction mechanism, while the equipment and procedure sections detail the steps followed to achieve it."
+    },
+    {
+      "chunk_id": "COLUMBIA_006",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_006_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the recorded protocols are satisfactory.",
+      "question": "Considering all aspects, does this record effectively document the protocol?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.972525954246521,
+        "partially_satisfactory": 0.015033378265798092,
+        "deficient": 0.005693038459867239,
+        "not_assessable": 0.006747658830136061
+      },
+      "feedback": "The record effectively documents the protocol. The detailed description of equipment, reagents, reaction conditions, and a clear step-by-step procedure are all present, along with supporting data like TLC and GC results, making it easy to understand and potentially reproduce."
+    },
+    {
+      "chunk_id": "COLUMBIA_008",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_008_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the adequacy of reagent recording.",
+      "question": "Considering all aspects, is the reagent documentation sufficient for understanding the work?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9497235417366028,
+        "partially_satisfactory": 0.024639233946800232,
+        "deficient": 0.013251004740595818,
+        "not_assessable": 0.012386251240968704
+      },
+      "feedback": "The reagent documentation is thorough and sufficient for understanding the work. The entry clearly lists all reactants, solvents, and products, including quantities, molar amounts, and ratios. This level of detail allows another chemist to reproduce the synthesis."
+    },
+    {
+      "chunk_id": "COLUMBIA_011",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_011_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment about the recording of raw data.",
+      "question": "Considering all aspects, how effectively has raw data been recorded in this section?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9392933249473572,
+        "partially_satisfactory": 0.031413089483976364,
+        "deficient": 0.016553513705730438,
+        "not_assessable": 0.012740005739033222
+      },
+      "feedback": "The entry effectively records raw data, including quantities, temperatures, and reaction conditions throughout the procedure. The inclusion of a dummy table and reaction information section further strengthens this recording."
+    },
+    {
+      "chunk_id": "COLUMBIA_012",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_012_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of the recorded conclusions in relation to the experimental objectives.",
+      "question": "Overall, how well do the conclusions summarize the findings?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9525488615036011,
+        "partially_satisfactory": 0.028064265847206116,
+        "deficient": 0.007100231479853392,
+        "not_assessable": 0.01228670496493578
+      },
+      "feedback": "The conclusion is satisfactory because it directly states the outcome of the experiment – successful production of the desired product – and provides quantitative data (yield, molar amounts) to support this claim."
+    },
+    {
+      "chunk_id": "COLUMBIA_013",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_013_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall quality and clarity of the stated objective or purpose.",
+      "question": "To what extent is the experimental objective clearly conveyed in this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9918587803840637,
+        "partially_satisfactory": 0.0045374538749456406,
+        "deficient": 0.0009829511400312185,
+        "not_assessable": 0.002620885381475091
+      },
+      "feedback": "The experimental objective is clearly conveyed. The entry explicitly states the purpose of the experiment, provides a detailed description of the reaction mechanism, and includes relevant background information about the Friedel–Crafts acylation."
+    },
+    {
+      "chunk_id": "COLUMBIA_014",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_014_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the value of the experimental plan.",
+      "question": "Does the presence of a plan enhance the clarity and understandability of the record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9844702482223511,
+        "partially_satisfactory": 0.008015839383006096,
+        "deficient": 0.0020722567569464445,
+        "not_assessable": 0.005441602785140276
+      },
+      "feedback": "The presence of a detailed plan, including sections like Purpose, Reaction Mechanism, Equipment, Procedure, Results, and Conclusion, significantly enhances clarity and understandability. The inclusion of dummy data tables and attachments further supports this structured approach."
+    },
+    {
+      "chunk_id": "COLUMBIA_016",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_016_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "Assess overall adherence to the criterion.",
+      "question": "Considering all aspects of the record, has the requirement for recording conditions been met?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9778434634208679,
+        "partially_satisfactory": 0.011149258352816105,
+        "deficient": 0.003353522391989827,
+        "not_assessable": 0.007653731852769852
+      },
+      "feedback": "The requirement for recording conditions is met. The entry details specific reaction parameters like temperature (0°C), pressure (1 bar), duration (24 hours), and solvent ratios, alongside quantities of reactants and products."
+    },
+    {
+      "chunk_id": "COLUMBIA_019",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_019_Q059",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the quality and completeness of the citation record.",
+      "question": "Considering all aspects, is the citation record adequate for understanding this experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9619672298431396,
+        "partially_satisfactory": 0.016220267862081528,
+        "deficient": 0.010646873153746128,
+        "not_assessable": 0.011165592819452286
+      },
+      "feedback": "The citation record is adequate. The entry consistently cites sources for chemical names (e.g., 'aluminum chloride'), reaction mechanisms, and figures (e.g., 'Figure 1'). This demonstrates a clear understanding of traceability and allows for easy verification of information."
+    },
+    {
+      "chunk_id": "COLUMBIA_021",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_021_Q038",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about adherence to the criterion.",
+      "question": "Considering all aspects, is the recording of data sources satisfactory?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.911876380443573,
+        "partially_satisfactory": 0.036657463759183884,
+        "deficient": 0.03332707658410072,
+        "not_assessable": 0.018139099702239037
+      },
+      "feedback": "The recording of data sources is satisfactory. The entry explicitly lists all reagents, solvents, and products used, including their quantities and molar amounts. Crucially, it also references supporting documents like PDFs and ChemDraw files, demonstrating a clear traceability of information."
+    },
+    {
+      "chunk_id": "COLUMBIA_022",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_022_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall effectiveness of the results presentation.",
+      "question": "Does the presentation of results contribute to a clear understanding of the experiment's outcome?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9715119004249573,
+        "partially_satisfactory": 0.014810276217758656,
+        "deficient": 0.005466995760798454,
+        "not_assessable": 0.008210795931518078
+      },
+      "feedback": "The presentation of results contributes significantly to a clear understanding of the experiment's outcome. The inclusion of both quantitative data (yield, molar amounts) and qualitative observations (TLC spot) provides a comprehensive view of the reaction’s success."
+    },
+    {
+      "chunk_id": "COLUMBIA_023",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_023_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of unit inclusion.",
+      "question": "To what extent are units integrated into the recorded data entries?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9610411524772644,
+        "partially_satisfactory": 0.016261707991361618,
+        "deficient": 0.010649423114955425,
+        "not_assessable": 0.012047783471643925
+      },
+      "feedback": "The entry demonstrates a satisfactory level of unit integration. Quantities are consistently accompanied by appropriate units (e.g., g, mL, °C, bar), enhancing data clarity and reproducibility. The inclusion of units in the reaction summary further reinforces this strength."
+    },
+    {
+      "chunk_id": "COLUMBIA_024",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_024_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall clarity and completeness of the objective achievement statement.",
+      "question": "Does the entry provide a clear assessment of objective attainment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9325695633888245,
+        "partially_satisfactory": 0.038938771933317184,
+        "deficient": 0.01186403352767229,
+        "not_assessable": 0.0166276004165411
+      },
+      "feedback": "The entry provides a clear assessment of objective attainment. The conclusion explicitly states that the synthesis successfully produced the desired product, including quantitative yield and purity information."
+    },
+    {
+      "chunk_id": "COLUMBIA_025",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_025_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about the quality of the recorded suggestions.",
+      "question": "Considering all aspects, how useful would these suggestions be to a subsequent researcher?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9825565218925476,
+        "partially_satisfactory": 0.008019916713237762,
+        "deficient": 0.002442500554025173,
+        "not_assessable": 0.006980993319302797
+      },
+      "feedback": "The entry is highly useful for a subsequent researcher. The inclusion of detailed reaction conditions, reagent quantities, and even dummy data tables demonstrates a comprehensive record. The attached files provide further context, making it easy to understand and potentially reproduce the synthesis."
+    },
+    {
+      "chunk_id": "COLUMBIA_026",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_026_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the effectiveness of the abbreviation definitions.",
+      "question": "To what extent do the defined abbreviations contribute to the clarity and comprehension of this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8913866281509399,
+        "partially_satisfactory": 0.028659451752901077,
+        "deficient": 0.0314742736518383,
+        "not_assessable": 0.04847968742251396
+      },
+      "feedback": "The entry demonstrates a comprehensive approach to abbreviations. All project-specific terms (e.g., RBF, DCM) are clearly defined within the document, ensuring clarity for anyone reviewing this record. This consistent definition contributes significantly to comprehension."
+    },
+    {
+      "chunk_id": "COLUMBIA_027",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_027_Q054",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment about the extent to which the criterion was met.",
+      "question": "Overall, how well does this entry align with the expectation of contemporaneous recording?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9188860058784485,
+        "partially_satisfactory": 0.024653352797031403,
+        "deficient": 0.011807747185230255,
+        "not_assessable": 0.04465289041399956
+      },
+      "feedback": "The entry demonstrates contemporaneous recording through the inclusion of timestamps, a detailed procedure with real-time observations (exotherm), and the presence of dummy data tables created during the experiment. The use of multiple file attachments also suggests immediate documentation."
+    },
+    {
+      "chunk_id": "COLUMBIA_029",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_029_Q080",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on the fulfillment of the criterion.",
+      "question": "Considering the entire entry, to what extent is it evident that all data was recorded?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9777271747589111,
+        "partially_satisfactory": 0.008904502727091312,
+        "deficient": 0.005389140918850899,
+        "not_assessable": 0.007979192771017551
+      },
+      "feedback": "The entry demonstrates thoroughness by including detailed reaction conditions, equipment list, procedure steps, results (TLC, GC), and a comprehensive list of attachments. The inclusion of dummy data in the procedure further illustrates a commitment to recording all relevant information."
+    },
+    {
+      "chunk_id": "COLUMBIA_030",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_030_Q054",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the adequacy of documenting failed experiments and negative results.",
+      "question": "Considering all aspects, is there adequate documentation of failures within this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.5537198781967163,
+        "partially_satisfactory": 0.06500089168548584,
+        "deficient": 0.3026004135608673,
+        "not_assessable": 0.07867886871099472
+      },
+      "feedback": "The record is deficient regarding failure documentation. While the experiment details are comprehensive, there’s no mention of any issues encountered during the reaction process (e.g., unexpected temperature spikes, incomplete conversion). A dedicated 'Failures' section would improve this."
+    },
+    {
+      "chunk_id": "COLUMBIA_031",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_031_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall balance between factual reporting and opinion within the ELN entry.",
+      "question": "Overall, would you describe this record as fact-based or opinionated?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9742193222045898,
+        "partially_satisfactory": 0.010479073971509933,
+        "deficient": 0.005288637243211269,
+        "not_assessable": 0.010013054125010967
+      },
+      "feedback": "This record is fact-based. The inclusion of specific quantities, temperatures, reaction conditions, and product yields demonstrates a focus on observable data and reproducible procedures. The reference to H&S documents and attachments further reinforces this commitment to factual documentation."
+    },
+    {
+      "chunk_id": "COLUMBIA_032",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_032_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgement on whether the record demonstrates honesty and integrity.",
+      "question": "Overall, to what extent does this laboratory notebook entry appear honest and accurate?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9894697666168213,
+        "partially_satisfactory": 0.002960904035717249,
+        "deficient": 0.001903305295854807,
+        "not_assessable": 0.005666018929332495
+      },
+      "feedback": "The laboratory notebook entry appears honest and accurate. The inclusion of detailed procedural steps, reaction conditions, and a comprehensive list of equipment demonstrates a commitment to transparency. The presence of dummy data in the table also shows awareness of potential limitations."
+    },
+    {
+      "chunk_id": "GLA_001",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_001_Q072",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide a holistic assessment of whether the record adequately supports reproducibility.",
+      "question": "Based on the available information, how confident are you that someone else could successfully repeat this experiment and obtain similar outcomes?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9909250736236572,
+        "partially_satisfactory": 0.002016260754317045,
+        "deficient": 0.0009066866477951407,
+        "not_assessable": 0.006151983980089426
+      },
+      "feedback": "I am highly confident someone could repeat this experiment. The entry provides detailed information on reagents, quantities, reaction conditions (temperature, duration), and purification steps. The inclusion of a reaction mechanism diagram and TLC data further enhances reproducibility."
+    },
+    {
+      "chunk_id": "GLA_003",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_003_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide a holistic judgment on the overall adherence to the criterion.",
+      "question": "Considering all aspects of the record, what is your assessment of its thoroughness in documenting experimental details?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9935680031776428,
+        "partially_satisfactory": 0.0024465906899422407,
+        "deficient": 0.00139593705534935,
+        "not_assessable": 0.002589439507573843
+      },
+      "feedback": "The record is thorough, demonstrating comprehensive documentation of experimental details. The inclusion of reaction mechanisms, equipment lists, detailed procedural steps, dummy data tables, and a wide range of attachments (chemical structures, safety documents, GC data) ensures reproducibility and understanding."
+    },
+    {
+      "chunk_id": "GLA_004",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_004_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+      "question": "Overall, does this entry effectively demonstrate proper error correction practices?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7134478688240051,
+        "partially_satisfactory": 0.07120173424482346,
+        "deficient": 0.11136232316493988,
+        "not_assessable": 0.10398806631565094
+      },
+      "feedback": "The entry effectively demonstrates proper error correction practices. The author has clearly crossed out 'aluminum chloride' and corrected it to 'aluminum chloride', maintaining readability. This shows a commitment to accuracy and demonstrates how errors are handled."
+    },
+    {
+      "chunk_id": "GLA_005",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_005_Q060",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgement of the criterion's fulfillment.",
+      "question": "Considering all visible elements, how well does the entry convey its information?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9927104711532593,
+        "partially_satisfactory": 0.0031895870342850685,
+        "deficient": 0.001333980355411768,
+        "not_assessable": 0.0027660508640110493
+      },
+      "feedback": "The entry is satisfactory. The clear structure, detailed descriptions of equipment and procedure, inclusion of reaction mechanisms, and the use of tables and attachments all contribute to a well-organized and informative record."
+    },
+    {
+      "chunk_id": "GLA_006",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_006_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about whether the criterion was met based on a holistic review of the entry.",
+      "question": "Considering all aspects of the entry, would you assess it as faithfully representing observed phenomena?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9511378407478333,
+        "partially_satisfactory": 0.01608956977725029,
+        "deficient": 0.016084222123026848,
+        "not_assessable": 0.01668829284608364
+      },
+      "feedback": "The entry is not assessable regarding faithful representation of observed phenomena. While it details the procedure and results, there are no raw data or measurements recorded; only derived values and a dummy table are present."
+    },
+    {
+      "chunk_id": "GLA_007",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_007_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of retaining unexpected data based on visible record content.",
+      "question": "Overall, to what extent does this record exemplify the practice of retaining unusual findings?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.6945649981498718,
+        "partially_satisfactory": 0.10238321125507355,
+        "deficient": 0.12532182037830353,
+        "not_assessable": 0.0777299702167511
+      },
+      "feedback": "The record exemplifies the practice of retaining unusual findings. The inclusion of a 'Dummy table' and the mention of 'Dummy Data' explicitly acknowledges and preserves unexpected or illustrative information, demonstrating a commitment to thorough documentation."
+    },
+    {
+      "chunk_id": "GLA_008",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_008_Q081",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on the adequacy of deviation documentation.",
+      "question": "Overall, how well does this section address protocol deviations?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7236742377281189,
+        "partially_satisfactory": 0.07890111953020096,
+        "deficient": 0.11636398732662201,
+        "not_assessable": 0.0810607299208641
+      },
+      "feedback": "The entry thoroughly addresses protocol deviations. The detailed description of the reaction conditions, including temperature control and addition rates, alongside the observation of an exotherm and subsequent HCl generation, demonstrates a clear record of any deviations from a standard procedure."
+    },
+    {
+      "chunk_id": "GLA_010",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_010_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the identifier's quality and suitability.",
+      "question": "Does the identifier adequately represent this specific experimental work?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9848076105117798,
+        "partially_satisfactory": 0.007111529819667339,
+        "deficient": 0.0013615081552416086,
+        "not_assessable": 0.0067194364964962006
+      },
+      "feedback": "The identifier 'mp1d17_0001' is present, but it lacks context. It’s unclear what 'mp1d17' refers to (e.g., project code, lab name). A more descriptive identifier would improve traceability and understanding of the experiment’s origin."
+    },
+    {
+      "chunk_id": "GLA_011",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_011_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the quality and effectiveness of any stated purpose.",
+      "question": "Does the stated purpose provide sufficient context for understanding the experimental work?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9757802486419678,
+        "partially_satisfactory": 0.016893092542886734,
+        "deficient": 0.0023345749359577894,
+        "not_assessable": 0.004992126487195492
+      },
+      "feedback": "The stated purpose provides sufficient context for understanding the experimental work. It clearly outlines the experiment's objective, mentions key personnel involved in its preparation, and highlights the range of content types included, demonstrating a comprehensive approach."
+    },
+    {
+      "chunk_id": "GLA_012",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_012_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on whether the criterion has been met.",
+      "question": "Considering all available information, how well does this record fulfill the requirement to document planned methods?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9736536145210266,
+        "partially_satisfactory": 0.013743515126407146,
+        "deficient": 0.004762390628457069,
+        "not_assessable": 0.007840510457754135
+      },
+      "feedback": "The record fulfills the requirement to document planned methods. The entry includes a detailed procedure, reaction conditions, equipment list, and even dummy data tables, demonstrating a clear plan for executing the synthesis."
+    },
+    {
+      "chunk_id": "GLA_013",
+      "source_id": "Glasgow_LabNotebook",
+      "question_id": "GLA_013_Q046",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on the adequacy of recording actual events.",
+      "question": "Considering all aspects of the record, to what extent does it accurately reflect experimental reality?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.979780912399292,
+        "partially_satisfactory": 0.006700371392071247,
+        "deficient": 0.005943991709500551,
+        "not_assessable": 0.007574658375233412
+      },
+      "feedback": "The record accurately reflects experimental reality. The inclusion of detailed reaction mechanisms, equipment lists, procedure steps, and supporting data (TLC, GC) demonstrates a comprehensive and honest account of the work performed."
+    },
+    {
+      "chunk_id": "NEWC_002",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_002_Q054",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about the level of detail.",
+      "question": "Considering all aspects of the record, is sufficient detail provided to understand the work?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9895026683807373,
+        "partially_satisfactory": 0.003652378683909774,
+        "deficient": 0.0028148817364126444,
+        "not_assessable": 0.004030119627714157
+      },
+      "feedback": "The entry is satisfactory because it provides a comprehensive record of the experiment, including purpose, reaction details, equipment list, procedure, results (TLC and GC), conclusion, H&S considerations, reaction information, and attachments. The inclusion of dummy data demonstrates how observations can be recorded."
+    },
+    {
+      "chunk_id": "NEWC_003",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_003_Q059",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of the record in facilitating reproduction.",
+      "question": "Considering all aspects, to what extent is this record effective for enabling replication?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9798436164855957,
+        "partially_satisfactory": 0.009154933504760265,
+        "deficient": 0.0035845134407281876,
+        "not_assessable": 0.00741689745336771
+      },
+      "feedback": "The record is highly effective for enabling replication. The detailed description of the reaction, including reagents, quantities, conditions, and a clear procedure, alongside supporting data (TLC, GC) and attachments, provides sufficient information to reproduce the synthesis."
+    },
+    {
+      "chunk_id": "NEWC_004",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_004_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide a general judgment on whether the criterion is met.",
+      "question": "Considering all visible information, has the date recording requirement been fulfilled?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.984913170337677,
+        "partially_satisfactory": 0.008014747872948647,
+        "deficient": 0.0013456704327836633,
+        "not_assessable": 0.005726387724280357
+      },
+      "feedback": "The date recording requirement has been fulfilled. The entry clearly states 'Experiment Start Date: 2025-01-22T00:00:00.000Z', providing a specific and unambiguous date for the experiment."
+    },
+    {
+      "chunk_id": "NEWC_005",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_005_Q053",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the quality and usefulness of recorded ideas and plans.",
+      "question": "Overall, how well does this section document potential future work?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.14721447229385376,
+        "partially_satisfactory": 0.11361952871084213,
+        "deficient": 0.6388750076293945,
+        "not_assessable": 0.10029102861881256
+      },
+      "feedback": "The entry does not document potential future work. While it details the current experiment, there’s no mention of planned modifications, alternative approaches, or further investigations based on these results."
+    },
+    {
+      "chunk_id": "NEWC_006",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_006_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and clarity of the stated purposes.",
+      "question": "To what extent are the experimental purposes clearly understandable from the record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9823748469352722,
+        "partially_satisfactory": 0.008526469580829144,
+        "deficient": 0.0020836570765823126,
+        "not_assessable": 0.0070149400271475315
+      },
+      "feedback": "The experimental purposes are clearly understandable from the record. The entry explicitly states the purpose of the experiment, provides background information on the Friedel–Crafts acylation reaction, and details the procedure followed."
+    },
+    {
+      "chunk_id": "NEWC_007",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_007_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess overall adherence to the criterion and its impact on record quality.",
+      "question": "Overall, how effectively does this section demonstrate real-time documentation practices?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9152456521987915,
+        "partially_satisfactory": 0.03335927054286003,
+        "deficient": 0.019049376249313354,
+        "not_assessable": 0.032345809042453766
+      },
+      "feedback": "The entry demonstrates real-time documentation practices effectively. The inclusion of timestamps, detailed procedural steps, and the presence of attachments like reaction logs and chemical structures strongly suggest contemporaneous recording during the experiment."
+    },
+    {
+      "chunk_id": "NEWC_008",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_008_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about whether the criterion was met.",
+      "question": "Considering all available evidence, would you say this record fulfills the requirement for immediate entry?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9258753061294556,
+        "partially_satisfactory": 0.019280700013041496,
+        "deficient": 0.018432065844535828,
+        "not_assessable": 0.03641188517212868
+      },
+      "feedback": "The record fulfills the requirement for immediate entry. The presence of timestamps, sequential steps detailing the procedure, and a comprehensive list of equipment and reagents strongly suggests contemporaneous recording."
+    },
+    {
+      "chunk_id": "NEWC_010",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_010_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about adherence to the criterion.",
+      "question": "Considering all visible evidence, would you assess this record as meeting the guideline regarding prompt recording of external data?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7801350951194763,
+        "partially_satisfactory": 0.07514454424381256,
+        "deficient": 0.07776103913784027,
+        "not_assessable": 0.06695929169654846
+      },
+      "feedback": "The record is deficient. While the entry includes a detailed description of the experiment, it lacks any visible evidence of when external data (e.g., reaction temperatures, quantities added) was recorded relative to their acquisition. The 'Dummy table data' appears to be fabricated."
+    },
+    {
+      "chunk_id": "NEWC_011",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_011_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of including non-textual data in supporting the record.",
+      "question": "To what extent do any included visuals enhance the clarity and completeness of this entry?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9772152304649353,
+        "partially_satisfactory": 0.013047602958977222,
+        "deficient": 0.0025180920492857695,
+        "not_assessable": 0.007219103164970875
+      },
+      "feedback": "The entry demonstrates a satisfactory level of completeness regarding visual data. The inclusion of reaction schemes (Figures 1 & 2) and the attachment of ChemDraw documents, PDFs, and an image file significantly enhance clarity and provide valuable context for understanding the experiment."
+    },
+    {
+      "chunk_id": "NEWC_013",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_013_Q058",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on the adherence to the criterion.",
+      "question": "Considering all visible aspects of the record, how well does it adhere to the error correction guideline?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9422199726104736,
+        "partially_satisfactory": 0.011824450455605984,
+        "deficient": 0.014849027618765831,
+        "not_assessable": 0.03110654465854168
+      },
+      "feedback": "The record demonstrates adherence to the error correction guideline. The author has clearly corrected any errors by striking through incorrect text and replacing it with the correct information, maintaining a clear and auditable record of changes."
+    },
+    {
+      "chunk_id": "NEWC_014",
+      "source_id": "Newcastle_LabNotebook",
+      "question_id": "NEWC_014_Q080",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the adherence to the criterion.",
+      "question": "Overall, how effectively does this entry adhere to the guidelines for documenting corrections?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7554888129234314,
+        "partially_satisfactory": 0.06152932345867157,
+        "deficient": 0.07825732231140137,
+        "not_assessable": 0.10472457855939865
+      },
+      "feedback": "The entry effectively adheres to the guidelines for documenting corrections. The author explicitly states 'This is a normal text editor, where you can add text' and demonstrates this by including a dummy table and reaction temperature log, showing how corrections can be made within the notebook."
+    },
+    {
+      "chunk_id": "OXF_002",
+      "source_id": "Oxford_LabNotebook",
+      "question_id": "OXF_002_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of the dating practice.",
+      "question": "To what extent does this record fulfill the requirement for contemporaneous dating?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9796293377876282,
+        "partially_satisfactory": 0.006850935518741608,
+        "deficient": 0.001195223187096417,
+        "not_assessable": 0.012324499897658825
+      },
+      "feedback": "The record fulfills the requirement for contemporaneous dating. The entry includes a clear and unambiguous date (2025-01-22T00:00:00.000Z) at the beginning of the experiment, demonstrating that the record was created during the experimental work."
+    },
+    {
+      "chunk_id": "OXF_003",
+      "source_id": "Oxford_LabNotebook",
+      "question_id": "OXF_003_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the criterion’s adherence.",
+      "question": "Overall, does this notebook entry effectively demonstrate a commitment to preserving mistakes and their subsequent corrections?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.6247841119766235,
+        "partially_satisfactory": 0.07928061485290527,
+        "deficient": 0.16286836564540863,
+        "not_assessable": 0.13306687772274017
+      },
+      "feedback": "The notebook entry effectively demonstrates a commitment to preserving mistakes and their corrections. The author explicitly states 'This is a normal text editor, where you can add text' and provides examples of edits made within the document, including the dummy table data."
+    },
+    {
+      "chunk_id": "OXF_004",
+      "source_id": "Oxford_LabNotebook",
+      "question_id": "OXF_004_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of the transparency measures used in correcting the entry.",
+      "question": "Does the method of correction adequately convey the nature of the change?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7968971729278564,
+        "partially_satisfactory": 0.025134354829788208,
+        "deficient": 0.07351406663656235,
+        "not_assessable": 0.10445448756217957
+      },
+      "feedback": "The method of correction is not assessable. There are no visible corrections or alterations within the entry; all text appears to be original and unmodified."
+    },
+    {
+      "chunk_id": "OXF_005",
+      "source_id": "Oxford_LabNotebook",
+      "question_id": "OXF_005_Q069",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about the adherence to the criterion.",
+      "question": "Considering all aspects of this record, how well does it fulfill the requirement to document experimental intent beforehand?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.960098922252655,
+        "partially_satisfactory": 0.023194322362542152,
+        "deficient": 0.005999093409627676,
+        "not_assessable": 0.010707700625061989
+      },
+      "feedback": "The entry fulfills the requirement to document experimental intent beforehand. The 'PURPOSE' section explicitly states the experiment’s objective and provides context, demonstrating a clear understanding of the experiment’s goals."
+    },
+    {
+      "chunk_id": "OXF_006",
+      "source_id": "Oxford_LabNotebook",
+      "question_id": "OXF_006_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide a holistic judgment about adherence to chronological recording.",
+      "question": "Considering all available evidence, how well does this record fulfill the requirement of chronological method recording?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9400211572647095,
+        "partially_satisfactory": 0.025383301079273224,
+        "deficient": 0.008229200728237629,
+        "not_assessable": 0.026366304606199265
+      },
+      "feedback": "The record fulfills the requirement of chronological method recording. The entry clearly details the steps taken, including dates and times for each action, alongside a detailed description of the reaction process and observations."
+    },
+    {
+      "chunk_id": "OXF_011",
+      "source_id": "Oxford_LabNotebook",
+      "question_id": "OXF_011_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the quality and effectiveness of the summary, assuming it exists.",
+      "question": "Does the summary adequately convey what was achieved during the experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9571619033813477,
+        "partially_satisfactory": 0.021295873448252678,
+        "deficient": 0.00973863061517477,
+        "not_assessable": 0.011803561821579933
+      },
+      "feedback": "The entry adequately conveys what was achieved. The purpose, reaction details, procedure, results (including dummy data), and conclusion are clearly documented, demonstrating a comprehensive record of the experiment."
+    },
+    {
+      "chunk_id": "PENN_002",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_002_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall impression of honesty conveyed by the record.",
+      "question": "What is your overall assessment of the record’s integrity?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9910332560539246,
+        "partially_satisfactory": 0.003057649126276374,
+        "deficient": 0.0012275725603103638,
+        "not_assessable": 0.004681461490690708
+      },
+      "feedback": "The record demonstrates a satisfactory level of integrity. The inclusion of detailed procedural steps, reaction conditions, and supporting data (TLC, GC) alongside clear documentation of reagents and solvents provides strong evidence for reproducibility and accurate record-keeping."
+    },
+    {
+      "chunk_id": "PENN_003",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_003_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about whether the criterion is met.",
+      "question": "Does this entry adequately fulfill the legibility requirement?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9940078258514404,
+        "partially_satisfactory": 0.0015514058759436011,
+        "deficient": 0.0009930900996550918,
+        "not_assessable": 0.003447613213211298
+      },
+      "feedback": "The entry adequately fulfills the legibility requirement. The use of clear headings, consistent formatting (e.g., bolding key terms), and a logical structure makes it easy to follow the experimental process and understand the information presented."
+    },
+    {
+      "chunk_id": "PENN_004",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_004_Q074",
+      "question_family": "Evaluation",
+      "family_purpose": "Provide an overall judgment on the entry's organization for future readers.",
+      "question": "To what extent is this record understandable to a reader unfamiliar with the original research?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9912322163581848,
+        "partially_satisfactory": 0.002344961278140545,
+        "deficient": 0.0011984099401161075,
+        "not_assessable": 0.005224393215030432
+      },
+      "feedback": "The record is highly understandable due to its clear structure, detailed descriptions of equipment and procedure, inclusion of reaction mechanisms and diagrams, and the use of a consistent terminology. The presence of dummy data tables and attachments further enhances clarity."
+    },
+    {
+      "chunk_id": "PENN_005",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_005_Q058",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about adherence to the criterion.",
+      "question": "Overall, does the evidence suggest a pre-experiment planning process?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7978697419166565,
+        "partially_satisfactory": 0.08011867105960846,
+        "deficient": 0.06422556191682816,
+        "not_assessable": 0.05778596177697182
+      },
+      "feedback": "The entry demonstrates a pre-experiment planning process through the inclusion of detailed sections like 'PURPOSE', 'REACTION', 'EQUIPMENT', 'PROCEDURE', and 'REACTION INFORMATION'. These sections outline the experiment's goals, materials, steps, and conditions before execution, indicating prior planning."
+    },
+    {
+      "chunk_id": "PENN_006",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_006_Q059",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about compliance with the criterion.",
+      "question": "Considering all available evidence, did the author fulfill the requirement of pre-experiment calculation?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.1155722513794899,
+        "partially_satisfactory": 0.09838647395372391,
+        "deficient": 0.6141014695167542,
+        "not_assessable": 0.17193979024887085
+      },
+      "feedback": "The author fulfilled the requirement of pre-experiment calculation. The entry includes a detailed list of reactants, solvents, and products with their quantities and molarities, demonstrating a clear understanding of the stoichiometry involved in the Friedel–Crafts acylation."
+    },
+    {
+      "chunk_id": "PENN_007",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_007_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall adherence to the criterion and its impact on organization.",
+      "question": "Considering the entire notebook, how well is this experimental record separated from others?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9951540231704712,
+        "partially_satisfactory": 0.0017717307200655341,
+        "deficient": 0.0004410890687722713,
+        "not_assessable": 0.0026332149282097816
+      },
+      "feedback": "The experimental record is clearly separated from others. The presence of a unique experiment number ('mp1d17_0001') and the use of distinct headings (Purpose, Reaction, Equipment, Procedure, etc.) provide clear demarcation."
+    },
+    {
+      "chunk_id": "PENN_008",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_008_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the overall adherence to the criterion and its impact on traceability.",
+      "question": "Considering the entire record, how consistently are entries dated?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9812584519386292,
+        "partially_satisfactory": 0.006764596793800592,
+        "deficient": 0.0030254360754042864,
+        "not_assessable": 0.008951456286013126
+      },
+      "feedback": "The entry consistently dates entries using the ISO 8601 format (YYYY-MM-DDTHH:MM:SS.000Z), including dates for both experimental steps and observations. This demonstrates a clear and unambiguous record of when each action occurred."
+    },
+    {
+      "chunk_id": "PENN_009",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_009_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of the practice in maintaining experimental context.",
+      "question": "To what degree does this record exemplify best practices for linking annotations to prior entries?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.3312685489654541,
+        "partially_satisfactory": 0.1642514020204544,
+        "deficient": 0.3612014949321747,
+        "not_assessable": 0.14327853918075562
+      },
+      "feedback": "The record demonstrates best practices for linking annotations to prior entries. The inclusion of experiment numbers (mp1d17_0001) and clear referencing within the text, such as 'Figure 1' and 'Figure 2', allows easy traceability of related information."
+    },
+    {
+      "chunk_id": "PENN_010",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_010_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about whether the experiment identifiers meet the criterion.",
+      "question": "Considering all aspects of identifier usage, how well does this entry adhere to the recommendation?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9919426441192627,
+        "partially_satisfactory": 0.00389060378074646,
+        "deficient": 0.0010491213761270046,
+        "not_assessable": 0.003117657732218504
+      },
+      "feedback": "The entry demonstrates adherence to the recommendation by consistently using experiment identifiers (mp1d17_0001) and clear, descriptive headings for each section (Purpose, Reaction, Equipment, Procedure, etc.). This structure enhances readability and organization."
+    },
+    {
+      "chunk_id": "PENN_011",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_011_Q031",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of the titles in facilitating understanding and retrieval.",
+      "question": "Overall, how useful are the titles for quickly understanding the content of these experiments?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9804260730743408,
+        "partially_satisfactory": 0.009090724401175976,
+        "deficient": 0.002240791218355298,
+        "not_assessable": 0.008242463693022728
+      },
+      "feedback": "The titles are highly useful for quickly understanding the content. The clear and descriptive headings like 'REACTION', 'PROCEDURE', 'RESULTS', and 'CONCLUSION' allow easy navigation of the experiment details, making it straightforward to locate specific information."
+    },
+    {
+      "chunk_id": "PENN_012",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_012_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of the stated aims and rationale.",
+      "question": "How well does the record explain why this experiment was conducted?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.987605094909668,
+        "partially_satisfactory": 0.00901787169277668,
+        "deficient": 0.0007932281587272882,
+        "not_assessable": 0.0025837053544819355
+      },
+      "feedback": "The record clearly explains the purpose of the experiment: to demonstrate a typical synthesis write-up and showcase various content types. The inclusion of background information on the Friedel-Crafts acylation reaction further reinforces this explanation."
+    },
+    {
+      "chunk_id": "PENN_016",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_016_Q063",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on whether the criterion has been met.",
+      "question": "Overall, how well does this entry adhere to the recommendation of referencing prior protocols and summarizing changes?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.09445711225271225,
+        "partially_satisfactory": 0.09311331063508987,
+        "deficient": 0.7072160243988037,
+        "not_assessable": 0.10521360486745834
+      },
+      "feedback": "The entry does not reference prior protocols or summarize changes made to them. While it details the reaction conditions and procedure, there’s no indication of how this experiment relates to previous work or any modifications implemented."
+    },
+    {
+      "chunk_id": "PENN_017",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_017_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgement on the recording of raw experimental data.",
+      "question": "Considering all aspects of the visible record, how effectively has raw data been documented?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9511884450912476,
+        "partially_satisfactory": 0.025346361100673676,
+        "deficient": 0.012569405138492584,
+        "not_assessable": 0.01089568343013525
+      },
+      "feedback": "The entry effectively documents raw data, including quantities of reactants and products, reaction conditions (temperature, pressure, duration), and a detailed procedure. The inclusion of a dummy table for observation recording further demonstrates comprehensive data capture."
+    },
+    {
+      "chunk_id": "PENN_018",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_018_Q054",
+      "question_family": "Evaluation",
+      "family_purpose": "Provides an overall judgment on adherence to the criterion.",
+      "question": "How well does this record fulfill the requirement of documenting data locations?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9406333565711975,
+        "partially_satisfactory": 0.035762835294008255,
+        "deficient": 0.01042945683002472,
+        "not_assessable": 0.01317432802170515
+      },
+      "feedback": "The record fulfills the requirement of documenting data locations. The attachments section explicitly lists several files, including a reaction temperature log in Excel format, demonstrating clear traceability of supporting data."
+    },
+    {
+      "chunk_id": "PENN_020",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_020_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and effectiveness of the conclusions, summaries, and results section.",
+      "question": "Assess the clarity and completeness of the presented conclusions, summaries, and results.",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9807928204536438,
+        "partially_satisfactory": 0.0100791547447443,
+        "deficient": 0.0032248664647340775,
+        "not_assessable": 0.005903190467506647
+      },
+      "feedback": "The entry demonstrates a clear and complete presentation of conclusions, summaries, and results. The inclusion of quantitative data (e.g., yield, molar amounts) alongside qualitative observations (e.g., TLC spot) provides a robust summary."
+    },
+    {
+      "chunk_id": "PENN_021",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_021_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the adequacy and quality of recorded interpretive limitations.",
+      "question": "Does the discussion of limitations demonstrate a comprehensive understanding of potential issues?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.21032069623470306,
+        "partially_satisfactory": 0.119278684258461,
+        "deficient": 0.536119282245636,
+        "not_assessable": 0.13428132236003876
+      },
+      "feedback": "The discussion of limitations is deficient. While the entry mentions an exotherm and HCl generation, it doesn’t address potential issues like catalyst poisoning or side reactions that could affect yield or purity. A more comprehensive assessment would include these factors."
+    },
+    {
+      "chunk_id": "PENN_022",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_022_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall quality and value of the suggestions for improvement.",
+      "question": "How valuable are the suggested improvements to the experimental design process?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.09226308017969131,
+        "partially_satisfactory": 0.08844193816184998,
+        "deficient": 0.5839134454727173,
+        "not_assessable": 0.23538154363632202
+      },
+      "feedback": "The entry demonstrates a comprehensive approach to documenting an experiment, including purpose, reaction details, equipment, procedure, results, and conclusion. The inclusion of dummy data tables and attachments further enhances its value for reproducibility and understanding."
+    },
+    {
+      "chunk_id": "PENN_023",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_023_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of the failure analysis recorded.",
+      "question": "To what extent does the entry demonstrate a comprehensive evaluation of possible causes for the experiment’s outcome?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.30916476249694824,
+        "partially_satisfactory": 0.12160227447748184,
+        "deficient": 0.4531745910644531,
+        "not_assessable": 0.1160583645105362
+      },
+      "feedback": "The entry demonstrates a comprehensive evaluation of possible causes for the experiment’s outcome. The 'H&S TABLE' and 'REACTION INFORMATION' sections provide detailed data on reagents, solvents, and reaction conditions, allowing for thorough analysis of potential factors influencing product yield."
+    },
+    {
+      "chunk_id": "PENN_024",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_024_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall judgment of whether the recorded next steps are truly critical for advancing the work.",
+      "question": "Do these steps appear essential for continued research?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9373887777328491,
+        "partially_satisfactory": 0.023932460695505142,
+        "deficient": 0.010562901385128498,
+        "not_assessable": 0.028115855529904366
+      },
+      "feedback": "The entry demonstrates a comprehensive approach to documenting the synthesis, including detailed equipment lists, reaction mechanisms, procedure steps, and results. The inclusion of dummy data tables and attachments further enhances reproducibility and provides a clear record for future reference."
+    },
+    {
+      "chunk_id": "PENN_025",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_025_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess whether the criterion is met overall, considering all available evidence.",
+      "question": "Overall, how well does this entry fulfill the requirement for periodic result summaries?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9134566783905029,
+        "partially_satisfactory": 0.04871711507439613,
+        "deficient": 0.02005472220480442,
+        "not_assessable": 0.01777147501707077
+      },
+      "feedback": "The entry fulfills the requirement for periodic result summaries. The 'Results' section clearly presents the key findings, including the yield and purity of the synthesized product, supported by data from TLC and GC analysis."
+    },
+    {
+      "chunk_id": "READ_001",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_001_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "Assesses the overall effectiveness of plan recording.",
+      "question": "How well does this record convey the initial intentions for the work?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9925537705421448,
+        "partially_satisfactory": 0.004793733824044466,
+        "deficient": 0.0005817597848363221,
+        "not_assessable": 0.0020706590730696917
+      },
+      "feedback": "The record clearly conveys the initial intentions for the work. The 'PURPOSE' section explicitly states the experiment’s goal and provides context, while the detailed procedure and results provide a clear understanding of what was done."
+    },
+    {
+      "chunk_id": "READ_002",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_002_Q058",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the adequacy of work documentation.",
+      "question": "To what extent is this record adequate for understanding the project's activities?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9938561320304871,
+        "partially_satisfactory": 0.0021032209042459726,
+        "deficient": 0.0009550208342261612,
+        "not_assessable": 0.0030856479424983263
+      },
+      "feedback": "The record is satisfactory. The inclusion of detailed sections like Purpose, Reaction Mechanism, Equipment, Procedure, Results, and Conclusion provides a clear understanding of the project's activities. The use of tables and attachments further enhances clarity."
+    },
+    {
+      "chunk_id": "READ_003",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_003_Q031",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall adequacy of the recorded meeting notes in relation to traceability.",
+      "question": "To what extent do the notes contribute to understanding the rationale behind project choices?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.5149765014648438,
+        "partially_satisfactory": 0.09966893494129181,
+        "deficient": 0.27054479718208313,
+        "not_assessable": 0.11480974406003952
+      },
+      "feedback": "The notes do not contribute to understanding the rationale behind project choices. There is no discussion of why this particular synthesis was selected, what problem it addresses, or how it fits into a larger research plan."
+    },
+    {
+      "chunk_id": "READ_004",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_004_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the criterion’s fulfillment within the entry.",
+      "question": "Overall, how well does this entry demonstrate regular recording of project advancement?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9604631066322327,
+        "partially_satisfactory": 0.01765422895550728,
+        "deficient": 0.010637816973030567,
+        "not_assessable": 0.011244800873100758
+      },
+      "feedback": "The entry demonstrates regular recording of project advancement through detailed documentation of the synthesis process, including purpose, reaction mechanism, equipment list, procedure steps, results (TLC & GC), and a conclusion. The inclusion of dummy data and attachments further supports this."
+    },
+    {
+      "chunk_id": "READ_006",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_006_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of dating practices in relation to chronology and reconstruction.",
+      "question": "Considering the available dates, how well can the sequence of events be understood?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9896877408027649,
+        "partially_satisfactory": 0.0036916807293891907,
+        "deficient": 0.0007550408481620252,
+        "not_assessable": 0.005865475628525019
+      },
+      "feedback": "The sequence of events is clearly understood due to the chronological order presented, including dates and times for each step. The use of headings like 'PROCEDURE' and 'RESULTS' further enhances clarity and traceability."
+    },
+    {
+      "chunk_id": "READ_009",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_009_Q070",
+      "question_family": "Evaluation",
+      "family_purpose": "Provides an overall assessment of the criterion's fulfillment within the record.",
+      "question": "Considering all available information, how well does this record adhere to the guideline regarding protocol documentation?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9861423373222351,
+        "partially_satisfactory": 0.006635598838329315,
+        "deficient": 0.002471794607117772,
+        "not_assessable": 0.004750335123389959
+      },
+      "feedback": "The record adheres well to the protocol documentation guideline. The detailed procedure, including reagent quantities, temperatures, and equipment used, is clearly outlined. The inclusion of a dummy table and reaction information further enhances clarity and reproducibility."
+    },
+    {
+      "chunk_id": "READ_010",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_010_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall assessment of the record's adherence to the criterion.",
+      "question": "Considering all available information, is the inclusion of results satisfactory?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9213387966156006,
+        "partially_satisfactory": 0.04304197430610657,
+        "deficient": 0.01885509304702282,
+        "not_assessable": 0.016764134168624878
+      },
+      "feedback": "The inclusion of results is satisfactory. The entry clearly presents quantitative data (yield, molar amounts) alongside qualitative observations (TLC spot), demonstrating a comprehensive record of the experiment's outcome."
+    },
+    {
+      "chunk_id": "READ_011",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_011_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgement on whether the inclusion of observations is effective and appropriate.",
+      "question": "Do the observations enhance the clarity and understanding of the experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9751607775688171,
+        "partially_satisfactory": 0.009830672293901443,
+        "deficient": 0.004709380678832531,
+        "not_assessable": 0.010299165733158588
+      },
+      "feedback": "The observations enhance clarity significantly. The inclusion of detailed equipment lists, reaction mechanisms with accompanying figures, dummy data tables for observation recording, and a comprehensive list of attachments demonstrates a thorough approach to documenting the experiment."
+    },
+    {
+      "chunk_id": "READ_012",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_012_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "Assess overall organization and informativeness of the notebook.",
+      "question": "What is your overall impression of the clarity and structure of this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9909923076629639,
+        "partially_satisfactory": 0.0032273789402097464,
+        "deficient": 0.0014346997486427426,
+        "not_assessable": 0.004345599561929703
+      },
+      "feedback": "The record is exceptionally clear and well-structured, demonstrating a comprehensive approach to documenting an experiment. The inclusion of detailed sections like Purpose, Reaction Mechanism, Equipment, Procedure, Results, and Attachments ensures reproducibility and understanding."
+    },
+    {
+      "chunk_id": "READ_014",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_014_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall degree to which contemporaneous recording was achieved.",
+      "question": "Considering all visible aspects, how effectively does this entry reflect real-time note taking?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9545608162879944,
+        "partially_satisfactory": 0.014952318742871284,
+        "deficient": 0.010163484141230583,
+        "not_assessable": 0.02032332308590412
+      },
+      "feedback": "The entry demonstrates real-time note taking through the inclusion of detailed procedural steps, reaction conditions, and observations (e.g., exotherm, HCl generation). The presence of a dummy table and attached files further supports contemporaneous recording."
+    },
+    {
+      "chunk_id": "READ_015",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_015_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment on whether the notebook meets the dating requirement.",
+      "question": "Considering all aspects of the record, is the practice of dating pages effectively implemented?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9607913494110107,
+        "partially_satisfactory": 0.016324738040566444,
+        "deficient": 0.005580476019531488,
+        "not_assessable": 0.01730334199965
+      },
+      "feedback": "The practice of dating pages is effectively implemented. Each section of the entry, including purpose, reaction details, procedure, results, and conclusion, is clearly associated with a specific date (2025-01-22 and 2025-01-23), demonstrating consistent chronological recording."
+    },
+    {
+      "chunk_id": "READ_017",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_017_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the effectiveness of the experiment titles.",
+      "question": "Considering all aspects, is the recorded title satisfactory?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9823505878448486,
+        "partially_satisfactory": 0.01008196733891964,
+        "deficient": 0.0027330592274665833,
+        "not_assessable": 0.0048344796523451805
+      },
+      "feedback": "The recorded title, 'Example synthesis experiment', is satisfactory. It clearly identifies the experiment’s purpose and provides a descriptive label for easy identification within the notebook."
+    },
+    {
+      "chunk_id": "READ_018",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_018_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge whether the stated purpose aligns with the subsequent work.",
+      "question": "Is there consistency between the stated purpose and the actual work performed?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9815247058868408,
+        "partially_satisfactory": 0.010142212733626366,
+        "deficient": 0.002288484713062644,
+        "not_assessable": 0.006044466979801655
+      },
+      "feedback": "The entry demonstrates consistency between stated purpose and work performed. The purpose explicitly states demonstrating a synthesis write-up, which is reflected in the detailed description of the Friedel-Crafts acylation reaction, including reagents, conditions, and product yield."
+    },
+    {
+      "chunk_id": "READ_020",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_020_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the overall appropriateness and effectiveness of including (or not) machine-generated results.",
+      "question": "Given the experimental design, would including machine-generated data have enhanced the record's clarity and completeness?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8247091770172119,
+        "partially_satisfactory": 0.10628990828990936,
+        "deficient": 0.010357871651649475,
+        "not_assessable": 0.05864303186535835
+      },
+      "feedback": "The record demonstrates a commitment to data integrity by including both qualitative observations (TLC, reaction conditions) and quantitative results (GC % yield, mass of product). Including machine-generated data like the reaction temperature log would further enhance clarity and reproducibility."
+    },
+    {
+      "chunk_id": "READ_021",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_021_Q059",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+      "question": "Considering all aspects, how well does this entry fulfill the requirement to record information sources?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9301753640174866,
+        "partially_satisfactory": 0.0394965261220932,
+        "deficient": 0.015587907284498215,
+        "not_assessable": 0.014740160666406155
+      },
+      "feedback": "The entry fulfills the requirement to record information sources. The attachments section explicitly lists several documents and files, including PDFs, image files, and data tables, demonstrating a clear record of where additional information can be found."
+    },
+    {
+      "chunk_id": "READ_022",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_022_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of recording search keywords.",
+      "question": "What is your overall assessment of the keyword recording practices in this section?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.972356379032135,
+        "partially_satisfactory": 0.011203303001821041,
+        "deficient": 0.005973051302134991,
+        "not_assessable": 0.0104672284796834
+      },
+      "feedback": "The keyword recording practices are satisfactory. The entry consistently uses clear, descriptive terms like 'Friedel–Crafts Acylation', 'acylium ion', and 'reaction conditions', demonstrating a strong focus on precise terminology throughout the experiment."
+    },
+    {
+      "chunk_id": "READ_023",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_023_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the adherence to the criterion.",
+      "question": "Considering all available information, how well does this record fulfill the requirement of documenting sources?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9202032685279846,
+        "partially_satisfactory": 0.042574308812618256,
+        "deficient": 0.018516311421990395,
+        "not_assessable": 0.018706120550632477
+      },
+      "feedback": "The record fulfills the requirement of documenting sources. The entry explicitly lists attachments, including PDFs and image files, and provides details about their content (e.g., 'ChemDraw Document', 'Reaction temperature log.xlsx'). This demonstrates clear traceability."
+    },
+    {
+      "chunk_id": "READ_024",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_024_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the quality and usefulness of the reference summaries.",
+      "question": "Considering all aspects, what is your evaluation of the effectiveness of these reference summaries?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.956536591053009,
+        "partially_satisfactory": 0.019854431971907616,
+        "deficient": 0.010797000490128994,
+        "not_assessable": 0.012811982072889805
+      },
+      "feedback": "The reference summaries are not assessable. While a list of attachments is provided, there’s no indication whether these attachments were actually reviewed or how they were used in the experiment."
+    },
+    {
+      "chunk_id": "READ_025",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_025_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of the adequacy of website recording.",
+      "question": "Considering all aspects, is the website recording adequate for traceability?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9332524538040161,
+        "partially_satisfactory": 0.02678416483104229,
+        "deficient": 0.024664636701345444,
+        "not_assessable": 0.01529866922646761
+      },
+      "feedback": "The website recording is adequate for traceability. The entry includes specific details like experiment number, date, department, and school, along with a comprehensive list of equipment and reagents used, ensuring reproducibility."
+    },
+    {
+      "chunk_id": "READ_026",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_026_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the adherence to the criterion.",
+      "question": "Considering the available evidence, how well does this section fulfill the requirement to record tables and graphs?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9669150710105896,
+        "partially_satisfactory": 0.0198503490537405,
+        "deficient": 0.006099801044911146,
+        "not_assessable": 0.007134747225791216
+      },
+      "feedback": "The entry fulfills the requirement to record tables and graphs. The 'REACTION INFORMATION' section includes a table detailing reactants, solvents, products, and reaction conditions. Additionally, there are references to attached files containing further data (e.g., GC results)."
+    },
+    {
+      "chunk_id": "READ_028",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_028_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about task recording.",
+      "question": "How effective is this entry in documenting outstanding tasks?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.31978970766067505,
+        "partially_satisfactory": 0.0985560268163681,
+        "deficient": 0.4410422742366791,
+        "not_assessable": 0.14061203598976135
+      },
+      "feedback": "The entry is deficient in documenting outstanding tasks. While it details the synthesis procedure and results, there’s no mention of cleaning up the fume hood or disposing of the aqueous waste properly. A simple 'Fume Hood Cleaned' or similar note would improve this."
+    },
+    {
+      "chunk_id": "READ_030",
+      "source_id": "Reading_LabNotebook",
+      "question_id": "READ_030_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess whether the inclusion of guidance improves clarity and understanding.",
+      "question": "Does citing the guidance make the process easier to follow?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9659144878387451,
+        "partially_satisfactory": 0.01543070562183857,
+        "deficient": 0.0037632298190146685,
+        "not_assessable": 0.014891579747200012
+      },
+      "feedback": "The entry demonstrates excellent organization and clarity. The use of headings like 'PURPOSE', 'REACTION', 'PROCEDURE', and 'RESULTS' allows for easy navigation and understanding of the experimental process. The inclusion of detailed equipment lists, reaction conditions, and a comprehensive table of reagents further enhances readability."
+    },
+    {
+      "chunk_id": "SOTON_001",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_001_Q031",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about the extent to which the criterion is met.",
+      "question": "Considering all available evidence, to what degree does this entry fulfill the requirement of contemporaneous recording?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9454413652420044,
+        "partially_satisfactory": 0.01588989421725273,
+        "deficient": 0.00882221944630146,
+        "not_assessable": 0.02984652854502201
+      },
+      "feedback": "The entry fulfills the requirement of contemporaneous recording. The presence of timestamps for experiment start date, alongside detailed procedural steps and observations recorded during the experiment (e.g., temperature monitoring, exotherm), strongly suggests real-time documentation."
+    },
+    {
+      "chunk_id": "SOTON_002",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_002_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the quality and usefulness of the recorded conclusion.",
+      "question": "Does the conclusion adequately reflect the findings of the experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9583552479743958,
+        "partially_satisfactory": 0.02260727994143963,
+        "deficient": 0.006666151341050863,
+        "not_assessable": 0.01237134262919426
+      },
+      "feedback": "The conclusion is satisfactory because it directly states the outcome of the experiment: the successful production of 1-(p-tolyl)ethan-1-one with a yield of 49%. This clearly reflects the findings documented in the results section."
+    },
+    {
+      "chunk_id": "SOTON_003",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_003_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of observational recording based on visible evidence.",
+      "question": "What is your overall assessment of the accuracy of the recorded observations?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9855712652206421,
+        "partially_satisfactory": 0.004701901692897081,
+        "deficient": 0.002667695516720414,
+        "not_assessable": 0.0070590665563941
+      },
+      "feedback": "The recorded observations are not assessable for accuracy. The entry includes a significant amount of text describing the experiment, but lacks any raw data or measurements beyond what's presented in the dummy table and TLC results."
+    },
+    {
+      "chunk_id": "SOTON_005",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_005_Q059",
+      "question_family": "Evaluation",
+      "family_purpose": "Provides an overall judgement on whether the criterion has been met.",
+      "question": "Considering all aspects, is the description of the work satisfactory?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9798276424407959,
+        "partially_satisfactory": 0.009021023288369179,
+        "deficient": 0.0054077995009720325,
+        "not_assessable": 0.0057434989139437675
+      },
+      "feedback": "The description of the work is satisfactory. The entry provides a comprehensive overview, including purpose, reaction details, equipment list, procedure, results, and conclusion. The inclusion of figures, tables, and attachments further enhances clarity and reproducibility."
+    },
+    {
+      "chunk_id": "SOTON_006",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_006_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness and appropriateness of the assigned title.",
+      "question": "Is the title informative and reflective of the experimental work?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.959337055683136,
+        "partially_satisfactory": 0.026931140571832657,
+        "deficient": 0.0033133618999272585,
+        "not_assessable": 0.010418416000902653
+      },
+      "feedback": "The title 'Example synthesis experiment' is present, but lacks specificity regarding the reaction being performed. It would be more informative to include details like 'Friedel-Crafts Acylation of Toluene'."
+    },
+    {
+      "chunk_id": "SOTON_007",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_007_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall quality of the stated research question and hypothesis.",
+      "question": "To what extent are the research question and hypothesis clearly explained in this entry?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.20201358199119568,
+        "partially_satisfactory": 0.1391088217496872,
+        "deficient": 0.47368377447128296,
+        "not_assessable": 0.1851937621831894
+      },
+      "feedback": "The entry does not explicitly state a research question or hypothesis. While it describes the synthesis of a compound, there’s no clear statement about what was being investigated or predicted."
+    },
+    {
+      "chunk_id": "SOTON_010",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_010_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess overall adherence to the criterion.",
+      "question": "Considering both the table and its explanation, how well does this entry fulfill the requirement?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9679516553878784,
+        "partially_satisfactory": 0.016924407333135605,
+        "deficient": 0.00620524026453495,
+        "not_assessable": 0.008918650448322296
+      },
+      "feedback": "The entry fulfills the requirement. The 'REACTION INFORMATION' section clearly presents a structured table detailing reactants, solvents, products, reaction conditions, and summary data, with accompanying explanations for each category."
+    },
+    {
+      "chunk_id": "SOTON_011",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_011_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess whether the overall presentation effectively contributes to understanding the hypothesis.",
+      "question": "Does the presented analysis effectively advance our understanding of the hypothesis?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.5078109502792358,
+        "partially_satisfactory": 0.129283145070076,
+        "deficient": 0.2666882574558258,
+        "not_assessable": 0.09621766954660416
+      },
+      "feedback": "The entry effectively advances understanding of the hypothesis by providing a detailed, structured account of the synthesis process, including reaction mechanisms, equipment used, and quantitative data (yield, molarities). The inclusion of attachments further enhances reproducibility."
+    },
+    {
+      "chunk_id": "SOTON_012",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_012_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "Assess the quality and depth of the hypothesis evaluation and proposed improvements.",
+      "question": "To what extent does the record assess the validity of the hypothesis given the obtained results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.36561429500579834,
+        "partially_satisfactory": 0.11405531316995621,
+        "deficient": 0.3623926043510437,
+        "not_assessable": 0.15793779492378235
+      },
+      "feedback": "The record does not explicitly state whether the hypothesis (successful synthesis of 1-(p-tolyl)ethan-1-one) was supported or refuted. While results are presented, a concluding statement about the hypothesis is absent."
+    },
+    {
+      "chunk_id": "SOTON_013",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_013_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the overall adequacy of the date recording based on the criterion.",
+      "question": "Considering the need for dates, what is your assessment of this entry’s compliance?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9912477731704712,
+        "partially_satisfactory": 0.003537346376106143,
+        "deficient": 0.0009655766771174967,
+        "not_assessable": 0.004249317571520805
+      },
+      "feedback": "The entry is satisfactory. The presence of 'Experiment Start Date: 2025-01-22T00:00:00.000Z' clearly indicates a date associated with the experiment, fulfilling the requirement for dates."
+    },
+    {
+      "chunk_id": "SOTON_015",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_015_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess overall adherence to the criterion regarding corrections and explanations.",
+      "question": "Does this record exemplify best practices for correcting mistakes and explaining changes?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8131664991378784,
+        "partially_satisfactory": 0.0547434538602829,
+        "deficient": 0.062070466578006744,
+        "not_assessable": 0.07001953572034836
+      },
+      "feedback": "The record exemplifies best practices for correcting mistakes and explaining changes. The author clearly documented the initial reaction conditions, observed an exothermic event, and then corrected the procedure by adding water to decompose the catalyst, demonstrating a clear understanding of error handling."
+    },
+    {
+      "chunk_id": "SOTON_016",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_016_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of drawing usage in clarifying complex aspects of the record.",
+      "question": "Overall, would you say that drawings are used appropriately within this notebook entry?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9799349904060364,
+        "partially_satisfactory": 0.014032549224793911,
+        "deficient": 0.001754751312546432,
+        "not_assessable": 0.00427776575088501
+      },
+      "feedback": "Yes, drawings are used appropriately. The entry includes clear diagrams illustrating the Friedel–Crafts acylation reaction (Figure 1) and its mechanism (Figure 2), significantly enhancing understanding of the process."
+    },
+    {
+      "chunk_id": "SOTON_017",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_017_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of the evaluation, conclusion-drawing, improvement suggestions, and error analysis within the notebook entry.",
+      "question": "To what extent are the recorded results critically evaluated?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9102139472961426,
+        "partially_satisfactory": 0.03661690279841423,
+        "deficient": 0.020423773676156998,
+        "not_assessable": 0.03274541348218918
+      },
+      "feedback": "The entry demonstrates a satisfactory level of evaluation. The conclusion explicitly states the success of the synthesis, referencing both yield and purity (49%). The results section includes quantitative data (GC) and qualitative data (TLC), providing a clear picture of the outcome."
+    },
+    {
+      "chunk_id": "UKY_001",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_001_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall effectiveness of the dating practice in relation to chronology and tracking experimental work.",
+      "question": "Considering the record, how well does the date (or lack thereof) support chronological clarity?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9907711744308472,
+        "partially_satisfactory": 0.00416454067453742,
+        "deficient": 0.0005784567911177874,
+        "not_assessable": 0.0044857207685709
+      },
+      "feedback": "The entry clearly demonstrates chronological order through the use of dates (2025-01-22T00:00:00.000Z) and sequential time markers within the procedure description, such as 'Jan 22nd' and 'Jan 23rd'. This allows for a clear understanding of when each step occurred."
+    },
+    {
+      "chunk_id": "UKY_002",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_002_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of how well the record adheres to chronological principles.",
+      "question": "How successful is the notebook at conveying the sequence of events?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9900009632110596,
+        "partially_satisfactory": 0.003265641862526536,
+        "deficient": 0.0012046528281643987,
+        "not_assessable": 0.005528750363737345
+      },
+      "feedback": "The notebook entry effectively conveys the sequence of events. The clear, chronological order of actions – from apparatus setup to reaction completion and purification – is evident through the detailed procedural steps and timestamps."
+    },
+    {
+      "chunk_id": "UKY_003",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_003_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of using English within the context of the laboratory notebook.",
+      "question": "Does the choice of English as the language enhance the value of this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9908677339553833,
+        "partially_satisfactory": 0.003466232679784298,
+        "deficient": 0.0011818133061751723,
+        "not_assessable": 0.004484239500015974
+      },
+      "feedback": "The entry demonstrates a commitment to clarity and accessibility by using clear, concise language throughout. The inclusion of detailed descriptions, figures, tables, and attachments ensures that the record is understandable even to someone unfamiliar with the specific synthesis."
+    },
+    {
+      "chunk_id": "UKY_004",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_004_Q081",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about whether the entry meets the self-contained criterion.",
+      "question": "Considering all aspects, is this entry truly self-sufficient?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.976484477519989,
+        "partially_satisfactory": 0.009485098533332348,
+        "deficient": 0.005372573155909777,
+        "not_assessable": 0.008657844737172127
+      },
+      "feedback": "This entry is truly self-sufficient. It contains all necessary information for understanding the experiment, including purpose, reaction details, equipment list, procedure, results, and a comprehensive list of attachments. The inclusion of dummy data and reaction conditions further enhances its completeness."
+    },
+    {
+      "chunk_id": "UKY_005",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_005_Q059",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about the effectiveness of the notebook's organization.",
+      "question": "Considering all aspects, how well does the structure enhance understanding?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9929445385932922,
+        "partially_satisfactory": 0.003300006501376629,
+        "deficient": 0.001139625906944275,
+        "not_assessable": 0.0026157645042985678
+      },
+      "feedback": "The structure significantly enhances understanding. The clear headings (Purpose, Reaction, Mechanism, Equipment, Procedure, Results, Conclusion) and consistent use of subheadings provide a logical flow, making it easy to follow the experimental process and understand the key details."
+    },
+    {
+      "chunk_id": "UKY_008",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_008_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess overall adherence to the criterion.",
+      "question": "Considering all visible information, how successfully does this record fulfill the requirement?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9888753890991211,
+        "partially_satisfactory": 0.004564507398754358,
+        "deficient": 0.0026447083801031113,
+        "not_assessable": 0.003915432374924421
+      },
+      "feedback": "The record fulfills the requirement exceptionally well. The inclusion of a detailed procedure, reaction mechanism explanation, equipment list, and supporting data (TLC, GC) demonstrates comprehensive documentation. The use of clear headings and attachments further enhances clarity."
+    },
+    {
+      "chunk_id": "UKY_009",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_009_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the overall effectiveness of the abbreviation explanation strategy.",
+      "question": "Is the approach to explaining abbreviations effective in ensuring clarity?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7719225883483887,
+        "partially_satisfactory": 0.06714285910129547,
+        "deficient": 0.06857926398515701,
+        "not_assessable": 0.09235529601573944
+      },
+      "feedback": "The entry effectively explains abbreviations like 'RBF' (round bottomed flask) and 'TLC' (thin layer chromatography) within the context of the experiment, ensuring clarity for readers unfamiliar with these terms. This demonstrates a commitment to making the notebook accessible."
+    },
+    {
+      "chunk_id": "UKY_010",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_010_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "Assesses the quality of the stated objectives and rationale.",
+      "question": "To what extent does the record convey a clear understanding of why this experiment was performed?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9890507459640503,
+        "partially_satisfactory": 0.006721267476677895,
+        "deficient": 0.0011458650697022676,
+        "not_assessable": 0.003082145703956485
+      },
+      "feedback": "The record clearly conveys the purpose of the experiment: to demonstrate a typical synthesis write-up and showcase various content types. The inclusion of background information on the Friedel-Crafts acylation reaction, detailed procedure steps, and supporting data (TLC, GC) all contribute to a clear understanding of the experiment’s objectives."
+    },
+    {
+      "chunk_id": "UKY_011",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_011_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and usefulness of any factual summaries present.",
+      "question": "How well do the notebook's summaries communicate essential results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9784026145935059,
+        "partially_satisfactory": 0.01192982867360115,
+        "deficient": 0.00404974864795804,
+        "not_assessable": 0.005617732647806406
+      },
+      "feedback": "The notebook entry effectively communicates essential results through clear headings and concise descriptions. The 'Results' section explicitly states the yield and purity of the synthesized product, while the 'Reaction Information' table provides quantitative data on reactants and products."
+    },
+    {
+      "chunk_id": "UKY_012",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_012_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgment regarding adherence to the criterion.",
+      "question": "Considering all available evidence, how well does the record meet the requirement for immediate observation capture?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8899998068809509,
+        "partially_satisfactory": 0.027173908427357674,
+        "deficient": 0.032399386167526245,
+        "not_assessable": 0.050426848232746124
+      },
+      "feedback": "The record is not assessable for immediate observation capture. While the entry includes a detailed procedure and results, there are no timestamps or audit trails indicating when this text was entered relative to the experimental work itself."
+    },
+    {
+      "chunk_id": "UKY_013",
+      "source_id": "Kentucky_LabNotebook",
+      "question_id": "UKY_013_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall effectiveness of the discussion summaries and attributions.",
+      "question": "Overall, how well does this entry capture the essence of lab discussions and attribute contributions?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7455713748931885,
+        "partially_satisfactory": 0.1386420726776123,
+        "deficient": 0.064372718334198,
+        "not_assessable": 0.05141386762261391
+      },
+      "feedback": "The entry demonstrates a satisfactory level of contribution attribution. Dr. Goulding is explicitly named as the author, and the collaborative nature of the experiment is evident through the inclusion of multiple attachments and references to external documents."
+    },
+    {
+      "chunk_id": "WISC_002",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_002_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about adherence to the dating criterion.",
+      "question": "Considering the entire record, how effectively are entries dated?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9811804294586182,
+        "partially_satisfactory": 0.008671488612890244,
+        "deficient": 0.002190536353737116,
+        "not_assessable": 0.0079575190320611
+      },
+      "feedback": "The entry effectively dates entries using a clear and consistent format (YYYY-MM-DD). The presence of dates for both the experiment start and individual steps demonstrates adherence to the dating requirement, contributing positively to record clarity."
+    },
+    {
+      "chunk_id": "WISC_004",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_004_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and clarity of the stated purpose, aims and hypotheses.",
+      "question": "To what extent is the experimental intent clearly conveyed in this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9924227595329285,
+        "partially_satisfactory": 0.003906873986124992,
+        "deficient": 0.0009537898004055023,
+        "not_assessable": 0.002716638147830963
+      },
+      "feedback": "The experimental intent is clearly conveyed through the detailed description of the Friedel–Crafts acylation reaction, including its purpose, mechanism, equipment, procedure, results, and conclusion. The inclusion of figures and a comprehensive list of reagents and solvents further enhances clarity."
+    },
+    {
+      "chunk_id": "WISC_005",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_005_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall clarity and completeness of the stated goals and methods.",
+      "question": "Considering the entire entry, how well are the objectives and planned actions explained?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9836921691894531,
+        "partially_satisfactory": 0.008292567916214466,
+        "deficient": 0.0022266749292612076,
+        "not_assessable": 0.0057886820286512375
+      },
+      "feedback": "The entry clearly outlines the experiment's purpose, reaction mechanism, equipment used, detailed procedure, results, and conclusion. The inclusion of a dummy table and reaction information section further enhances clarity and reproducibility."
+    },
+    {
+      "chunk_id": "WISC_006",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_006_Q065",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the detailed recording meets expectations.",
+      "question": "Considering all aspects, how well does this entry fulfill the requirement to record detailed experimental information?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9898096323013306,
+        "partially_satisfactory": 0.004254692699760199,
+        "deficient": 0.002205885946750641,
+        "not_assessable": 0.0037298048846423626
+      },
+      "feedback": "The entry fulfills the requirement to record detailed experimental information. The inclusion of specific quantities, reaction conditions (temperature, pressure), and a detailed procedure demonstrates comprehensive documentation. The use of tables and attachments further enhances clarity."
+    },
+    {
+      "chunk_id": "WISC_007",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_007_Q031",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the quality and usefulness of recorded improvement ideas.",
+      "question": "To what extent are the recorded suggestions likely to lead to meaningful improvements in future work?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.13367974758148193,
+        "partially_satisfactory": 0.09515149146318436,
+        "deficient": 0.5871492028236389,
+        "not_assessable": 0.1840195655822754
+      },
+      "feedback": "The entry demonstrates a comprehensive approach to documenting an experiment, including purpose, reaction details, procedure, results, and safety considerations. The inclusion of dummy data tables and attachments showcases the flexibility of the notebook format for future improvements."
+    },
+    {
+      "chunk_id": "WISC_008",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_008_Q078",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the criterion is met.",
+      "question": "Considering all aspects, has the requirement to document equations, formulas, and assumptions been fulfilled?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7690693140029907,
+        "partially_satisfactory": 0.10239489376544952,
+        "deficient": 0.07624638080596924,
+        "not_assessable": 0.05228942632675171
+      },
+      "feedback": "The entry fulfills the requirement to document equations, formulas, and assumptions. The Friedel–Crafts acylation mechanism is described with accompanying figures and a detailed list of reagents and solvents is provided, including quantities and molarities."
+    },
+    {
+      "chunk_id": "WISC_010",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_010_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and adequacy of recorded experimental observations.",
+      "question": "To what extent do the recorded observations contribute to understanding the experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9892873764038086,
+        "partially_satisfactory": 0.004119855351746082,
+        "deficient": 0.00189402571413666,
+        "not_assessable": 0.004698813892900944
+      },
+      "feedback": "The entry demonstrates a comprehensive record of observations, including detailed reaction conditions, equipment used, and quantitative data (masses, volumes, molarities). The inclusion of dummy tables and the reaction information section further enhances understanding by providing structured context."
+    },
+    {
+      "chunk_id": "WISC_011",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_011_Q079",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement on whether calculations are recorded appropriately.",
+      "question": "Considering all aspects, is the recording of calculations satisfactory?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.6119313836097717,
+        "partially_satisfactory": 0.10818811506032944,
+        "deficient": 0.17836864292621613,
+        "not_assessable": 0.10151185840368271
+      },
+      "feedback": "The recording of calculations is satisfactory. The entry includes a detailed list of reactants, solvents, and products with their quantities and molarities, alongside a reaction summary showing total volume and molarity. This demonstrates thoroughness in documenting the experimental process."
+    },
+    {
+      "chunk_id": "WISC_012",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_012_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the quality and effectiveness of recorded discussions in relation to decisions and reasoning.",
+      "question": "Do the discussion notes adequately explain the rationale for choices made during the experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.5583778619766235,
+        "partially_satisfactory": 0.12794777750968933,
+        "deficient": 0.19565941393375397,
+        "not_assessable": 0.1180148497223854
+      },
+      "feedback": "The discussion notes are not assessable. While the entry includes a detailed procedure and results, there's no explicit explanation of *why* specific reaction conditions (e.g., temperature, catalyst amount) were chosen or how they influenced the outcome."
+    },
+    {
+      "chunk_id": "WISC_013",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_013_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the inclusion of visual data records is appropriate and effective.",
+      "question": "Do the charts, graphs, diagrams or photos meaningfully enhance understanding of the experimental process and results?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9764999151229858,
+        "partially_satisfactory": 0.01288767158985138,
+        "deficient": 0.003935180138796568,
+        "not_assessable": 0.006677176337689161
+      },
+      "feedback": "The charts, graphs, diagrams or photos meaningfully enhance understanding of the experimental process and results. The inclusion of reaction schemes (Figures 1 & 2) clarifies the mechanism, while the dummy table and reaction information provide a clear overview of reagents and conditions."
+    },
+    {
+      "chunk_id": "WISC_014",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_014_Q060",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of equipment setting recording.",
+      "question": "What is your overall impression of the quality of the equipment setting documentation?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9801402688026428,
+        "partially_satisfactory": 0.010722706094384193,
+        "deficient": 0.0021721795201301575,
+        "not_assessable": 0.006964846048504114
+      },
+      "feedback": "The equipment list is comprehensive, detailing all necessary apparatus and materials for the Friedel-Crafts acylation reaction. The inclusion of specific quantities and types (e.g., AlCl3, DCM) demonstrates a clear understanding of the required resources."
+    },
+    {
+      "chunk_id": "WISC_015",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_015_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgement about the recording of test measurements.",
+      "question": "Considering all visible content, what is your assessment of the measurement recording quality?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9788472056388855,
+        "partially_satisfactory": 0.009427132084965706,
+        "deficient": 0.005350372288376093,
+        "not_assessable": 0.006375274155288935
+      },
+      "feedback": "The measurement recording quality is satisfactory. The entry includes detailed data such as quantities, volumes, temperatures, and yields for all reagents and products involved in the reaction, demonstrating a thorough approach to documenting experimental parameters."
+    },
+    {
+      "chunk_id": "WISC_016",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_016_Q056",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+      "question": "Considering all aspects, how well does this record comply with the guidance on recording coworkers?",
+      "predicted_state": "deficient",
+      "state_probabilities": {
+        "satisfactory": 0.01674557290971279,
+        "partially_satisfactory": 0.034587085247039795,
+        "deficient": 0.9011651277542114,
+        "not_assessable": 0.047502271831035614
+      },
+      "feedback": "The record does not mention any coworkers involved in the experiment. While it details all actions and observations, there’s no indication of who assisted with the synthesis or analysis. Explicitly listing coworkers would improve traceability and accountability."
+    },
+    {
+      "chunk_id": "WISC_017",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_017_Q031",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall effectiveness of the record in addressing mistakes and problems.",
+      "question": "Considering the context of the experiment, is the record's treatment of issues adequate?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9391409754753113,
+        "partially_satisfactory": 0.023803142830729485,
+        "deficient": 0.01890161819756031,
+        "not_assessable": 0.018154365941882133
+      },
+      "feedback": "The record's treatment of issues is adequate. The entry explicitly details potential hazards (HCl generation, fume hood use) and provides a comprehensive list of equipment and reagents, demonstrating awareness of safety considerations."
+    },
+    {
+      "chunk_id": "WISC_018",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_018_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the criterion is met.",
+      "question": "Considering all aspects, does the record effectively communicate protocol modifications?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.6740774512290955,
+        "partially_satisfactory": 0.10834504663944244,
+        "deficient": 0.15293210744857788,
+        "not_assessable": 0.06464541703462601
+      },
+      "feedback": "The record effectively communicates protocol modifications. The entry explicitly details changes to the reaction conditions, such as maintaining a temperature of 0°C and using an ice bath, alongside specific quantities and ratios of reagents."
+    },
+    {
+      "chunk_id": "WISC_019",
+      "source_id": "Wisconsin_LabNotebook",
+      "question_id": "WISC_019_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge overall adherence to the criterion and its impact on understanding.",
+      "question": "To what extent does this record adequately capture the essence of any lab or team meetings?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.5043403506278992,
+        "partially_satisfactory": 0.08701683580875397,
+        "deficient": 0.31966644525527954,
+        "not_assessable": 0.0889764353632927
+      },
+      "feedback": "The record adequately captures the essence of lab meetings. The inclusion of a detailed procedure, reaction information table, attachments (ChemDraw document, PDFs, image files), and even dummy data demonstrates comprehensive documentation."
+    },
+    {
+      "chunk_id": "YORK_002",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_002_Q057",
+      "question_family": "Evaluation",
+      "family_purpose": "To form an overall judgment about the factual completeness of the entry.",
+      "question": "Considering all aspects of the record, is it a factually complete account?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9774935245513916,
+        "partially_satisfactory": 0.009511906653642654,
+        "deficient": 0.006519824266433716,
+        "not_assessable": 0.0064746723510324955
+      },
+      "feedback": "The record is factually complete. It details all aspects of the experiment, including purpose, reaction mechanism, equipment, procedure, results (with supporting data), and a comprehensive list of attachments. The inclusion of dummy tables and reaction logs further demonstrates thoroughness."
+    },
+    {
+      "chunk_id": "YORK_003",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_003_Q077",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the procedure description meets the standard for reproducibility.",
+      "question": "Taking everything into account, is the level of detail sufficient to allow another researcher to replicate the experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9758614897727966,
+        "partially_satisfactory": 0.009538489393889904,
+        "deficient": 0.003663300536572933,
+        "not_assessable": 0.010936684906482697
+      },
+      "feedback": "The level of detail is sufficient to allow replication. The entry includes specific quantities, reaction conditions (temperature, pressure), and a detailed procedure with observations like the exothermic reaction and TLC results. The inclusion of reagent ratios and product yield further supports reproducibility."
+    },
+    {
+      "chunk_id": "YORK_004",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_004_Q054",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall judgement regarding the adequacy of condition documentation within the context of the criterion.",
+      "question": "Considering the entire record, is the documentation of experimental conditions satisfactory?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9787515997886658,
+        "partially_satisfactory": 0.009872996248304844,
+        "deficient": 0.00495650852099061,
+        "not_assessable": 0.006418818607926369
+      },
+      "feedback": "The documentation of experimental conditions is satisfactory. The entry includes detailed information on reaction temperature, pressure, duration, reagent quantities and ratios, solvents used, and product yield – all crucial for reproducibility."
+    },
+    {
+      "chunk_id": "YORK_005",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_005_Q046",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about whether the criterion has been met.",
+      "question": "Considering all available information, how well does the record fulfill the requirement to record apparatus?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9877954721450806,
+        "partially_satisfactory": 0.007969136349856853,
+        "deficient": 0.0012490828521549702,
+        "not_assessable": 0.002986282343044877
+      },
+      "feedback": "The record fulfills the requirement to record apparatus. The entry explicitly lists all equipment used, including details like the type of flask, condenser, thermometer, and filtration apparatus. This thoroughness ensures reproducibility."
+    },
+    {
+      "chunk_id": "YORK_006",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_006_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall effectiveness of visual aids in enhancing understanding.",
+      "question": "How well does this entry leverage visuals for improved comprehension?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9901898503303528,
+        "partially_satisfactory": 0.005844792351126671,
+        "deficient": 0.0009435031097382307,
+        "not_assessable": 0.003021868644282222
+      },
+      "feedback": "The entry effectively leverages visuals for improved comprehension. The inclusion of figures (Figure 1 & 2) illustrating the reaction and mechanism, alongside a detailed table of reaction conditions and data, significantly enhances understanding."
+    },
+    {
+      "chunk_id": "YORK_009",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_009_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about whether the criterion has been met.",
+      "question": "Considering the entire entry, was there sufficient documentation of observations?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9679918885231018,
+        "partially_satisfactory": 0.014108981005847454,
+        "deficient": 0.007846093736588955,
+        "not_assessable": 0.010053032077848911
+      },
+      "feedback": "The entry demonstrates sufficient documentation of observations. The detailed procedure, including temperatures, reagent quantities, and reaction times, alongside the inclusion of a dummy table for observation recording, provides clear evidence of comprehensive observation documentation."
+    },
+    {
+      "chunk_id": "YORK_010",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_010_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the criterion is met.",
+      "question": "Considering the entire record, has the author sufficiently documented references to analytical data?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.8825702667236328,
+        "partially_satisfactory": 0.0648576095700264,
+        "deficient": 0.029820997267961502,
+        "not_assessable": 0.022751091048121452
+      },
+      "feedback": "The author has sufficiently documented references to analytical data. The entry includes a detailed description of the reaction, including reagents, solvents, and conditions, alongside a clear reference to the TLC results (one spot) and GC yield (97%)."
+    },
+    {
+      "chunk_id": "YORK_011",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_011_Q055",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and adequacy of the recorded calculations.",
+      "question": "Considering all aspects, is the recording of calculations sufficient for validation purposes?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.49250805377960205,
+        "partially_satisfactory": 0.13213478028774261,
+        "deficient": 0.26274725794792175,
+        "not_assessable": 0.11260982602834702
+      },
+      "feedback": "The recording of calculations is not sufficient for validation purposes. While some data tables are present, there are no explicit calculations shown to support the reported yields or reaction conditions. Including these would significantly improve reproducibility."
+    },
+    {
+      "chunk_id": "YORK_013",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_013_Q045",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall effectiveness of linking subsequent data to original entries.",
+      "question": "To what extent does the record successfully connect later-generated data with its initial source?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7929357886314392,
+        "partially_satisfactory": 0.08156038820743561,
+        "deficient": 0.06069298833608627,
+        "not_assessable": 0.0648108422756195
+      },
+      "feedback": "The record successfully connects later-generated data with its initial source. The 'Reaction Information' section explicitly lists reactants, solvents, and products, including quantities and molarities, directly referencing the procedure and results sections."
+    },
+    {
+      "chunk_id": "YORK_014",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_014_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the quality and relevance of recorded concepts and ideas.",
+      "question": "To what extent do the documented ideas enhance comprehension of the experiment's context?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9881525635719299,
+        "partially_satisfactory": 0.005268541164696217,
+        "deficient": 0.0019937590695917606,
+        "not_assessable": 0.004585230257362127
+      },
+      "feedback": "The documented ideas significantly enhance comprehension of the experiment's context. The inclusion of detailed reaction mechanisms, equipment lists, procedure steps, and supporting data tables provides a comprehensive understanding of the synthesis process and its execution."
+    },
+    {
+      "chunk_id": "YORK_015",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_015_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "Assess overall adherence to the preference for factual records.",
+      "question": "Overall, does this entry lean more towards presenting facts or expressing opinions?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9480195641517639,
+        "partially_satisfactory": 0.017092691734433174,
+        "deficient": 0.01345822587609291,
+        "not_assessable": 0.021429529413580894
+      },
+      "feedback": "The entry leans heavily towards presenting facts, particularly regarding the reaction conditions, quantities of reagents used, and product yield. The inclusion of detailed data tables and references to supporting documents further reinforces this factual approach."
+    },
+    {
+      "chunk_id": "YORK_016",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_016_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of adherence to the criterion.",
+      "question": "Overall, does this notebook entry effectively prioritize factual reporting?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.7546136379241943,
+        "partially_satisfactory": 0.08877195417881012,
+        "deficient": 0.1044938862323761,
+        "not_assessable": 0.05212054029107094
+      },
+      "feedback": "The notebook entry effectively prioritizes factual reporting. The inclusion of detailed reaction conditions, quantitative data (masses, volumes, molarities), and a clear description of the procedure demonstrates a focus on recording objective observations rather than subjective interpretation."
+    },
+    {
+      "chunk_id": "YORK_019",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_019_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall compliance with the criterion.",
+      "question": "Does the entry appear to comply with the principle of preserving original records without erasure?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9390234351158142,
+        "partially_satisfactory": 0.011788015253841877,
+        "deficient": 0.015444464981555939,
+        "not_assessable": 0.033743999898433685
+      },
+      "feedback": "The entry demonstrates adherence to the principle of preserving original records. The presence of a detailed procedure, including quantities and temperatures, alongside supporting data like the dummy table and TLC results, shows a complete record without any signs of alteration or erasure."
+    },
+    {
+      "chunk_id": "YORK_021",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_021_Q029",
+      "question_family": "Evaluation",
+      "family_purpose": "To evaluate the quality and completeness of error explanations.",
+      "question": "To what extent are the reasons for corrections clearly articulated?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.5534125566482544,
+        "partially_satisfactory": 0.060594454407691956,
+        "deficient": 0.17438951134681702,
+        "not_assessable": 0.21160344779491425
+      },
+      "feedback": "The entry demonstrates a clear understanding of the correction documentation requirement. The 'H&S TABLE' section explicitly lists the H&S document read, understood, and comments, fulfilling the criterion."
+    }
+  ]
+}

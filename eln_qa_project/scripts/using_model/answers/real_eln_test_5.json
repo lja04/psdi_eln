@@ -1,0 +1,88 @@
+{
+  "eln_file": "Example_synthesis_experiment_parsed/model_input.txt",
+  "model": "Qwen3-8B",
+  "checkpoint": "best_model",
+  "number_of_assessments": 5,
+  "results": [
+    {
+      "chunk_id": "COLUMBIA_013",
+      "source_id": "Columbia_LabNotebook",
+      "question_id": "COLUMBIA_013_Q030",
+      "question_family": "Evaluation",
+      "family_purpose": "To judge the overall quality and clarity of the stated objective or purpose.",
+      "question": "To what extent is the experimental objective clearly conveyed in this record?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9918587803840637,
+        "partially_satisfactory": 0.0045374538749456406,
+        "deficient": 0.0009829511400312185,
+        "not_assessable": 0.002620885381475091
+      },
+      "feedback": "The experimental objective is clearly conveyed. The entry explicitly states the purpose of the experiment, provides a detailed description of the reaction mechanism, and includes relevant background information about the Friedel–Crafts acylation."
+    },
+    {
+      "chunk_id": "PENN_020",
+      "source_id": "Pennsylvania_LabNotebook",
+      "question_id": "PENN_020_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality and effectiveness of the conclusions, summaries, and results section.",
+      "question": "Assess the clarity and completeness of the presented conclusions, summaries, and results.",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9807928204536438,
+        "partially_satisfactory": 0.0100791547447443,
+        "deficient": 0.0032248664647340775,
+        "not_assessable": 0.005903190467506647
+      },
+      "feedback": "The entry demonstrates a clear and complete presentation of conclusions, summaries, and results. The inclusion of quantitative data (e.g., yield, molar amounts) alongside qualitative observations (e.g., TLC spot) provides a robust summary."
+    },
+    {
+      "chunk_id": "SOTON_017",
+      "source_id": "Southampton_LabReports",
+      "question_id": "SOTON_017_Q001",
+      "question_family": "Evaluation",
+      "family_purpose": "To assess the overall quality of the evaluation, conclusion-drawing, improvement suggestions, and error analysis within the notebook entry.",
+      "question": "To what extent are the recorded results critically evaluated?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9102139472961426,
+        "partially_satisfactory": 0.03661690279841423,
+        "deficient": 0.020423773676156998,
+        "not_assessable": 0.03274541348218918
+      },
+      "feedback": "The entry demonstrates a satisfactory level of evaluation. The conclusion explicitly states the success of the synthesis, referencing both yield and purity (49%). The results section includes quantitative data (GC) and qualitative data (TLC), providing a clear picture of the outcome."
+    },
+    {
+      "chunk_id": "YORK_003",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_003_Q077",
+      "question_family": "Evaluation",
+      "family_purpose": "To provide an overall assessment of whether the procedure description meets the standard for reproducibility.",
+      "question": "Taking everything into account, is the level of detail sufficient to allow another researcher to replicate the experiment?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9758614897727966,
+        "partially_satisfactory": 0.009538489393889904,
+        "deficient": 0.003663300536572933,
+        "not_assessable": 0.010936684906482697
+      },
+      "feedback": "The level of detail is sufficient to allow replication. The entry includes specific quantities, reaction conditions (temperature, pressure), and a detailed procedure with observations like the exothermic reaction and TLC results. The inclusion of reagent ratios and product yield further supports reproducibility."
+    },
+    {
+      "chunk_id": "YORK_009",
+      "source_id": "York_LabNotebook",
+      "question_id": "YORK_009_Q044",
+      "question_family": "Evaluation",
+      "family_purpose": "To make an overall judgment about whether the criterion has been met.",
+      "question": "Considering the entire entry, was there sufficient documentation of observations?",
+      "predicted_state": "satisfactory",
+      "state_probabilities": {
+        "satisfactory": 0.9679918885231018,
+        "partially_satisfactory": 0.014108981005847454,
+        "deficient": 0.007846093736588955,
+        "not_assessable": 0.010053032077848911
+      },
+      "feedback": "The entry demonstrates sufficient documentation of observations. The detailed procedure, including temperatures, reagent quantities, and reaction times, alongside the inclusion of a dummy table for observation recording, provides clear evidence of comprehensive observation documentation."
+    }
+  ]
+}

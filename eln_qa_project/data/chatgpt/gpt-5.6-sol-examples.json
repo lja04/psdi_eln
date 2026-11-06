@@ -1,0 +1,665 @@
+{
+    "chunk_id": "ABER_001",
+    "source_id": "Aberystwyth_LabNotebook",
+    "rubric_category": "ORD",
+    "assessment_criterion": "The ELN entry should provide evidence that the experimental record was created during the laboratory work as the experiment progressed, rather than reconstructed or written up later.",
+    "core_assessment_question": "Does the visible ELN entry indicate that the experiment was recorded as it was performed rather than written up retrospectively?",
+    "question_families": [
+    {
+    "family_name": "Contemporaneous Recording Evidence",
+    "family_justification": "The source explicitly requires the notebook to be completed in the laboratory as experiments are performed. This family assesses direct visible evidence, such as sequential times or explicitly contemporaneous notes, showing when recording occurred relative to the experiment.",
+    "question_wordings": [
+    "Does the entry provide evidence that the experiment was recorded while the work was being performed?",
+    "What evidence in the entry indicates that the notes were made contemporaneously with the experiment?",
+    "How convincingly does the visible record show that experimental events were documented as they happened?",
+    "Does the timing information in the entry support real-time laboratory recording?",
+    "Can the sequence of notes be used to establish that the notebook was updated during the experiment?",
+    "Is there sufficient visible evidence to conclude that this record was created during experimental work rather than afterwards?",
+    "Which features of the entry support or weaken the conclusion that recording occurred in real time?",
+    "Does the entry clearly link its written observations to the time at which experimental work was taking place?",
+    "Would you consider the timing of the notebook recording adequately demonstrated by the visible entry?",
+    "How well does the entry document that notes were being added as the experiment progressed?",
+    "Does the record distinguish contemporaneous documentation from a later summary of the experiment?",
+    "What should the notebook author improve, if anything, to make contemporaneous recording clearer?",
+    "Is the visible timing evidence sufficient to show that the notebook was completed during laboratory work?",
+    "Does the entry demonstrate an ongoing record of the experiment rather than a retrospective account?",
+    "Based only on the visible entry, can you determine whether the experiment was recorded at the time it was performed?"
+    ],
+    "canonical_answers": {
+    "satisfactory": [
+    "The entry contains clear evidence that notes were recorded during the experiment, such as sequential times or contemporaneous observations linked to experimental events. This supports the requirement for real-time laboratory recording.",
+    "The visible record shows the notebook being updated as the experiment progressed. The timing and sequence of entries provide sufficient evidence that it was not simply reconstructed later.",
+    "The entry provides a credible contemporaneous record of the work, with observations or measurements documented at the relevant experimental stages. No important improvement is needed for this criterion."
+    ],
+    "partially_satisfactory": [
+    "The entry contains some evidence of contemporaneous recording, but the timing of an important part of the record is unclear or appears to have been added later. Making the recording sequence clearer would better demonstrate real-time documentation.",
+    "Some experimental events are visibly recorded as they occurred, but other important information is presented without enough context to establish when it was entered. The author should document those parts during the experiment as well.",
+    "The entry meaningfully supports real-time recording, but the evidence is incomplete or ambiguous for part of the experiment. Clearer contemporaneous documentation would strengthen the record and reduce uncertainty about later reconstruction."
+    ],
+    "deficient": [
+    "The visible entry shows that the experimental account was written or reconstructed after the work had been completed. This conflicts with the requirement to complete the notebook as experiments are performed.",
+    "The record provides direct evidence of retrospective write-up rather than contemporaneous documentation. The experiment should instead be recorded in the notebook during laboratory work.",
+    "The entry demonstrates that important experimental information was deferred until later rather than recorded at the time. Recording these details as the work progresses would reduce the risk of omissions or inaccurate reconstruction."
+    ],
+    "not_assessable": [
+    "The entry contains experimental information but no visible evidence indicating when the notebook record itself was created. It is therefore not possible to determine whether recording was contemporaneous or retrospective.",
+    "There are no timing, sequencing, or other record-related clues that establish whether the notes were entered during the experiment. The criterion cannot be judged from the visible content alone.",
+    "The visible record neither demonstrates real-time recording nor shows that the entry was written later. Evidence about when the notebook was completed would be needed to assess this criterion."
+    ]
+    }
+    },
+    {
+    "family_name": "Recording Through Experimental Stages",
+    "family_justification": "Recording experiments as they are performed implies capturing the work as it progresses rather than producing only a later consolidated account. This family examines whether successive experimental stages contain contemporaneous notes, measurements, or observations.",
+    "question_wordings": [
+    "Does the entry show that information was recorded throughout the different stages of the experiment?",
+    "Are observations captured as the experimental procedure progresses?",
+    "What evidence shows that measurements were entered during successive stages of the work?",
+    "Does the progression of the record indicate ongoing data capture during the experiment?",
+    "How well does the entry document events at the points when they occurred?",
+    "Were important experimental observations apparently recorded during the relevant stages of the procedure?",
+    "Does the visible sequence resemble a running experimental record or a later consolidated summary?",
+    "How effectively does the entry capture the experiment as it unfolds?",
+    "Does the record show ongoing notebook use during the experimental workflow?",
+    "Are intermediate events documented in a way that supports contemporaneous recording?",
+    "What does the progression of observations suggest about when the notebook was being completed?",
+    "Does the entry provide enough stage-by-stage evidence to support real-time recording?",
+    "How could the author improve the record of experimental progression with respect to recording time?",
+    "Is documentation distributed across the experiment, or does the entry appear to have been assembled only after completion?",
+    "Based on the visible experimental sequence, was the notebook apparently completed alongside the work?"
+    ],
+    "canonical_answers": {
+    "satisfactory": [
+    "The entry records measurements or observations at successive stages of the experiment, supporting an ongoing record made as the work progressed. This is consistent with contemporaneous laboratory documentation.",
+    "The progression of the notebook mirrors the progression of the experiment, with relevant events captured as they occur. This provides sufficient evidence of real-time recording.",
+    "Intermediate experimental stages are visibly documented rather than being represented only by a final retrospective summary. The criterion is therefore satisfied."
+    ],
+    "partially_satisfactory": [
+    "Several stages are documented contemporaneously, but one important part of the experiment appears to have been recorded only later or lacks clear timing evidence. More consistent recording throughout the experiment would strengthen the entry.",
+    "The entry functions partly as a running record, but documentation becomes incomplete or ambiguous during part of the experimental sequence. The author should continue recording relevant events as the experiment progresses.",
+    "There is meaningful stage-by-stage recording, but it does not clearly cover the whole experimental period. Capturing the remaining important stage contemporaneously would better satisfy the criterion."
+    ],
+    "deficient": [
+    "The visible record shows that the experimental stages were reconstructed after completion instead of being documented as they occurred. This does not meet the requirement for real-time notebook completion.",
+    "The entry is presented as a later account of the experimental sequence, with direct evidence that notes were postponed until after the work. Experimental stages should be recorded during the laboratory session.",
+    "Important observations were intentionally deferred and subsequently reconstructed. This creates the type of omission or accuracy risk that contemporaneous recording is intended to reduce."
+    ],
+    "not_assessable": [
+    "The experiment is described sequentially, but there is no evidence showing whether that sequence was recorded during the work or reconstructed afterwards. The recording time cannot be determined.",
+    "Although several experimental stages are described, the visible content gives no indication of when those descriptions were entered into the notebook. The criterion is therefore not assessable.",
+    "The entry contains a procedural sequence but no reliable clues connecting notebook entry times to experimental stages. More evidence about when recording occurred would be needed."
+    ]
+    }
+    },
+    {
+    "family_name": "Retrospective Write-Up and Reconstruction",
+    "family_justification": "The source specifically states that the laboratory notebook is not to be written up later. This family focuses on visible signs that information was backfilled, reconstructed from memory, copied in after the experiment, or otherwise documented retrospectively.",
+    "question_wordings": [
+    "Does the entry contain evidence that any part of the experiment was written up after the laboratory work?",
+    "Are there signs that the experimental record was reconstructed retrospectively?",
+    "What does the entry reveal about whether information was entered from memory after the experiment?",
+    "Does any visible note indicate that documentation was postponed until later?",
+    "How does evidence of later additions affect compliance with the requirement for real-time recording?",
+    "Does the record appear to have been backfilled after experimental work was completed?",
+    "Are the experimental details presented as contemporaneous notes or as a retrospective reconstruction?",
+    "What evidence, if any, suggests that the author relied on later recollection when completing the entry?",
+    "Does the entry show that important observations were transferred into the notebook only after the experiment?",
+    "How well does the record avoid retrospective write-up?",
+    "Is there evidence that the author delayed documenting experimental events until a later time?",
+    "Does a later-added section materially weaken the evidence for contemporaneous notebook completion?",
+    "What should be improved if the entry shows that information was reconstructed after the experiment?",
+    "Can the visible record rule out substantial retrospective completion of the notebook?",
+    "Does the entry demonstrate a failure to record the experiment at the time it was performed?"
+    ],
+    "canonical_answers": {
+    "satisfactory": [
+    "There is no indication of retrospective reconstruction, and the visible timing or sequencing evidence shows that relevant information was documented during the experiment. This satisfies the criterion.",
+    "The experimental record is visibly contemporaneous rather than later reconstructed. Relevant observations are linked to the laboratory work as it happened.",
+    "The entry provides positive evidence of real-time recording and does not show important experimental information being deferred for later write-up."
+    ],
+    "partially_satisfactory": [
+    "Most of the experiment appears to have been recorded contemporaneously, but an important section was added retrospectively. Future entries should capture that information during the laboratory work rather than backfilling it later.",
+    "The record contains both real-time notes and a later reconstruction of part of the experiment. Because contemporaneous recording is only incomplete, the criterion is partially satisfied.",
+    "The entry largely avoids retrospective write-up, but one significant experimental detail was documented later. Recording that detail at the time would reduce the risk of omission or inaccurate recall."
+    ],
+    "deficient": [
+    "The entry explicitly indicates that the experimental record was written up after the work, rather than during it. This directly conflicts with the stated criterion.",
+    "The visible notes show substantial reconstruction from memory or other later write-up. The notebook should instead be completed as the experiment is performed.",
+    "Important experimental information was deliberately left for later documentation. This is a substantial failure of contemporaneous recording and risks omissions or reduced accuracy."
+    ],
+    "not_assessable": [
+    "The visible entry contains no evidence either confirming or excluding retrospective write-up. The timing of the notebook recording therefore cannot be assessed.",
+    "Nothing in the record establishes whether the information was entered during the experiment or copied in afterwards. A judgment on this criterion would require additional visible evidence.",
+    "The experimental account could plausibly be contemporaneous or retrospective, and the entry itself does not distinguish between those possibilities. The criterion is not assessable from the available record."
+    ]
+    }
+    },
+    {
+    "family_name": "Accuracy-Preserving Real-Time Data Capture",
+    "family_justification": "The source states that real-time recording reduces omissions and improves the accuracy of experimental records. This family assesses whether visible recording behaviour captures observations, measurements, or changes when they occur, while avoiding unsupported judgments about general experimental completeness.",
+    "question_wordings": [
+    "Does the entry show that observations and measurements were captured at the time they occurred?",
+    "What evidence suggests that experimental information was recorded promptly enough to avoid later reconstruction?",
+    "Does the record capture changing observations during the experiment rather than relying on a final summary?",
+    "How well does the entry preserve experimental information through contemporaneous recording?",
+    "Are measurements visibly entered as they are obtained during the laboratory work?",
+    "Does the entry show prompt recording of observations that could otherwise be forgotten or omitted?",
+    "How effectively does the notebook capture time-dependent experimental information as it occurs?",
+    "Does the visible record support accurate capture of experimental events through real-time documentation?",
+    "Are evolving measurements or observations documented contemporaneously?",
+    "What features of the entry show that information was captured before it could be lost through later recollection?",
+    "Does the record provide evidence of immediate or ongoing data capture rather than delayed transcription?",
+    "Is the timing of data recording sufficiently clear for this criterion?",
+    "What focused improvement would make the entry better demonstrate prompt experimental data capture?",
+    "Does the entry record laboratory observations when they occur, or is important information deferred until later?",
+    "Can the visible evidence establish whether experimental information was captured in real time?"
+    ],
+    "canonical_answers": {
+    "satisfactory": [
+    "Measurements or observations are visibly captured as they occur, providing evidence of contemporaneous data recording. This supports accurate recording and reduces reliance on later recollection.",
+    "The entry documents changing experimental information during the laboratory work rather than only summarising it afterwards. This is consistent with real-time data capture.",
+    "The visible record shows prompt capture of relevant observations or measurements during the experiment. No important criterion-related improvement is required."
+    ],
+    "partially_satisfactory": [
+    "Some observations are clearly recorded when they occur, but an important measurement or change is documented only later or with ambiguous timing. More consistent real-time capture would reduce reliance on later reconstruction.",
+    "The entry demonstrates prompt data capture for part of the experiment, but the evidence is incomplete for another important part. Recording that information when it occurs would strengthen the record.",
+    "Real-time recording is evident but inconsistent. The author should capture the remaining relevant experimental information during the work rather than completing it afterwards."
+    ],
+    "deficient": [
+    "The visible entry shows that important observations or measurements were recorded from memory or reconstructed later. This undermines the requirement for real-time data capture.",
+    "Experimental information was deliberately deferred until after the laboratory work. Recording it when obtained would reduce the risk of omissions and inaccurate recollection.",
+    "The record directly indicates delayed transcription of important experimental events rather than contemporaneous capture. This substantially fails the criterion."
+    ],
+    "not_assessable": [
+    "The measurements are present, but the entry does not indicate when they were written into the notebook. Their presence alone cannot establish contemporaneous recording.",
+    "The visible experimental data contain no information connecting the time of observation with the time of notebook entry. Real-time data capture therefore cannot be judged.",
+    "There is insufficient visible evidence to determine whether the observations were captured immediately or entered retrospectively. The criterion remains unassessable."
+    ]
+    }
+    }
+    ],
+"qa_examples": [
+    {
+    "example_id": "ABER_001_EX001",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "09:08 - Started heating 4-methylbenzoic acid reaction mixture to 70 °C. 09:21 - Solution became clear at 63 °C. 09:47 - Fine white precipitate first visible; continued stirring. 10:15 - Removed from heat and allowed to cool.",
+    "question": "Does the entry provide evidence that the experiment was recorded while the work was being performed?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Yes. The sequence of time-stamped observations from 09:08 to 10:15 follows the experiment as conditions change, providing clear evidence that the record was updated during the laboratory work."
+    },
+    {
+    "example_id": "ABER_001_EX002",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "Fluorescence assay started 14:05. Plate inserted into reader at 14:12. 14:18 note: well B7 has unusually low signal; checked for visible bubble and reran B7 at 14:23. Final CSV saved as plate3_repeat.csv.",
+    "question": "What evidence in the entry indicates that the notes were made contemporaneously with the experiment?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "The entry records the assay, identification of an unexpected low signal, inspection of the well, and rerun at successive times. That running sequence is strong evidence that the notebook was being completed as the experiment progressed."
+    },
+    {
+    "example_id": "ABER_001_EX003",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "Polymerisation started at 11:30. Temperature readings: 11:40, 61.2 °C; 11:50, 63.8 °C; 12:00, 64.1 °C. Yield and appearance added to this page at 16:45 after isolation: 2.31 g, pale yellow solid.",
+    "question": "How convincingly does the visible record show that experimental events were documented as they happened?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "The timed temperature readings provide good evidence of recording during the polymerisation, but the yield and appearance were explicitly added several hours later. The entry therefore demonstrates contemporaneous recording only for part of the experiment; the later observations should also be recorded when obtained."
+    },
+    {
+    "example_id": "ABER_001_EX004",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "Entry written Tuesday morning from yesterday's experiment. Heated sample to approximately 80 °C, added catalyst, then stirred for about an hour. I think the solution turned orange before cooling, but did not note this at the time.",
+    "question": "Does the timing information in the entry support real-time laboratory recording?",
+    "assessment_state": "deficient",
+    "reference_answer": "No. The entry explicitly states that it was written the next morning from the previous day's experiment and includes a recollected observation that was not recorded at the time. This is retrospective write-up rather than completion of the notebook during the experiment."
+    },
+    {
+    "example_id": "ABER_001_EX005",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "Prepared 0.10 M NaCl solution using 0.584 g NaCl in a 100 mL volumetric flask. Conductivity measured as 10.8 mS cm-1. The solution was clear and colourless.",
+    "question": "Can the sequence of notes be used to establish that the notebook was updated during the experiment?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "No conclusion can be made about when the notebook was updated. The entry contains experimental details but no visible timing or recording information showing whether they were entered during the work or written up later."
+    },
+    {
+    "example_id": "ABER_001_EX006",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "08:55 cell culture flask removed from incubator. 09:02 cells ~80% confluent by visual estimate. 09:09 medium aspirated. 09:14 trypsin added; cells began detaching at 09:17. 09:21 neutralised and transferred to tube.",
+    "question": "Is there sufficient visible evidence to conclude that this record was created during experimental work rather than afterwards?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Yes. The closely spaced time-stamped actions and observations track the cell-handling procedure as it occurs, providing sufficient evidence of contemporaneous recording."
+    },
+    {
+    "example_id": "ABER_001_EX007",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "13:10 HPLC sequence started. 13:43 standard 1 complete. 14:05 standard 2 complete. Sample injections completed later in afternoon. Added sample retention times to notebook from the instrument report at 18:30.",
+    "question": "Which features of the entry support or weaken the conclusion that recording occurred in real time?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "The sequence start and standard runs are recorded with contemporaneous times, supporting real-time documentation for that portion. However, the sample results were explicitly transferred into the notebook later, so the recording was not consistently contemporaneous."
+    },
+    {
+    "example_id": "ABER_001_EX008",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "Backfilled this experiment on 18 March using the instrument files and my notes from the run on 15 March. Reaction reached 50 °C and was sampled several times. Exact visual observations are no longer clear.",
+    "question": "Does the entry clearly link its written observations to the time at which experimental work was taking place?",
+    "assessment_state": "deficient",
+    "reference_answer": "No. The entry explicitly says it was backfilled three days after the experiment, and some observations could no longer be recalled. This directly shows retrospective recording rather than completion during the laboratory work."
+    },
+    {
+    "example_id": "ABER_001_EX009",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "Cyclic voltammetry of compound X in acetonitrile. Scan range -1.5 to +1.2 V, scan rate 100 mV s-1. Oxidation peak at +0.64 V and reduction peak at -0.81 V. Data file: CV_X_04.txt.",
+    "question": "Would you consider the timing of the notebook recording adequately demonstrated by the visible entry?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "No. The entry reports the experiment and results but provides no evidence about when those details were entered into the notebook. The recording could have been contemporaneous or retrospective."
+    },
+    {
+    "example_id": "ABER_001_EX010",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "10:02 Raman acquisition started on sample M3. 10:05 spectrum showed strong fluorescence background. Reduced laser power from 10% to 2% at 10:08. 10:12 repeat spectrum substantially improved; saved as M3_2pct_01.",
+    "question": "How well does the entry document that notes were being added as the experiment progressed?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Very well. The time-stamped acquisition, observation, experimental adjustment, and repeat measurement form a running account of the work, showing that the notebook was updated as the experiment progressed."
+    },
+    {
+    "example_id": "ABER_001_EX011",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "Reaction started 15:20. TLC at 15:50 showed starting material still present. TLC at 16:30 showed much weaker starting-material spot. Work-up details below were completed from memory the following morning because I left before updating the notebook.",
+    "question": "Does the record distinguish contemporaneous documentation from a later summary of the experiment?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "Yes, and that distinction shows mixed practice. The TLC observations were recorded during the reaction, but the work-up was explicitly completed from memory the next morning, so only part of the experiment was documented contemporaneously."
+    },
+    {
+    "example_id": "ABER_001_EX012",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "I did not take the notebook into the microscopy room. This entry was written after returning to the office using the images as a reminder. Sample A had mostly rounded particles; sample B appeared more elongated.",
+    "question": "What should the notebook author improve, if anything, to make contemporaneous recording clearer?",
+    "assessment_state": "deficient",
+    "reference_answer": "The entry states that the observations were written after leaving the laboratory area and reconstructed from images. The author should record the relevant observations in the notebook while the experimental work is being performed rather than writing them up afterwards."
+    },
+    {
+    "example_id": "ABER_001_EX013",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "LC-MS analysis of fraction F6: major ion m/z 347.2, minor ion m/z 369.2. Column: C18, 50 × 2.1 mm. Gradient 5-95% B over 8 min. File F6_pos_003.raw.",
+    "question": "Is the visible timing evidence sufficient to show that the notebook was completed during laboratory work?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "No. Although the analytical details are recorded, there is no visible evidence of when the notebook entry was made relative to the LC-MS experiment. Contemporaneous recording therefore cannot be established."
+    },
+    {
+    "example_id": "ABER_001_EX014",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "11:06 UV-vis baseline collected. 11:11 sample added to cuvette; absorbance maximum 432 nm. 11:16 added 20 µL titrant, spectrum immediately shifted to 446 nm. 11:22 second addition gave λmax 453 nm.",
+    "question": "Does the entry demonstrate an ongoing record of the experiment rather than a retrospective account?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Yes. The successive time-stamped measurements and additions provide a clear ongoing record of the titration as it was performed rather than a later summary."
+    },
+    {
+    "example_id": "ABER_001_EX015",
+    "question_family": "Contemporaneous Recording Evidence",
+    "eln_entry": "NMR sample prepared from 12.4 mg product in CDCl3. 1H NMR showed signals at 7.21, 6.84, 3.79 and 2.31 ppm. Spectrum filename: product17_proton.",
+    "question": "Based only on the visible entry, can you determine whether the experiment was recorded at the time it was performed?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "No. The entry records preparation and results but contains no evidence showing when those details were written into the notebook. The visible content is insufficient to distinguish real-time recording from later write-up."
+    },
+    {
+    "example_id": "ABER_001_EX016",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "08:42 buffer placed on ice. 08:50 protein sample thawed. 09:03 sample loaded onto column. 09:18 first protein-containing fraction detected at A280. 09:26 fractions 5-8 collected. 09:41 column wash started.",
+    "question": "Does the entry show that information was recorded throughout the different stages of the experiment?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Yes. Successive preparation, loading, detection, collection, and washing stages are recorded with times throughout the chromatography run. This supports ongoing documentation during the experiment."
+    },
+    {
+    "example_id": "ABER_001_EX017",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "Started electrodeposition at 10:15. At 10:25 current had fallen from 18 to 11 mA. At 10:45 surface appeared dark grey. Deposition stopped at 11:15. Final mass recorded at 15:00 after I returned to the notebook: 42.8 mg deposit.",
+    "question": "Are observations captured as the experimental procedure progresses?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "Most of the deposition is documented as it progresses through timed current and appearance observations. However, the final mass was explicitly entered several hours later, so contemporaneous recording was incomplete."
+    },
+    {
+    "example_id": "ABER_001_EX018",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "Summary written after experiment: mixed solutions A and B, heated for roughly 30 min, cooled, filtered and dried. I did not make notes during the procedure, so the exact times of colour changes and filtration are unavailable.",
+    "question": "What evidence shows that measurements were entered during successive stages of the work?",
+    "assessment_state": "deficient",
+    "reference_answer": "There is no such evidence; the entry explicitly states that no notes were made during the procedure and that the account was written afterwards. This is a retrospective summary rather than stage-by-stage recording during the experiment."
+    },
+    {
+    "example_id": "ABER_001_EX019",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "PCR mixture: 10 µL master mix, 1 µL forward primer, 1 µL reverse primer, 2 µL DNA, water to 20 µL. Cycling: 95 °C 3 min; 35 cycles of 95 °C 15 s, 60 °C 30 s, 72 °C 30 s; final extension 72 °C 5 min.",
+    "question": "Does the progression of the record indicate ongoing data capture during the experiment?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "The entry describes the experimental stages but does not show when the notebook was updated relative to those stages. A procedural sequence alone does not establish ongoing real-time recording."
+    },
+    {
+    "example_id": "ABER_001_EX020",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "13:05 DSC run started at 25 °C. 13:18 sample passed 80 °C with flat baseline. 13:31 endotherm beginning near 142 °C. 13:34 peak maximum at 151 °C. 13:48 cooling segment started.",
+    "question": "How well does the entry document events at the points when they occurred?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "The entry documents the DSC run at several points as temperature-dependent events occur. The timed sequence provides strong evidence that observations were recorded during the experimental stages."
+    },
+    {
+    "example_id": "ABER_001_EX021",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "09:12 cells exposed to drug. 10:12 no obvious morphology change. 11:15 slight rounding in treated wells. 12:10 imaging completed. Image filenames and final cell counts were copied into this entry the next morning from the analysis folder.",
+    "question": "Were important experimental observations apparently recorded during the relevant stages of the procedure?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "The morphology observations were recorded at successive times during treatment, which supports contemporaneous documentation. However, the final image and count information was copied into the entry the next morning, so the record was only partly completed during the experiment."
+    },
+    {
+    "example_id": "ABER_001_EX022",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "Notebook reconstructed Friday from loose memory of Wednesday's synthesis. Added aldehyde to flask, then reducing agent. Reaction was stirred and later quenched. I cannot remember whether the cloudiness appeared before or after the quench.",
+    "question": "Does the visible sequence resemble a running experimental record or a later consolidated summary?",
+    "assessment_state": "deficient",
+    "reference_answer": "It is clearly a later reconstructed summary. The entry says it was recreated two days afterwards and even shows uncertainty about the sequence of an observation, demonstrating why the experiment should have been recorded as it occurred."
+    },
+    {
+    "example_id": "ABER_001_EX023",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "Powder XRD collected from 5° to 70° 2θ using Cu Kα radiation. Major peaks at 18.2°, 25.7°, 32.1° and 44.6°. Pattern saved as sample_MOF12.xy.",
+    "question": "How effectively does the entry capture the experiment as it unfolds?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "The entry provides the acquisition conditions and results but no evidence about when those notes were entered. It is therefore not possible to determine whether the experiment was captured as it unfolded."
+    },
+    {
+    "example_id": "ABER_001_EX024",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "14:00 titration started. 14:06 2.0 mL added, pH 3.62. 14:12 total 4.0 mL, pH 4.11. 14:20 total 6.0 mL, pH 5.06. 14:29 total 8.0 mL, pH 8.74. 14:36 titration stopped.",
+    "question": "Does the record show ongoing notebook use during the experimental workflow?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Yes. The successive titrant volumes and pH readings are recorded at closely spaced times throughout the titration, demonstrating ongoing notebook use during the workflow."
+    },
+    {
+    "example_id": "ABER_001_EX025",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "10:30 reaction mixture colourless. 10:50 pale yellow. 11:15 deep yellow, TLC still shows substrate. No further notes were made in the lab. Work-up and isolated mass were added at 17:40 after consulting the balance printout.",
+    "question": "Are intermediate events documented in a way that supports contemporaneous recording?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "Yes for the reaction itself: several intermediate observations are recorded with times. However, documentation stopped before the work-up, which was added later, so contemporaneous recording was not maintained throughout the experiment."
+    },
+    {
+    "example_id": "ABER_001_EX026",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "Today's entry prepared from yesterday's batch sheet. Added monomer, initiator and solvent, heated, then precipitated polymer. No notebook notes were entered during the run because the notebook remained at my desk.",
+    "question": "What does the progression of observations suggest about when the notebook was being completed?",
+    "assessment_state": "deficient",
+    "reference_answer": "The entry explicitly states that the notebook was not used during the run and was prepared from the batch sheet the following day. The experimental sequence was therefore written up retrospectively rather than recorded as it progressed."
+    },
+    {
+    "example_id": "ABER_001_EX027",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "Enzyme reaction assembled with 50 mM phosphate buffer, 1 mM substrate and 20 nM enzyme. Absorbance values were 0.104, 0.182, 0.258, 0.333 and 0.410 at the five measurement points.",
+    "question": "Does the entry provide enough stage-by-stage evidence to support real-time recording?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "No. Multiple measurements are present, but the entry does not indicate whether they were written into the notebook at each measurement point or transcribed later. Real-time recording cannot be established from the visible content."
+    },
+    {
+    "example_id": "ABER_001_EX028",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "15:07 first aliquot removed. 15:22 second aliquot removed; mixture still cloudy. 15:37 third aliquot, mixture nearly clear. Remaining samples collected at 15:52 and 16:07. Their GC areas were pasted into this entry at 17:10 after the run.",
+    "question": "How could the author improve the record of experimental progression with respect to recording time?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "The aliquot collection and visual observations were recorded as the reaction progressed, but the GC results were added later. To make the record more consistently contemporaneous, the author should enter relevant results during the laboratory work when they become available."
+    },
+    {
+    "example_id": "ABER_001_EX029",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "The entire synthesis below was written after purification was complete because I planned to update the notebook at the end of the day. Reagent addition, reflux, quench, extraction and chromatography are therefore described from memory.",
+    "question": "Is documentation distributed across the experiment, or does the entry appear to have been assembled only after completion?",
+    "assessment_state": "deficient",
+    "reference_answer": "The entry explicitly states that the entire synthesis was assembled after purification and reconstructed from memory. It therefore fails the requirement to complete the notebook during the experimental work."
+    },
+    {
+    "example_id": "ABER_001_EX030",
+    "question_family": "Recording Through Experimental Stages",
+    "eln_entry": "AFM images acquired for films A-C in tapping mode. Film A RMS roughness 2.4 nm, film B 3.1 nm, film C 8.7 nm. Files stored in /AFM/2026_08_18/films.",
+    "question": "Based on the visible experimental sequence, was the notebook apparently completed alongside the work?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "The visible entry gives results for several samples but no information about when the notebook itself was completed. It cannot be determined whether these results were recorded alongside acquisition or added afterwards."
+    },
+    {
+    "example_id": "ABER_001_EX031",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "09:44 reaction started. 10:03 slight gas evolution noted. 10:28 gas evolution stronger; reduced heating. 10:41 temperature stabilised at 72 °C. 11:20 reaction stopped and note completed before beginning work-up.",
+    "question": "Does the entry contain evidence that any part of the experiment was written up after the laboratory work?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "No substantial retrospective write-up is indicated. Instead, the timed observations and statement that the note was completed before work-up show that the experiment was being documented during the laboratory session."
+    },
+    {
+    "example_id": "ABER_001_EX032",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "Live notes during flow-cell test: 12:10 flow started at 1.0 mL min-1; 12:26 pressure 1.8 bar; 12:40 pressure 2.1 bar. Added final pressure value of 2.3 bar at 16:20 from the instrument log because I had forgotten to enter it before leaving the setup.",
+    "question": "Are there signs that the experimental record was reconstructed retrospectively?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "Most of the run was documented contemporaneously, but the final pressure value was explicitly added later from the instrument log. This is limited retrospective completion, so the record only partially satisfies the criterion."
+    },
+    {
+    "example_id": "ABER_001_EX033",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "Written 26 August to document work carried out on 24 August. I did not record the experiment at the bench. Based on memory, the precipitate appeared sometime after the second reagent addition, but I cannot give the exact point.",
+    "question": "What does the entry reveal about whether information was entered from memory after the experiment?",
+    "assessment_state": "deficient",
+    "reference_answer": "The entry directly states that it was written two days after the experiment and based on memory. This is clear retrospective reconstruction and does not meet the requirement for recording experiments as they are performed."
+    },
+    {
+    "example_id": "ABER_001_EX034",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "ICP-OES results for digest D4: Fe 2.18 mg L-1, Cu 0.42 mg L-1, Zn 0.87 mg L-1. Calibration R2 = 0.9996. Run file ICP_D4_0825.",
+    "question": "Does any visible note indicate that documentation was postponed until later?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "No visible note indicates postponement, but there is also no positive evidence that the results were entered contemporaneously. The entry therefore does not provide enough information to judge whether documentation was delayed."
+    },
+    {
+    "example_id": "ABER_001_EX035",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "16:05 added 50 µL acid; immediate colour change from blue to purple. 16:07 recorded absorbance = 0.612. 16:12 second addition made; absorbance = 0.748. 16:18 experiment ended.",
+    "question": "How does evidence of later additions affect compliance with the requirement for real-time recording?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "There is no evidence of later addition in this entry. The timed reagent additions, immediate colour observation, and measurements instead show that information was recorded while the experiment was underway."
+    },
+    {
+    "example_id": "ABER_001_EX036",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "09:30 centrifugation started. 09:42 pellet visible after spin. 09:50 supernatant removed. Protein concentration result was entered at 13:15 from the spectrometer display photo because the notebook had already been closed.",
+    "question": "Does the record appear to have been backfilled after experimental work was completed?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "Part of it does. The centrifugation steps were recorded during the work, but the protein concentration was backfilled later from a photograph. The author should record that result in the notebook when it is obtained."
+    },
+    {
+    "example_id": "ABER_001_EX037",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "This page replaces the notes I forgot to make during yesterday's experiment. Reconstructed from the autosampler sequence and memory: samples were diluted, injected and rerun where necessary. I cannot remember which vial was cloudy.",
+    "question": "Are the experimental details presented as contemporaneous notes or as a retrospective reconstruction?",
+    "assessment_state": "deficient",
+    "reference_answer": "They are explicitly presented as a retrospective reconstruction from instrument records and memory. The missing recollection about the cloudy vial also illustrates the omission and accuracy risk associated with later write-up."
+    },
+    {
+    "example_id": "ABER_001_EX038",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "Sample S11 dried under vacuum and analysed by FTIR. Bands observed at 1715, 1602, 1254 and 1108 cm-1. Spectrum saved as S11_final.esp.",
+    "question": "What evidence, if any, suggests that the author relied on later recollection when completing the entry?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "There is no visible evidence specifically suggesting later recollection, but neither is there evidence establishing contemporaneous recording. The timing of notebook completion cannot be determined from this entry."
+    },
+    {
+    "example_id": "ABER_001_EX039",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "07:55 incubator temperature 37.0 °C. 08:02 cultures removed. 08:08 OD600 measured: control 0.81, treated 0.57. 08:14 recorded visible flocculation in treated culture before returning tubes to incubator.",
+    "question": "Does the entry show that important observations were transferred into the notebook only after the experiment?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "No. The closely timed measurements and observation of flocculation are documented during the experimental sequence, with no indication that important information was transferred into the notebook later."
+    },
+    {
+    "example_id": "ABER_001_EX040",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "Real-time notes: 10:11 furnace reached 500 °C; 10:40 sample remained black; 11:10 temperature raised to 550 °C. Mass after cooling was not entered until 16:00 when I copied 1.284 g from my paper balance slip.",
+    "question": "How well does the record avoid retrospective write-up?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "The heating process is documented in real time, but the final mass was transferred into the notebook later from a separate note. The record therefore mostly, but not completely, avoids retrospective completion."
+    },
+    {
+    "example_id": "ABER_001_EX041",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "No notebook entry was made during the experiment. At 19:30 I reconstructed the day's electrochemistry runs from the potentiostat files. The order of samples B and C is uncertain because the filenames are similar.",
+    "question": "Is there evidence that the author delayed documenting experimental events until a later time?",
+    "assessment_state": "deficient",
+    "reference_answer": "Yes. The author explicitly states that no notebook entry was made during the experiment and that the runs were reconstructed later. This substantially fails the criterion and has already introduced uncertainty about the sample order."
+    },
+    {
+    "example_id": "ABER_001_EX042",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "Mass spectrometry of peptide P7 gave m/z 843.4 for [M+2H]2+. Deconvoluted mass 1684.8 Da. Raw file P7_210.raw.",
+    "question": "Does a later-added section materially weaken the evidence for contemporaneous notebook completion?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "The entry does not identify any section as later-added, but it also gives no information about when the record was created. It is therefore not possible to assess whether retrospective additions affected notebook completion."
+    },
+    {
+    "example_id": "ABER_001_EX043",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "14:22 microscope focus established on region 1. 14:27 crack propagation first visible. 14:31 image captured as crack_031.tif. 14:36 propagation stopped after load removal. Notes entered alongside imaging.",
+    "question": "What should be improved if the entry shows that information was reconstructed after the experiment?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "No such improvement is required here because the entry states that notes were entered alongside imaging and provides a timed sequence of observations. This supports contemporaneous rather than reconstructed documentation."
+    },
+    {
+    "example_id": "ABER_001_EX044",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "13:00 reaction set up and initial temperature recorded at 22 °C. 13:20 temperature 31 °C. Remaining details below were added after dinner from memory: reaction eventually reached about 45 °C and was then cooled.",
+    "question": "Can the visible record rule out substantial retrospective completion of the notebook?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "No. The first part was recorded contemporaneously, but the later reaction behaviour was explicitly reconstructed from memory. The author should continue documenting the experiment as it proceeds rather than completing the remaining details afterwards."
+    },
+    {
+    "example_id": "ABER_001_EX045",
+    "question_family": "Retrospective Write-Up and Reconstruction",
+    "eln_entry": "This synthesis was completed yesterday. Writing the notebook entry now from the reaction scheme and what I remember. Product initially looked cream or pale yellow; exact appearance was not recorded.",
+    "question": "Does the entry demonstrate a failure to record the experiment at the time it was performed?",
+    "assessment_state": "deficient",
+    "reference_answer": "Yes. The entry explicitly states that the synthesis is being written up the following day from memory. This directly demonstrates failure to record the experiment as it was performed."
+    },
+    {
+    "example_id": "ABER_001_EX046",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "10:00 stopped-flow run 1: kobs = 0.84 s-1. 10:07 run 2: kobs = 0.87 s-1. 10:14 run 3: kobs = 0.83 s-1. Each value entered here immediately after fitting before starting the next run.",
+    "question": "Does the entry show that observations and measurements were captured at the time they occurred?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Yes. Each fitted value is time-stamped and explicitly recorded before the following run began. This provides direct evidence that the measurements were captured during the experimental work rather than reconstructed later."
+    },
+    {
+    "example_id": "ABER_001_EX047",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "11:20 first nanoparticle DLS measurement: 92 nm. 11:32 second: 95 nm. 11:45 sample visibly began aggregating. Final DLS value of 146 nm was copied into the notebook at 15:10 from the instrument output.",
+    "question": "What evidence suggests that experimental information was recorded promptly enough to avoid later reconstruction?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "The first measurements and aggregation observation are recorded at the relevant times, showing prompt data capture. However, the final value was copied in several hours later, so contemporaneous recording was incomplete."
+    },
+    {
+    "example_id": "ABER_001_EX048",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "I recorded none of the colour changes during the reaction. This summary was written at the end of the day: solution started clear, then became yellow and eventually brown, although I am unsure exactly when each change occurred.",
+    "question": "Does the record capture changing observations during the experiment rather than relying on a final summary?",
+    "assessment_state": "deficient",
+    "reference_answer": "No. The entry explicitly says the changing observations were not recorded during the reaction and were reconstructed in an end-of-day summary. This delayed recording has also resulted in uncertainty about when the changes occurred."
+    },
+    {
+    "example_id": "ABER_001_EX049",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "Gas chromatography gave peak areas of 18423, 9275 and 4112 for components A, B and C. Retention times were 2.31, 4.86 and 7.14 min. Data file mix_17.gc.",
+    "question": "How well does the entry preserve experimental information through contemporaneous recording?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "The analytical values are preserved in the entry, but there is no evidence showing when they were recorded. Their presence alone does not demonstrate contemporaneous data capture."
+    },
+    {
+    "example_id": "ABER_001_EX050",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "09:17 balance reading after first addition: 1.2034 g. 09:21 after second addition: 1.5178 g. 09:25 final mass: 1.8421 g. Values entered directly into this page before each subsequent addition.",
+    "question": "Are measurements visibly entered as they are obtained during the laboratory work?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Yes. The successive masses are time-stamped and explicitly stated to have been entered before the next experimental step. This clearly demonstrates real-time data capture."
+    },
+    {
+    "example_id": "ABER_001_EX051",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "14:05 sample immersed in electrolyte. 14:20 bubbles appearing at working electrode. 14:35 current = 4.8 mA. Experiment stopped 14:55. I added the final current of 5.4 mA later from a phone photograph of the display.",
+    "question": "Does the entry show prompt recording of observations that could otherwise be forgotten or omitted?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "Several observations and one current measurement are captured during the experiment, supporting prompt recording. However, the final current was only added later from a photograph, so not all relevant information was entered contemporaneously."
+    },
+    {
+    "example_id": "ABER_001_EX052",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "Notebook completed the day after the kinetics experiment using the exported spreadsheet. I remember the cuvette becoming slightly cloudy during one run, but I cannot identify which run because this was not written down at the time.",
+    "question": "How effectively does the notebook capture time-dependent experimental information as it occurs?",
+    "assessment_state": "deficient",
+    "reference_answer": "Poorly. The entry was completed the following day and an observation cannot now be linked to the correct run because it was not recorded when it occurred. This is precisely the omission and accuracy problem that real-time recording is intended to reduce."
+    },
+    {
+    "example_id": "ABER_001_EX053",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "UV photolysis results: 0 min, A350 = 0.912; 5 min, 0.741; 10 min, 0.602; 20 min, 0.391; 30 min, 0.264. Sample remained visually clear.",
+    "question": "Does the visible record support accurate capture of experimental events through real-time documentation?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "The time-point data are present, but the entry does not show whether those values were entered into the notebook at each time point or transcribed later. Real-time documentation therefore cannot be assessed from the visible record."
+    },
+    {
+    "example_id": "ABER_001_EX054",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "12:00 temperature 21.8 °C. 12:15 temperature 28.6 °C; solution still clear. 12:30 temperature 36.9 °C; first turbidity visible. 12:45 temperature 44.1 °C; strongly cloudy. All observations recorded beside the apparatus during heating.",
+    "question": "Are evolving measurements or observations documented contemporaneously?",
+    "assessment_state": "satisfactory",
+    "reference_answer": "Yes. The temperature and appearance are recorded at successive times, and the entry explicitly states that these observations were written beside the apparatus during heating. This provides strong evidence of contemporaneous data capture."
+    },
+    {
+    "example_id": "ABER_001_EX055",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "Live pH notes: 09:10, 6.82; 09:25, 6.37; 09:40, 5.91. I forgot to enter the 09:55 reading and recovered 5.44 from the meter history at 12:30.",
+    "question": "What features of the entry show that information was captured before it could be lost through later recollection?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "The first three pH readings are recorded as live, time-stamped notes, demonstrating prompt capture. However, the final reading was missed and recovered later from the instrument, showing that contemporaneous recording was incomplete."
+    },
+    {
+    "example_id": "ABER_001_EX056",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "Recreated observation table from memory after returning home. The sample was clear initially, then formed crystals and later a solid mass. I did not write down the times because I expected to remember them.",
+    "question": "Does the record provide evidence of immediate or ongoing data capture rather than delayed transcription?",
+    "assessment_state": "deficient",
+    "reference_answer": "No. The table was explicitly recreated from memory after leaving the laboratory, and timing information was lost as a result. The observations should have been entered during the experiment rather than relying on later recollection."
+    },
+    {
+    "example_id": "ABER_001_EX057",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "Confocal imaging of cells expressing GFP. Mean fluorescence intensities: control 118 a.u.; treatment A 74 a.u.; treatment B 51 a.u. Image set stored as GFP_0827.",
+    "question": "Is the timing of data recording sufficiently clear for this criterion?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "No. The results are visible, but nothing indicates when they were entered into the notebook relative to image acquisition or analysis. The timing of data recording is therefore insufficiently evidenced."
+    },
+    {
+    "example_id": "ABER_001_EX058",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "08:35 first viscosity reading 12.4 mPa s. 08:50 reading 14.1 mPa s. 09:05 reading 17.8 mPa s and sample becoming stringy. Final measurement at 09:20 was taken but entered at lunchtime from a scrap note: 23.5 mPa s.",
+    "question": "What focused improvement would make the entry better demonstrate prompt experimental data capture?",
+    "assessment_state": "partially_satisfactory",
+    "reference_answer": "Most readings and the changing sample appearance were recorded during the experiment, but the final value was transferred later from a separate note. Entering that measurement directly into the notebook when obtained would make the record consistently contemporaneous."
+    },
+    {
+    "example_id": "ABER_001_EX059",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "The reaction observations were added two days later. I remember vigorous bubbling after one addition, but because nothing was written at the bench I cannot tell whether it followed the acid or base addition.",
+    "question": "Does the entry record laboratory observations when they occur, or is important information deferred until later?",
+    "assessment_state": "deficient",
+    "reference_answer": "Important information was clearly deferred until later. The observations were entered two days after the experiment, and the delay has caused uncertainty about which addition caused the bubbling, so the criterion is not satisfied."
+    },
+    {
+    "example_id": "ABER_001_EX060",
+    "question_family": "Accuracy-Preserving Real-Time Data Capture",
+    "eln_entry": "Thermogravimetric analysis: onset of mass loss 287 °C; maximum derivative at 314 °C; residual mass at 600 °C = 18.7%. Raw data saved as TGA_batch6_04.csv.",
+    "question": "Can the visible evidence establish whether experimental information was captured in real time?",
+    "assessment_state": "not_assessable",
+    "reference_answer": "No. The experimental results are documented, but the entry contains no visible evidence showing when those results were entered into the notebook. It therefore cannot establish real-time versus retrospective recording."
+    }
+    ],
+    "assessment_guidance": "Assess only whether the visible ELN record provides evidence that experimental information was entered during the laboratory work as the experiment was performed, rather than written up later. Time stamps, running observations, sequential measurements, or explicit statements that notes were entered during the work can support a satisfactory judgment, but no particular formatting device such as time stamps is itself mandatory. Use partially_satisfactory when meaningful contemporaneous recording is visible but an important part of the experiment was delayed, backfilled, or has ambiguous recording timing. Use deficient when the entry itself demonstrates substantial retrospective write-up, reconstruction from memory, deliberate postponement of notebook completion, or another clear failure to record during the experiment. Use not_assessable when experimental information is present but the visible record contains no reliable evidence about when it was entered; absence of timing evidence must not automatically be treated as a failure. Do not assess unrelated aspects of experimental quality, methodological detail, reproducibility, data interpretation, safety, or notebook style unless they directly provide evidence about contemporaneous versus retrospective recording.",
+    "constructive_response_guidance": "Identify the visible evidence that supports the assessment and keep feedback focused on the timing of notebook completion. Where recording was partly or wholly retrospective, point to the specific information that was delayed and recommend entering that information into the ELN as the laboratory work progresses. Explain briefly, where relevant, that contemporaneous recording reduces the opportunity for omissions or inaccurate recollection. When the timing of notebook completion cannot be established from the visible entry, state that the criterion is not assessable rather than assuming that the experiment was written up later."
+    }

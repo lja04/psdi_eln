@@ -362,8 +362,6 @@ Use exactly this structure:
 
 Before returning the result, check internally that:
 
-Before returning the result, check internally that:
-
 - between four and six question groups are present;
 - all selected family names are unique;
 - every family is directly supported by the supplied chunk;
@@ -412,5 +410,5 @@ Do not require the notebook entry to contain feedback, improvement advice,
 disclosure labels or other information unless the source chunk explicitly
 requires it.
 
-{chunk_text}
+[INSERT CHUNK HERE]
 """

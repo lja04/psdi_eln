@@ -1,0 +1,15 @@
+[
+    {
+        "chunk_id": "ABER_001",
+        "source_id": "Aberystwyth_LabNotebook",
+        "chunk_title": "Complete the Notebook During Experimental Work",
+        "rubric_category": "ORD",
+        "core_recommendation": "Complete the laboratory notebook in the laboratory as experiments are performed rather than writing it up later.",
+        "why_it_matters": "Real-time recording reduces omissions and improves the accuracy of experimental records.",
+        "supporting_concepts": "real-time recording; data capture; laboratory practice",
+        "evidence": "A lab notebook is intended to provide a record of experiments as they are done and should be completed in the laboratory. The lab notebook is not to be written up later.",
+        "llm_assessability": "Yes",
+        "suggested_question_types": "Evaluation; Missing Information; Scenario",
+        "source_tier": "B"
+      }
+]
